@@ -22,7 +22,7 @@
 
     <section class="card" aria-label="Start">
       <h2>Start playing</h2>
-      <p>Local multiplayer on one device — 2 to 4 players sharing the same screen. No accounts, no ads, nothing leaves this device.</p>
+      <p>Local multiplayer on one device — 2 to 4 players sharing the same screen — or Solo mode, where one child plays against two computer explorers. No accounts, no ads, nothing leaves this device.</p>
       <div class="menu-buttons">
         <button class="btn big" id="btn-continue" style="display:none">▶️ Continue saved game</button>
         <button class="btn big" id="btn-new">🏝️ New game</button>
@@ -35,8 +35,12 @@
       <h2>Set up your island</h2>
       <p>Parents: set each player's levels below. Levels are per skill, not per child — a strong reader can be Level 3 in reading and Level 1 in writing.</p>
       <div class="field-row">
-        <div><label for="cfg-players">Players</label>
+        <div><label for="cfg-type">Who is playing?</label>
+          <select id="cfg-type"><option value="multi" selected>Friends &amp; family (2–4 players)</option><option value="solo">Solo — me vs the computer</option></select></div>
+        <div id="cfg-players-wrap"><label for="cfg-players">Players</label>
           <select id="cfg-players"><option value="2">2 players</option><option value="3" selected>3 players</option><option value="4">4 players</option></select></div>
+        <div id="cfg-ai-wrap" style="display:none"><label for="cfg-ai">Computer skill</label>
+          <select id="cfg-ai"><option value="easy">Easy — builds, never bank-trades</option><option value="normal" selected>Normal — builds and trades</option></select></div>
         <div><label for="cfg-lang">Language mode</label>
           <select id="cfg-lang"><option value="mixed" selected>Bilingual (French + English)</option><option value="fr">French Immersion</option><option value="en">English</option></select></div>
         <div><label for="cfg-mode">Game mode</label>
@@ -74,8 +78,12 @@
         return '<select id="' + id + '">' + opts + "</select>";
       }
       function renderSetup() {
-        var n = parseInt(document.getElementById("cfg-players").value, 10);
+        var solo = document.getElementById("cfg-type").value === "solo";
+        document.getElementById("cfg-players-wrap").style.display = solo ? "none" : "";
+        document.getElementById("cfg-ai-wrap").style.display = solo ? "" : "none";
+        var n = solo ? 1 : parseInt(document.getElementById("cfg-players").value, 10);
         var html = "";
+        if (solo) html += '<p style="color:#475569">You play against two computer explorers — <strong>🤖 Pip</strong> and <strong>🦜 Captain Compass</strong>. They roll, collect, build and trade, but they never do language challenges, so they never earn Language Tokens. Tokens are your edge.</p>';
         for (var i = 0; i < n; i++) {
           html += '<div class="player-setup"><h3>' + AVATARS[i] + ' Player ' + (i + 1) + '</h3>' +
             '<label>Name</label><input type="text" id="p-name-' + i + '" value="' + NAMES[i] + '" maxlength="20" />' +
@@ -93,13 +101,15 @@
         document.getElementById("players-setup").innerHTML = html;
       }
       document.getElementById("cfg-players").addEventListener("change", renderSetup);
+      document.getElementById("cfg-type").addEventListener("change", renderSetup);
       document.getElementById("btn-new").addEventListener("click", function () {
         document.getElementById("setup-card").style.display = "block";
         renderSetup();
         document.getElementById("setup-card").scrollIntoView({ behavior: "smooth" });
       });
       document.getElementById("btn-start").addEventListener("click", function () {
-        var n = parseInt(document.getElementById("cfg-players").value, 10);
+        var solo = document.getElementById("cfg-type").value === "solo";
+        var n = solo ? 1 : parseInt(document.getElementById("cfg-players").value, 10);
         var players = [];
         for (var i = 0; i < n; i++) {
           var lv = function (id) { return parseInt(document.getElementById(id).value, 10); };
@@ -113,11 +123,18 @@
             }
           });
         }
+        if (solo) {
+          var aiLevels = { frVocab: 2, frReading: 1, frWriting: 1, enVocab: 3, enReading: 3, enWriting: 2 };
+          players.push({ name: "Pip", avatar: "🤖", color: "#1971c2", levels: aiLevels, isAI: true });
+          players.push({ name: "Captain Compass", avatar: "🦜", color: "#2f9e44", levels: aiLevels, isAI: true });
+        }
         var config = {
           players: players,
           langMode: document.getElementById("cfg-lang").value,
           gameMode: document.getElementById("cfg-mode").value,
-          vpTarget: parseInt(document.getElementById("cfg-vp").value, 10)
+          vpTarget: parseInt(document.getElementById("cfg-vp").value, 10),
+          solo: solo,
+          aiDifficulty: solo ? document.getElementById("cfg-ai").value : "normal"
         };
         try { localStorage.removeItem("language-island-save-v1"); } catch (e) {}
         sessionStorage.setItem("language-island-config", JSON.stringify(config));

@@ -129,7 +129,7 @@
     var board = buildBoard();
     var players = config.players.map(function (p, i) {
       return {
-        name: p.name, avatar: p.avatar, color: p.color, levels: p.levels,
+        name: p.name, avatar: p.avatar, color: p.color, levels: p.levels, isAI: !!p.isAI,
         resources: { wood: 1, brick: 1, wool: 1, grain: 1, stone: 0 },
         tokens: 0, vp: 0, tokenVP: 0,
         stats: { attempted: 0, completed: 0, vocab: 0, reading: 0, writing: 0, speaking: 0, quests: 0, trades: 0, tokensEarned: 0, fr: 0, en: 0 }
@@ -214,10 +214,12 @@
       var total = state.players.length * 2;
       if (state.setupPlacements >= total) {
         state.phase = "play";
+        state.turn = 0;
         log("All settlements placed — " + state.players[0].name + ", roll the dice to start!");
       } else {
         state.turn = (state.turn + 1) % state.players.length;
         log("Now placing: " + cur().name + " — tap a glowing dot to place your settlement.");
+        scheduleAI();
       }
     }
     checkWin(); save(); render();
@@ -346,6 +348,115 @@
     state.rolled = false; state.dice = [null, null]; state.mode = null;
     log("➡️ " + cur().name + ", it is your turn — roll the dice!");
     save(); render();
+    scheduleAI();
+  }
+
+  /* ---------- computer players (Solo mode) ----------
+     The computer plays the board game — it rolls, collects, builds and
+     trades with the bank — but it never does language challenges, so it
+     never earns Language Tokens. Tokens are the human player's edge:
+     that is the point of the game. */
+  var aiTimer = null;
+  function hexProb(n) { return n ? (6 - Math.abs(7 - n)) / 36 : 0; }
+  function vertexScore(vid) {
+    var total = 0;
+    state.board.vertices[vid].hexes.forEach(function (hi) { total += hexProb(state.board.hexes[hi].number); });
+    return total;
+  }
+  function aiBestVertex(pi) {
+    var best = null, bestScore = -1;
+    state.board.vertices.forEach(function (v) {
+      if (!canPlaceSettlement(v.id, pi)) return;
+      var s = vertexScore(v.id) + Math.random() * 0.01;
+      if (s > bestScore) { bestScore = s; best = v.id; }
+    });
+    return best;
+  }
+  function aiBestEdge(pi) {
+    var best = null, bestScore = -1;
+    state.board.edges.forEach(function (e) {
+      if (!canPlaceRoad(e.id, pi)) return;
+      var s = vertexScore(e.v1) + vertexScore(e.v2) + Math.random() * 0.01;
+      if (s > bestScore) { bestScore = s; best = e.id; }
+    });
+    return best;
+  }
+  function aiTryBuild(pi) {
+    var p = state.players[pi];
+    // New settlements need a road connection two edges out (a vertex next
+    // to your settlement is blocked by the distance rule), so if no
+    // settlement spot is reachable yet, build a road first — upgrading
+    // instead would leave the computer stuck with nowhere to expand.
+    if (canAfford(p, COSTS.settlement)) {
+      var vid = aiBestVertex(pi);
+      if (vid !== null) { placeSettlement(vid, pi, false); return true; }
+    }
+    if (canAfford(p, COSTS.road)) {
+      var eid = aiBestEdge(pi);
+      if (eid !== null) { placeRoad(eid, pi); return true; }
+    }
+    if (canAfford(p, COSTS.village)) {
+      var mine = state.board.vertices.filter(function (v) { return v.settlement && v.settlement.player === pi && !v.settlement.village; });
+      if (mine.length) {
+        mine.sort(function (a, b) { return vertexScore(b.id) - vertexScore(a.id); });
+        upgradeSettlement(mine[0].id, pi);
+        return true;
+      }
+    }
+    return false;
+  }
+  function aiBankTrade(pi) {
+    var p = state.players[pi];
+    var targets = [COSTS.settlement, COSTS.village];
+    for (var t = 0; t < targets.length; t++) {
+      var cost = targets[t];
+      var missing = Object.keys(cost).filter(function (k) { return p.resources[k] < cost[k]; });
+      if (missing.length !== 1) continue;
+      var need = cost[missing[0]] - p.resources[missing[0]];
+      if (need > 2) continue;
+      var giveRes = null;
+      RESOURCES.forEach(function (r) {
+        if (r !== missing[0] && p.resources[r] >= 4) giveRes = r;
+      });
+      if (!giveRes) continue;
+      var err = bankTrade(giveRes, missing[0]);
+      if (!err) return true;
+    }
+    return false;
+  }
+  function scheduleAI() {
+    if (aiTimer) clearTimeout(aiTimer);
+    aiTimer = null;
+    if (!state || state.winner) return;
+    var p = cur();
+    if (p && p.isAI) aiTimer = setTimeout(aiTurn, 900);
+  }
+  function aiTurn() {
+    aiTimer = null;
+    if (!state || state.winner) return;
+    var pi = state.turn, p = state.players[pi];
+    if (!p.isAI) return;
+    if (state.phase === "setup") {
+      var vid = aiBestVertex(pi);
+      if (vid !== null) placeSettlement(vid, pi, true);
+      scheduleAI();
+      return;
+    }
+    if (!state.rolled) {
+      rollDice();
+      setTimeout(aiAfterRoll, 900);
+    } else {
+      aiAfterRoll();
+    }
+  }
+  function aiAfterRoll() {
+    if (!state || state.winner) return;
+    var pi = state.turn, p = state.players[pi];
+    if (!p.isAI) return;
+    if (state.config.aiDifficulty !== "easy") aiBankTrade(pi);
+    if (aiTryBuild(pi)) aiTryBuild(pi);
+    log("🤖 " + p.name + " skips the language challenge and ends the turn.");
+    setTimeout(function () { endTurn(); }, 900);
   }
 
   /* ---------- rendering ---------- */
@@ -465,8 +576,9 @@
     if (rollBtn) rollBtn.disabled = state.phase !== "play" || state.rolled || !!state.winner;
     ["btn-challenge", "btn-trade", "btn-build", "btn-tokens", "btn-end"].forEach(function (id) {
       var b = document.getElementById(id);
-      if (b) b.disabled = state.phase !== "play" || !!state.winner || (id === "btn-challenge" && !state.rolled);
+      if (b) b.disabled = state.phase !== "play" || !!state.winner || (id === "btn-challenge" && !state.rolled) || !!(cur() && cur().isAI);
     });
+    if (rollBtn) rollBtn.disabled = rollBtn.disabled || !!(cur() && cur().isAI);
     var logEl = document.getElementById("game-log");
     if (logEl) logEl.innerHTML = state.log.slice(0, 8).map(function (m) { return "<div>• " + esc(m) + "</div>"; }).join("");
     var diceEl = document.getElementById("dice-face");
@@ -707,6 +819,7 @@
     document.getElementById("btn-new").addEventListener("click", function () { if (confirm("Start a brand-new game? The saved game will be replaced.")) { clearSave(); window.location.href = "index.html"; } });
     document.getElementById("modal").addEventListener("click", function (e) { if (e.target.id === "modal") closeModal(); });
     render();
+    scheduleAI();
   }
 
   window.Island = {
@@ -716,6 +829,7 @@
     rollDice: rollDice, placeSettlement: placeSettlement, placeRoad: placeRoad,
     upgradeSettlement: upgradeSettlement, bankTrade: bankTrade, playerTrade: playerTrade,
     spendToken: spendToken, endTurn: endTurn, canPlaceSettlement: canPlaceSettlement,
-    canPlaceRoad: canPlaceRoad, save: save, load: load, clearSave: clearSave
+    canPlaceRoad: canPlaceRoad, save: save, load: load, clearSave: clearSave,
+    aiBestVertex: aiBestVertex, aiTryBuild: aiTryBuild, aiTurn: aiTurn, scheduleAI: scheduleAI
   };
 })();
