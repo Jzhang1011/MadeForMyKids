@@ -31,6 +31,7 @@ h1, h2, h3, .display { font-family: Fredoka, system-ui, sans-serif; }
 .board-card { background: #fff; border: 2px solid #bae6fd; border-radius: 18px; padding: 1rem; }
 .board-card svg { width: 100%; height: auto; display: block; }
 .vertex-pick { fill: #fde68a; stroke: #d97706; stroke-width: 2; cursor: pointer; animation: pulse 1.2s infinite; }
+.vertex-hit { cursor: pointer; }
 .vertex-pick.no { fill: #e2e8f0; stroke: #94a3b8; }
 .edge-pick { stroke: #fde68a; stroke-width: 10; stroke-linecap: round; cursor: pointer; opacity: 0.9; }
 .edge-pick.no { stroke: #e2e8f0; }

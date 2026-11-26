@@ -515,10 +515,15 @@
         s += '<text x="' + x + '" y="' + (y + 5) + '" text-anchor="middle" font-size="14">' + (big ? "🏰" : "🏠") + '</text></g>';
       } else if (state.mode === "place-settlement" || state.mode === "build-settlement") {
         var ok = canPlaceSettlement(v.id, state.turn);
-        if (ok) s += '<circle class="vertex-pick ok" data-vertex="' + v.id + '" cx="' + x + '" cy="' + y + '" r="10"/>';
+        // Big invisible hit area around the visible dot: two playtests
+        // found small dots made first clicks miss. The halo is invisible
+        // but catches taps near the dot; the visible dot stays r=14.
+        if (ok) s += '<circle class="vertex-hit" data-vertex="' + v.id + '" cx="' + x + '" cy="' + y + '" r="22" fill="rgba(0,0,0,0)"/>' +
+          '<circle class="vertex-pick ok" data-vertex="' + v.id + '" cx="' + x + '" cy="' + y + '" r="14"/>';
       } else if (state.mode === "upgrade") {
         if (v.settlement && v.settlement.player === state.turn && !v.settlement.village) {
-          s += '<circle class="vertex-pick ok" data-vertex="' + v.id + '" cx="' + x + '" cy="' + y + '" r="13"/>';
+          s += '<circle class="vertex-hit" data-vertex="' + v.id + '" cx="' + x + '" cy="' + y + '" r="22" fill="rgba(0,0,0,0)"/>' +
+            '<circle class="vertex-pick ok" data-vertex="' + v.id + '" cx="' + x + '" cy="' + y + '" r="15"/>';
         }
       }
     });
