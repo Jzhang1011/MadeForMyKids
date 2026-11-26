@@ -417,7 +417,11 @@
     if (state.mode === "place-settlement" || state.mode === "build-settlement") {
       if (!canPlaceSettlement(vid, state.turn)) { toast("That spot is not available — settlements need space and a road connection."); return; }
       var err = placeSettlement(vid, state.turn, state.phase === "setup");
-      if (err) toast(err); else state.mode = null;
+      // During setup every player places two settlements, so keep placement
+      // mode on until setup is over — clearing it here left player 2 with
+      // no glowing dots to tap. After the last placement phase is "play",
+      // so the mode clears then.
+      if (err) toast(err); else if (state.phase !== "setup") state.mode = null;
     } else if (state.mode === "upgrade") {
       var err2 = upgradeSettlement(vid, state.turn);
       if (err2) toast(err2); else state.mode = null;
@@ -437,6 +441,9 @@
   }
   function render() {
     if (!state) return;
+    // Setup must always offer placement dots, including for a saved game
+    // whose stored mode was cleared by the old bug (player 2's turn).
+    if (state.phase === "setup" && !state.winner) state.mode = "place-settlement";
     renderBoard();
     var p = cur();
     document.querySelectorAll(".player-card").forEach(function (el, i) {
