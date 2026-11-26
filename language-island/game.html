@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Play — Language Island — MadeForMyKids</title>
+  <meta name="description" content="Play Language Island: roll, collect, challenge, trade, build." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/components/theme.css" />
+  <link rel="stylesheet" href="assets/island.css" />
+</head>
+<body class="mfk-page">
+  <mfk-header active="learn"></mfk-header>
+  <main class="game-wrap">
+    <div class="turn-banner" id="turn-banner">🏝️ Loading your island…</div>
+    <div class="game-grid">
+      <section class="board-card" aria-label="Island board">
+        <svg id="board-svg" viewBox="0 0 640 560" role="img" aria-label="Hexagonal island board"></svg>
+        <p style="color:#64748b;font-size:0.9rem;margin:0.6rem 0 0">🌲 Forest = wood · ⛰️ Mountain = stone · 🧱 Clay Hills = brick · 🌾 Fields = grain · 🐑 Meadow = wool · 🏜️ Desert = nothing. Red numbers 6 and 8 come up most often.</p>
+      </section>
+      <aside class="side-panel">
+        <div id="players-panel"></div>
+        <div class="actions">
+          <div id="dice-face">🎲 —</div>
+          <button class="btn" id="btn-roll">🎲 Roll dice</button>
+          <button class="btn" id="btn-challenge">🗺️ Language challenge</button>
+          <button class="btn" id="btn-trade">🤝 Trade</button>
+          <button class="btn" id="btn-build">🏗️ Build</button>
+          <button class="btn" id="btn-tokens">🪙 Spend tokens</button>
+          <button class="btn ghost" id="btn-end">➡️ End turn</button>
+          <button class="btn danger" id="btn-new">↺ New game</button>
+        </div>
+        <div class="log-card"><h3>Island news</h3><div id="game-log"></div></div>
+      </aside>
+    </div>
+    <a class="back-link" href="index.html">← Back to Language Island menu</a>
+  </main>
+  <mfk-footer></mfk-footer>
+
+  <div class="modal" id="modal" role="dialog" aria-modal="true"><div class="modal-body" id="modal-body"></div></div>
+  <div class="modal" id="end-screen" role="dialog" aria-modal="true"><div class="modal-body" id="end-body"></div></div>
+  <div id="toast" role="status"></div>
+
+  <script src="/components/load.js" data-mfk-active="learn"></script>
+  <script src="assets/island.js"></script>
+  <script>
+    (function () {
+      "use strict";
+      // Player cards are rendered once here; Island.render() fills them in.
+      var saved = null;
+      try { saved = JSON.parse(localStorage.getItem("language-island-save-v1") || "null"); } catch (e) {}
+      var count = 3;
+      try {
+        var cfg = JSON.parse(sessionStorage.getItem("language-island-config") || "null");
+        if (cfg) count = cfg.players.length;
+        else if (saved) count = saved.players.length;
+      } catch (e) {}
+      var html = "";
+      for (var i = 0; i < count; i++) {
+        html += '<div class="player-card"><div class="pc-name"></div><div class="pc-vp"></div><div class="pc-tokens"></div><div class="pc-res"></div></div>';
+      }
+      document.getElementById("players-panel").innerHTML = html;
+      Island.initGame();
+    })();
+  </script>
+  <script src="/components/analytics.js"></script>
+</body>
+</html>

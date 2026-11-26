@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Language Island — MadeForMyKids</title>
+  <meta name="description" content="Language Island: a browser strategy game where Grade 3 players build an island, trade, and earn Language Tokens with French and English challenges. Local multiplayer for 2–4 players." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/components/theme.css" />
+  <link rel="stylesheet" href="assets/island.css" />
+</head>
+<body class="mfk-page">
+  <mfk-header active="learn"></mfk-header>
+  <main class="mfk-container">
+    <div class="island-hero">
+      <div style="font-size:3rem">🏝️</div>
+      <h1>Language Island</h1>
+      <p>Three explorers. One island. Build villages, trade, and win — with French and English as your secret weapons. Language challenges earn tokens; tokens win the game.</p>
+    </div>
+
+    <section class="card" aria-label="Start">
+      <h2>Start playing</h2>
+      <p>Local multiplayer on one device — 2 to 4 players sharing the same screen. No accounts, no ads, nothing leaves this device.</p>
+      <div class="menu-buttons">
+        <button class="btn big" id="btn-continue" style="display:none">▶️ Continue saved game</button>
+        <button class="btn big" id="btn-new">🏝️ New game</button>
+        <button class="btn ghost big" id="btn-how">❓ How to play</button>
+      </div>
+      <p id="save-note" style="display:none"></p>
+    </section>
+
+    <section class="card" id="setup-card" style="display:none" aria-label="Game setup">
+      <h2>Set up your island</h2>
+      <p>Parents: set each player's levels below. Levels are per skill, not per child — a strong reader can be Level 3 in reading and Level 1 in writing.</p>
+      <div class="field-row">
+        <div><label for="cfg-players">Players</label>
+          <select id="cfg-players"><option value="2">2 players</option><option value="3" selected>3 players</option><option value="4">4 players</option></select></div>
+        <div><label for="cfg-lang">Language mode</label>
+          <select id="cfg-lang"><option value="mixed" selected>Bilingual (French + English)</option><option value="fr">French Immersion</option><option value="en">English</option></select></div>
+        <div><label for="cfg-mode">Game mode</label>
+          <select id="cfg-mode"><option value="standard" selected>Standard</option><option value="adventure">Language Adventure (+1 token per challenge)</option><option value="relaxed">Relaxed Family (hints first)</option></select></div>
+        <div><label for="cfg-vp">Win at</label>
+          <select id="cfg-vp"><option value="7">7 victory points (shorter)</option><option value="10" selected>10 victory points</option></select></div>
+      </div>
+      <div class="setup-grid" id="players-setup"></div>
+      <div class="menu-buttons" style="justify-content:flex-start">
+        <button class="btn big" id="btn-start">⛵ Start the adventure!</button>
+      </div>
+    </section>
+
+    <section class="card" aria-label="How the game works">
+      <h2>How a turn works</h2>
+      <p><strong>1. Roll</strong> the dice — matching island tiles give resources to nearby settlements. &nbsp;<strong>2. Challenge</strong> (optional) — pick a Word Quest, Reading Detective, Writing Workshop, Speak &amp; Trade, or Mystery Quest to earn Language Tokens. Skipping is free. &nbsp;<strong>3. Trade</strong> with the bank (4:1) or another player. &nbsp;<strong>4. Build</strong> roads, settlements, and Village Centers. &nbsp;<strong>5. End turn.</strong></p>
+      <p><strong>Costs:</strong> 🛤️ Road = 1 wood + 1 brick · 🏠 Settlement = 1 wood + 1 brick + 1 wool + 1 grain (1 VP) · 🏰 Village Center = 2 grain + 3 stone (upgrades a settlement, +1 VP, double resources). <strong>Tokens:</strong> 1 token = 1 resource · 2 tokens = a Mystery Quest · 4 tokens = 1 bonus victory point (max 2 per player).</p>
+      <p>Your game saves automatically after every action — refresh the page and continue right where you left off.</p>
+    </section>
+    <a class="back-link" href="/learn/">← Back to Learn</a>
+  </main>
+  <mfk-footer></mfk-footer>
+
+  <div class="modal" id="modal" role="dialog" aria-modal="true"><div class="modal-body" id="modal-body"></div></div>
+
+  <script src="/components/load.js" data-mfk-active="learn"></script>
+  <script>
+    (function () {
+      "use strict";
+      var AVATARS = ["🧭", "🔬", "🏴‍☠️", "🧙", "🦊", "⚔️", "🚀", "🧑‍🎨"];
+      var COLORS = ["#e03131", "#1971c2", "#2f9e44", "#f08c00"];
+      var NAMES = ["Alex", "Maya", "Leo", "Zoe"];
+      function levelSelect(id, val) {
+        var opts = [1, 2, 3].map(function (n) { return '<option value="' + n + '"' + (n === val ? " selected" : "") + ">Level " + n + "</option>"; }).join("");
+        return '<select id="' + id + '">' + opts + "</select>";
+      }
+      function renderSetup() {
+        var n = parseInt(document.getElementById("cfg-players").value, 10);
+        var html = "";
+        for (var i = 0; i < n; i++) {
+          html += '<div class="player-setup"><h3>' + AVATARS[i] + ' Player ' + (i + 1) + '</h3>' +
+            '<label>Name</label><input type="text" id="p-name-' + i + '" value="' + NAMES[i] + '" maxlength="20" />' +
+            '<label>Avatar</label><select id="p-avatar-' + i + '">' + AVATARS.map(function (a) { return '<option' + (a === AVATARS[i] ? " selected" : "") + ">" + a + "</option>"; }).join("") + "</select>" +
+            '<label>Colour</label><select id="p-color-' + i + '">' + COLORS.map(function (c, ci) { return '<option value="' + c + '"' + (ci === i ? " selected" : "") + ">" + ["Red", "Blue", "Green", "Orange"][ci] + "</option>"; }).join("") + "</select>" +
+            '<label>Levels — French</label><div class="level-grid">' +
+            '<span>Vocabulary</span>' + levelSelect("p-frvocab-" + i, 2) +
+            '<span>Reading</span>' + levelSelect("p-frread-" + i, 1) +
+            '<span>Writing</span>' + levelSelect("p-frwrite-" + i, 1) + "</div>" +
+            '<label>Levels — English</label><div class="level-grid">' +
+            '<span>Vocabulary</span>' + levelSelect("p-envocab-" + i, 3) +
+            '<span>Reading</span>' + levelSelect("p-enread-" + i, 3) +
+            '<span>Writing</span>' + levelSelect("p-enwrite-" + i, 2) + "</div></div>";
+        }
+        document.getElementById("players-setup").innerHTML = html;
+      }
+      document.getElementById("cfg-players").addEventListener("change", renderSetup);
+      document.getElementById("btn-new").addEventListener("click", function () {
+        document.getElementById("setup-card").style.display = "block";
+        renderSetup();
+        document.getElementById("setup-card").scrollIntoView({ behavior: "smooth" });
+      });
+      document.getElementById("btn-start").addEventListener("click", function () {
+        var n = parseInt(document.getElementById("cfg-players").value, 10);
+        var players = [];
+        for (var i = 0; i < n; i++) {
+          var lv = function (id) { return parseInt(document.getElementById(id).value, 10); };
+          players.push({
+            name: (document.getElementById("p-name-" + i).value || NAMES[i]).trim(),
+            avatar: document.getElementById("p-avatar-" + i).value,
+            color: document.getElementById("p-color-" + i).value,
+            levels: {
+              frVocab: lv("p-frvocab-" + i), frReading: lv("p-frread-" + i), frWriting: lv("p-frwrite-" + i),
+              enVocab: lv("p-envocab-" + i), enReading: lv("p-enread-" + i), enWriting: lv("p-enwrite-" + i)
+            }
+          });
+        }
+        var config = {
+          players: players,
+          langMode: document.getElementById("cfg-lang").value,
+          gameMode: document.getElementById("cfg-mode").value,
+          vpTarget: parseInt(document.getElementById("cfg-vp").value, 10)
+        };
+        try { localStorage.removeItem("language-island-save-v1"); } catch (e) {}
+        sessionStorage.setItem("language-island-config", JSON.stringify(config));
+        window.location.href = "game.html";
+      });
+      document.getElementById("btn-how").addEventListener("click", function () {
+        var m = document.getElementById("modal");
+        document.getElementById("modal-body").innerHTML = '<h2>How to play Language Island</h2>' +
+          '<p>Three explorers arrive on an island. Roll dice to collect wood, brick, wool, grain and stone. Build roads and settlements to reach 10 victory points — and complete French and English challenges to earn Language Tokens that buy resources, quests, and bonus points.</p>' +
+          '<p><strong>Settlements</strong> go on the dots where tiles meet. A settlement must not sit right next to another settlement, and new settlements must connect to your roads. <strong>Roads</strong> go on the lines between dots, connected to your settlements or roads.</p>' +
+          '<p><strong>Challenges are optional.</strong> Wrong answers never take resources away — you get a hint and a second try. Writing and speaking are checked by a parent or another player, not by a computer.</p>' +
+          '<button class="btn" id="how-close">Got it!</button>';
+        m.classList.add("show");
+        document.getElementById("how-close").addEventListener("click", function () { m.classList.remove("show"); });
+        m.addEventListener("click", function (e) { if (e.target.id === "modal") m.classList.remove("show"); });
+      });
+      // Continue button if a save exists.
+      try {
+        var raw = localStorage.getItem("language-island-save-v1");
+        if (raw) {
+          var s = JSON.parse(raw);
+          var btn = document.getElementById("btn-continue");
+          btn.style.display = "";
+          document.getElementById("save-note").style.display = "block";
+          document.getElementById("save-note").textContent = "Saved game found: " + s.players.map(function (p) { return p.name + " (" + p.vp + " VP)"; }).join(" · ") + " — turn: " + s.players[s.turn].name + ".";
+          btn.addEventListener("click", function () { window.location.href = "game.html"; });
+        }
+      } catch (e) {}
+    })();
+  </script>
+  <script src="/components/analytics.js"></script>
+</body>
+</html>

@@ -1,0 +1,3608 @@
+{
+  "vocab": [
+    {
+      "id": "fr-vocab-01",
+      "lang": "fr",
+      "category": "vocabulary",
+      "skill": "vocabulary",
+      "level": 1,
+      "prompt": "What does « le chien » mean in English?",
+      "choices": [
+        "moon",
+        "adventure",
+        "wind",
+        "dog"
+      ],
+      "answer": 3,
+      "hint": "Think about the island word list. « le chien » is something you have seen in the game.",
+      "reward": 1,
+      "tags": [
+        "animals"
+      ]
+    },
+    {
+      "id": "fr-vocab-02",
+      "lang": "fr",
+      "category": "vocabulary",
+      "skill": "vocabulary",
+      "level": 1,
+      "prompt": "What does « le chat » mean in English?",
+      "choices": [
+        "rabbit",
+        "flower",
+        "cat",
+        "fox"
+      ],
+      "answer": 2,
+      "hint": "Think about the island word list. « le chat » is something you have seen in the game.",
+      "reward": 1,
+      "tags": [
+        "animals"
+      ]
+    },
+    {
+      "id": "fr-vocab-03",
+      "lang": "fr",
+      "category": "vocabulary",
+      "skill": "vocabulary",
+      "level": 1,
+      "prompt": "What does « la maison » mean in English?",
+      "choices": [
+        "mum",
+        "book",
+        "dog",
+        "house"
+      ],
+      "answer": 3,
+      "hint": "Think about the island word list. « la maison » is something you have seen in the game.",
+      "reward": 1,
+      "tags": [
+        "home"
+      ]
+    },
+    {
+      "id": "fr-vocab-04",
+      "lang": "fr",
+      "category": "vocabulary",
+      "skill": "vocabulary",
+      "level": 1,
+      "prompt": "What does « le soleil » mean in English?",
+      "choices": [
+        "book",
+        "secret",
+        "sun",
+        "boat"
+      ],
+      "answer": 2,
+      "hint": "Think about the island word list. « le soleil » is something you have seen in the game.",
+      "reward": 1,
+      "tags": [
+        "nature"
+      ]
+    },
+    {
+      "id": "fr-vocab-05",
+      "lang": "fr",
+      "category": "vocabulary",
+      "skill": "vocabulary",
+      "level": 1,
+      "prompt": "What does « la lune » mean in English?",
+      "choices": [
+        "thunder",
+        "moon",
+        "discovery",
+        "bravery"
+      ],
+      "answer": 1,
+      "hint": "Think about the island word list. « la lune » is something you have seen in the game.",
+      "reward": 1,
+      "tags": [
+        "nature"
+      ]
+    },
+    {
+      "id": "fr-vocab-06",
+      "lang": "fr",
+      "category": "vocabulary",
+      "skill": "vocabulary",
+      "level": 1,
+      "prompt": "What does « le pain » mean in English?",
+      "choices": [
+        "mountain",
+        "adventure",
+        "discovery",
+        "bread"
+      ],
+      "answer": 3,
+      "hint": "Think about the island word list. « le pain » is something you have seen in the game.",
+      "reward": 1,
+      "tags": [
+        "food"
+      ]
+    },
+    {
+      "id": "fr-vocab-07",
+      "lang": "fr",
+      "category": "vocabulary",
+      "skill": "vocabulary",
+      "level": 1,
+      "prompt": "What does « le lait » mean in English?",
+      "choices": [
+        "wind",
+        "moon",
+        "milk",
+        "discovery"
+      ],
+      "answer": 2,
+      "hint": "Think about the island word list. « le lait » is something you have seen in the game.",
+      "reward": 1,
+      "tags": [
+        "food"
+      ]
+    },
+    {
+      "id": "fr-vocab-08",
+      "lang": "fr",
+      "category": "vocabulary",
+      "skill": "vocabulary",
+      "level": 1,
+      "prompt": "What does « la pomme » mean in English?",
+      "choices": [
+        "apple",
+        "garden",
+        "moon",
+        "river"
+      ],
+      "answer": 0,
+      "hint": "Think about the island word list. « la pomme » is something you have seen in the game.",
+      "reward": 1,
+      "tags": [
+        "food"
+      ]
+    },
+    {
+      "id": "fr-vocab-09",
+      "lang": "fr",
+      "category": "vocabulary",
+      "skill": "vocabulary",
+      "level": 1,
+      "prompt": "What does « le livre » mean in English?",
+      "choices": [
+        "snow",
+        "book",
+        "rabbit",
+        "wisdom"
+      ],
+      "answer": 1,
+      "hint": "Think about the island word list. « le livre » is something you have seen in the game.",
+      "reward": 1,
+      "tags": [
+        "school"
+      ]
+    },
+    {
+      "id": "fr-vocab-10",
+      "lang": "fr",
+      "category": "vocabulary",
+      "skill": "vocabulary",
+      "level": 1,
+      "prompt": "What does « l'école » mean in English?",
+      "choices": [
+        "bird",
+        "milk",
+        "school",
+        "boat"
+      ],
+      "answer": 2,
+      "hint": "Think about the island word list. « l'école » is something you have seen in the game.",
+      "reward": 1,
+      "tags": [
+        "school"
+      ]
+    },
+    {
+      "id": "fr-vocab-11",
+      "lang": "fr",
+      "category": "vocabulary",
+      "skill": "vocabulary",
+      "level": 1,
+      "prompt": "What does « la maman » mean in English?",
+      "choices": [
+        "market",
+        "boat",
+        "discovery",
+        "mum"
+      ],
+      "answer": 3,
+      "hint": "Think about the island word list. « la maman » is something you have seen in the game.",
+      "reward": 1,
+      "tags": [
+        "family"
+      ]
+    },
+    {
+      "id": "fr-vocab-12",
+      "lang": "fr",
+      "category": "vocabulary",
+      "skill": "vocabulary",
+      "level": 1,
+      "prompt": "What does « le papa » mean in English?",
+      "choices": [
+        "secret",
+        "dad",
+        "rabbit",
+        "happiness"
+      ],
+      "answer": 1,
+      "hint": "Think about the island word list. « le papa » is something you have seen in the game.",
+      "reward": 1,
+      "tags": [
+        "family"
+      ]
+    },
+    {
+      "id": "fr-vocab-13",
+      "lang": "fr",
+      "category": "vocabulary",
+      "skill": "vocabulary",
+      "level": 1,
+      "prompt": "What does « le poisson » mean in English?",
+      "choices": [
+        "apple",
+        "fish",
+        "mountain",
+        "snow"
+      ],
+      "answer": 1,
+      "hint": "Think about the island word list. « le poisson » is something you have seen in the game.",
+      "reward": 1,
+      "tags": [
+        "animals"
+      ]
+    },
+    {
+      "id": "fr-vocab-14",
+      "lang": "fr",
+      "category": "vocabulary",
+      "skill": "vocabulary",
+      "level": 1,
+      "prompt": "What does « l'oiseau » mean in English?",
+      "choices": [
+        "bird",
+        "wind",
+        "boat",
+        "mountain"
+      ],
+      "answer": 0,
+      "hint": "Think about the island word list. « l'oiseau » is something you have seen in the game.",
+      "reward": 1,
+      "tags": [
+        "animals"
+      ]
+    },
+    {
+      "id": "fr-vocab-15",
+      "lang": "fr",
+      "category": "vocabulary",
+      "skill": "vocabulary",
+      "level": 1,
+      "prompt": "What does « la fleur » mean in English?",
+      "choices": [
+        "wind",
+        "wisdom",
+        "flower",
+        "rain"
+      ],
+      "answer": 2,
+      "hint": "Think about the island word list. « la fleur » is something you have seen in the game.",
+      "reward": 1,
+      "tags": [
+        "nature"
+      ]
+    },
+    {
+      "id": "fr-vocab-16",
+      "lang": "fr",
+      "category": "vocabulary",
+      "skill": "vocabulary",
+      "level": 2,
+      "prompt": "What does « le renard » mean in English?",
+      "choices": [
+        "fox",
+        "wind",
+        "kindness",
+        "bravery"
+      ],
+      "answer": 0,
+      "hint": "Think about the island word list. « le renard » is something you have seen in the game.",
+      "reward": 1,
+      "tags": [
+        "animals"
+      ]
+    },
+    {
+      "id": "fr-vocab-17",
+      "lang": "fr",
+      "category": "vocabulary",
+      "skill": "vocabulary",
+      "level": 2,
+      "prompt": "What does « le lapin » mean in English?",
+      "choices": [
+        "rabbit",
+        "journey",
+        "mum",
+        "bird"
+      ],
+      "answer": 0,
+      "hint": "Think about the island word list. « le lapin » is something you have seen in the game.",
+      "reward": 1,
+      "tags": [
+        "animals"
+      ]
+    },
+    {
+      "id": "fr-vocab-18",
+      "lang": "fr",
+      "category": "vocabulary",
+      "skill": "vocabulary",
+      "level": 2,
+      "prompt": "What does « la forêt » mean in English?",
+      "choices": [
+        "cat",
+        "mountain",
+        "bread",
+        "forest"
+      ],
+      "answer": 3,
+      "hint": "Think about the island word list. « la forêt » is something you have seen in the game.",
+      "reward": 1,
+      "tags": [
+        "nature"
+      ]
+    },
+    {
+      "id": "fr-vocab-19",
+      "lang": "fr",
+      "category": "vocabulary",
+      "skill": "vocabulary",
+      "level": 2,
+      "prompt": "What does « la rivière » mean in English?",
+      "choices": [
+        "river",
+        "adventure",
+        "moon",
+        "discovery"
+      ],
+      "answer": 0,
+      "hint": "Think about the island word list. « la rivière » is something you have seen in the game.",
+      "reward": 1,
+      "tags": [
+        "nature"
+      ]
+    },
+    {
+      "id": "fr-vocab-20",
+      "lang": "fr",
+      "category": "vocabulary",
+      "skill": "vocabulary",
+      "level": 2,
+      "prompt": "What does « le bateau » mean in English?",
+      "choices": [
+        "kitchen",
+        "rabbit",
+        "river",
+        "boat"
+      ],
+      "answer": 3,
+      "hint": "Think about the island word list. « le bateau » is something you have seen in the game.",
+      "reward": 1,
+      "tags": [
+        "transport"
+      ]
+    },
+    {
+      "id": "fr-vocab-21",
+      "lang": "fr",
+      "category": "vocabulary",
+      "skill": "vocabulary",
+      "level": 2,
+      "prompt": "What does « le château » mean in English?",
+      "choices": [
+        "forest",
+        "discovery",
+        "bird",
+        "castle"
+      ],
+      "answer": 3,
+      "hint": "Think about the island word list. « le château » is something you have seen in the game.",
+      "reward": 1,
+      "tags": [
+        "island"
+      ]
+    },
+    {
+      "id": "fr-vocab-22",
+      "lang": "fr",
+      "category": "vocabulary",
+      "skill": "vocabulary",
+      "level": 2,
+      "prompt": "What does « le trésor » mean in English?",
+      "choices": [
+        "treasure",
+        "fish",
+        "thunder",
+        "wisdom"
+      ],
+      "answer": 0,
+      "hint": "Think about the island word list. « le trésor » is something you have seen in the game.",
+      "reward": 1,
+      "tags": [
+        "island"
+      ]
+    },
+    {
+      "id": "fr-vocab-23",
+      "lang": "fr",
+      "category": "vocabulary",
+      "skill": "vocabulary",
+      "level": 2,
+      "prompt": "What does « la pluie » mean in English?",
+      "choices": [
+        "fish",
+        "bravery",
+        "rabbit",
+        "rain"
+      ],
+      "answer": 3,
+      "hint": "Think about the island word list. « la pluie » is something you have seen in the game.",
+      "reward": 1,
+      "tags": [
+        "weather"
+      ]
+    },
+    {
+      "id": "fr-vocab-24",
+      "lang": "fr",
+      "category": "vocabulary",
+      "skill": "vocabulary",
+      "level": 2,
+      "prompt": "What does « la neige » mean in English?",
+      "choices": [
+        "happiness",
+        "snow",
+        "school",
+        "boat"
+      ],
+      "answer": 1,
+      "hint": "Think about the island word list. « la neige » is something you have seen in the game.",
+      "reward": 1,
+      "tags": [
+        "weather"
+      ]
+    },
+    {
+      "id": "fr-vocab-25",
+      "lang": "fr",
+      "category": "vocabulary",
+      "skill": "vocabulary",
+      "level": 2,
+      "prompt": "What does « le vent » mean in English?",
+      "choices": [
+        "happiness",
+        "sun",
+        "wind",
+        "snow"
+      ],
+      "answer": 2,
+      "hint": "Think about the island word list. « le vent » is something you have seen in the game.",
+      "reward": 1,
+      "tags": [
+        "weather"
+      ]
+    },
+    {
+      "id": "fr-vocab-26",
+      "lang": "fr",
+      "category": "vocabulary",
+      "skill": "vocabulary",
+      "level": 2,
+      "prompt": "What does « le jardin » mean in English?",
+      "choices": [
+        "flower",
+        "mystery",
+        "forest",
+        "garden"
+      ],
+      "answer": 3,
+      "hint": "Think about the island word list. « le jardin » is something you have seen in the game.",
+      "reward": 1,
+      "tags": [
+        "home"
+      ]
+    },
+    {
+      "id": "fr-vocab-27",
+      "lang": "fr",
+      "category": "vocabulary",
+      "skill": "vocabulary",
+      "level": 2,
+      "prompt": "What does « la cuisine » mean in English?",
+      "choices": [
+        "milk",
+        "snow",
+        "kitchen",
+        "rain"
+      ],
+      "answer": 2,
+      "hint": "Think about the island word list. « la cuisine » is something you have seen in the game.",
+      "reward": 1,
+      "tags": [
+        "home"
+      ]
+    },
+    {
+      "id": "fr-vocab-28",
+      "lang": "fr",
+      "category": "vocabulary",
+      "skill": "vocabulary",
+      "level": 2,
+      "prompt": "What does « le vélo » mean in English?",
+      "choices": [
+        "mum",
+        "mountain",
+        "happiness",
+        "bicycle"
+      ],
+      "answer": 3,
+      "hint": "Think about the island word list. « le vélo » is something you have seen in the game.",
+      "reward": 1,
+      "tags": [
+        "transport"
+      ]
+    },
+    {
+      "id": "fr-vocab-29",
+      "lang": "fr",
+      "category": "vocabulary",
+      "skill": "vocabulary",
+      "level": 2,
+      "prompt": "What does « la montagne » mean in English?",
+      "choices": [
+        "mountain",
+        "rabbit",
+        "bicycle",
+        "wisdom"
+      ],
+      "answer": 0,
+      "hint": "Think about the island word list. « la montagne » is something you have seen in the game.",
+      "reward": 1,
+      "tags": [
+        "nature"
+      ]
+    },
+    {
+      "id": "fr-vocab-30",
+      "lang": "fr",
+      "category": "vocabulary",
+      "skill": "vocabulary",
+      "level": 2,
+      "prompt": "What does « le marché » mean in English?",
+      "choices": [
+        "milk",
+        "fox",
+        "market",
+        "mountain"
+      ],
+      "answer": 2,
+      "hint": "Think about the island word list. « le marché » is something you have seen in the game.",
+      "reward": 1,
+      "tags": [
+        "island"
+      ]
+    },
+    {
+      "id": "fr-vocab-31",
+      "lang": "fr",
+      "category": "vocabulary",
+      "skill": "vocabulary",
+      "level": 3,
+      "prompt": "What does « le courage » mean in English?",
+      "choices": [
+        "school",
+        "dog",
+        "bravery",
+        "mum"
+      ],
+      "answer": 2,
+      "hint": "Think about the island word list. « le courage » is something you have seen in the game.",
+      "reward": 2,
+      "tags": [
+        "feelings"
+      ]
+    },
+    {
+      "id": "fr-vocab-32",
+      "lang": "fr",
+      "category": "vocabulary",
+      "skill": "vocabulary",
+      "level": 3,
+      "prompt": "What does « la gentillesse » mean in English?",
+      "choices": [
+        "wisdom",
+        "castle",
+        "kindness",
+        "secret"
+      ],
+      "answer": 2,
+      "hint": "Think about the island word list. « la gentillesse » is something you have seen in the game.",
+      "reward": 2,
+      "tags": [
+        "feelings"
+      ]
+    },
+    {
+      "id": "fr-vocab-33",
+      "lang": "fr",
+      "category": "vocabulary",
+      "skill": "vocabulary",
+      "level": 3,
+      "prompt": "What does « le voyage » mean in English?",
+      "choices": [
+        "journey",
+        "kindness",
+        "house",
+        "sun"
+      ],
+      "answer": 0,
+      "hint": "Think about the island word list. « le voyage » is something you have seen in the game.",
+      "reward": 2,
+      "tags": [
+        "island"
+      ]
+    },
+    {
+      "id": "fr-vocab-34",
+      "lang": "fr",
+      "category": "vocabulary",
+      "skill": "vocabulary",
+      "level": 3,
+      "prompt": "What does « le mystère » mean in English?",
+      "choices": [
+        "mystery",
+        "river",
+        "school",
+        "rain"
+      ],
+      "answer": 0,
+      "hint": "Think about the island word list. « le mystère » is something you have seen in the game.",
+      "reward": 2,
+      "tags": [
+        "island"
+      ]
+    },
+    {
+      "id": "fr-vocab-35",
+      "lang": "fr",
+      "category": "vocabulary",
+      "skill": "vocabulary",
+      "level": 3,
+      "prompt": "What does « l'aventure » mean in English?",
+      "choices": [
+        "market",
+        "castle",
+        "happiness",
+        "adventure"
+      ],
+      "answer": 3,
+      "hint": "Think about the island word list. « l'aventure » is something you have seen in the game.",
+      "reward": 2,
+      "tags": [
+        "island"
+      ]
+    },
+    {
+      "id": "fr-vocab-36",
+      "lang": "fr",
+      "category": "vocabulary",
+      "skill": "vocabulary",
+      "level": 3,
+      "prompt": "What does « le secret » mean in English?",
+      "choices": [
+        "apple",
+        "dog",
+        "dad",
+        "secret"
+      ],
+      "answer": 3,
+      "hint": "Think about the island word list. « le secret » is something you have seen in the game.",
+      "reward": 2,
+      "tags": [
+        "island"
+      ]
+    },
+    {
+      "id": "fr-vocab-37",
+      "lang": "fr",
+      "category": "vocabulary",
+      "skill": "vocabulary",
+      "level": 3,
+      "prompt": "What does « la découverte » mean in English?",
+      "choices": [
+        "journey",
+        "discovery",
+        "bravery",
+        "garden"
+      ],
+      "answer": 1,
+      "hint": "Think about the island word list. « la découverte » is something you have seen in the game.",
+      "reward": 2,
+      "tags": [
+        "island"
+      ]
+    },
+    {
+      "id": "fr-vocab-38",
+      "lang": "fr",
+      "category": "vocabulary",
+      "skill": "vocabulary",
+      "level": 3,
+      "prompt": "What does « le bonheur » mean in English?",
+      "choices": [
+        "dog",
+        "bravery",
+        "kitchen",
+        "happiness"
+      ],
+      "answer": 3,
+      "hint": "Think about the island word list. « le bonheur » is something you have seen in the game.",
+      "reward": 2,
+      "tags": [
+        "feelings"
+      ]
+    },
+    {
+      "id": "fr-vocab-39",
+      "lang": "fr",
+      "category": "vocabulary",
+      "skill": "vocabulary",
+      "level": 3,
+      "prompt": "What does « la sagesse » mean in English?",
+      "choices": [
+        "wisdom",
+        "journey",
+        "boat",
+        "apple"
+      ],
+      "answer": 0,
+      "hint": "Think about the island word list. « la sagesse » is something you have seen in the game.",
+      "reward": 2,
+      "tags": [
+        "feelings"
+      ]
+    },
+    {
+      "id": "fr-vocab-40",
+      "lang": "fr",
+      "category": "vocabulary",
+      "skill": "vocabulary",
+      "level": 3,
+      "prompt": "What does « le tonnerre » mean in English?",
+      "choices": [
+        "thunder",
+        "dog",
+        "discovery",
+        "snow"
+      ],
+      "answer": 0,
+      "hint": "Think about the island word list. « le tonnerre » is something you have seen in the game.",
+      "reward": 2,
+      "tags": [
+        "weather"
+      ]
+    },
+    {
+      "id": "en-vocab-01",
+      "lang": "en",
+      "category": "vocabulary",
+      "skill": "vocabulary",
+      "level": 1,
+      "prompt": "How do you say « dog » in French?",
+      "choices": [
+        "l'île",
+        "la pomme",
+        "le chien",
+        "la plage"
+      ],
+      "answer": 2,
+      "hint": "Think about the island word list. « dog » is something you have seen in the game.",
+      "reward": 1,
+      "tags": [
+        "animals"
+      ]
+    },
+    {
+      "id": "en-vocab-02",
+      "lang": "en",
+      "category": "vocabulary",
+      "skill": "vocabulary",
+      "level": 1,
+      "prompt": "How do you say « cat » in French?",
+      "choices": [
+        "l'autobus",
+        "la gentillesse",
+        "l'oiseau",
+        "le chat"
+      ],
+      "answer": 3,
+      "hint": "Think about the island word list. « cat » is something you have seen in the game.",
+      "reward": 1,
+      "tags": [
+        "animals"
+      ]
+    },
+    {
+      "id": "en-vocab-03",
+      "lang": "en",
+      "category": "vocabulary",
+      "skill": "vocabulary",
+      "level": 1,
+      "prompt": "How do you say « bird » in French?",
+      "choices": [
+        "l'autobus",
+        "le fromage",
+        "la banane",
+        "l'oiseau"
+      ],
+      "answer": 3,
+      "hint": "Think about the island word list. « bird » is something you have seen in the game.",
+      "reward": 1,
+      "tags": [
+        "animals"
+      ]
+    },
+    {
+      "id": "en-vocab-04",
+      "lang": "en",
+      "category": "vocabulary",
+      "skill": "vocabulary",
+      "level": 1,
+      "prompt": "How do you say « fish » in French?",
+      "choices": [
+        "le livre",
+        "le frère",
+        "le médecin",
+        "le poisson"
+      ],
+      "answer": 3,
+      "hint": "Think about the island word list. « fish » is something you have seen in the game.",
+      "reward": 1,
+      "tags": [
+        "animals"
+      ]
+    },
+    {
+      "id": "en-vocab-05",
+      "lang": "en",
+      "category": "vocabulary",
+      "skill": "vocabulary",
+      "level": 1,
+      "prompt": "How do you say « apple » in French?",
+      "choices": [
+        "le fromage",
+        "la découverte",
+        "la pomme",
+        "la grenouille"
+      ],
+      "answer": 2,
+      "hint": "Think about the island word list. « apple » is something you have seen in the game.",
+      "reward": 1,
+      "tags": [
+        "food"
+      ]
+    },
+    {
+      "id": "en-vocab-06",
+      "lang": "en",
+      "category": "vocabulary",
+      "skill": "vocabulary",
+      "level": 1,
+      "prompt": "How do you say « banana » in French?",
+      "choices": [
+        "la plage",
+        "la sagesse",
+        "la banane",
+        "le bonheur"
+      ],
+      "answer": 2,
+      "hint": "Think about the island word list. « banana » is something you have seen in the game.",
+      "reward": 1,
+      "tags": [
+        "food"
+      ]
+    },
+    {
+      "id": "en-vocab-07",
+      "lang": "en",
+      "category": "vocabulary",
+      "skill": "vocabulary",
+      "level": 1,
+      "prompt": "How do you say « bread » in French?",
+      "choices": [
+        "le pain",
+        "le fromage",
+        "l'ami",
+        "le poisson"
+      ],
+      "answer": 0,
+      "hint": "Think about the island word list. « bread » is something you have seen in the game.",
+      "reward": 1,
+      "tags": [
+        "food"
+      ]
+    },
+    {
+      "id": "en-vocab-08",
+      "lang": "en",
+      "category": "vocabulary",
+      "skill": "vocabulary",
+      "level": 1,
+      "prompt": "How do you say « cheese » in French?",
+      "choices": [
+        "la gentillesse",
+        "le professeur",
+        "le courage",
+        "le fromage"
+      ],
+      "answer": 3,
+      "hint": "Think about the island word list. « cheese » is something you have seen in the game.",
+      "reward": 1,
+      "tags": [
+        "food"
+      ]
+    },
+    {
+      "id": "en-vocab-09",
+      "lang": "en",
+      "category": "vocabulary",
+      "skill": "vocabulary",
+      "level": 1,
+      "prompt": "How do you say « milk » in French?",
+      "choices": [
+        "la banane",
+        "la lune",
+        "l'oiseau",
+        "le lait"
+      ],
+      "answer": 3,
+      "hint": "Think about the island word list. « milk » is something you have seen in the game.",
+      "reward": 1,
+      "tags": [
+        "food"
+      ]
+    },
+    {
+      "id": "en-vocab-10",
+      "lang": "en",
+      "category": "vocabulary",
+      "skill": "vocabulary",
+      "level": 1,
+      "prompt": "How do you say « book » in French?",
+      "choices": [
+        "le train",
+        "le courage",
+        "le chien",
+        "le livre"
+      ],
+      "answer": 3,
+      "hint": "Think about the island word list. « book » is something you have seen in the game.",
+      "reward": 1,
+      "tags": [
+        "school"
+      ]
+    },
+    {
+      "id": "en-vocab-11",
+      "lang": "en",
+      "category": "vocabulary",
+      "skill": "vocabulary",
+      "level": 1,
+      "prompt": "How do you say « school » in French?",
+      "choices": [
+        "le pain",
+        "la pomme",
+        "l'école",
+        "la plage"
+      ],
+      "answer": 2,
+      "hint": "Think about the island word list. « school » is something you have seen in the game.",
+      "reward": 1,
+      "tags": [
+        "school"
+      ]
+    },
+    {
+      "id": "en-vocab-12",
+      "lang": "en",
+      "category": "vocabulary",
+      "skill": "vocabulary",
+      "level": 1,
+      "prompt": "How do you say « house » in French?",
+      "choices": [
+        "le train",
+        "la maison",
+        "le mystère",
+        "la lune"
+      ],
+      "answer": 1,
+      "hint": "Think about the island word list. « house » is something you have seen in the game.",
+      "reward": 1,
+      "tags": [
+        "home"
+      ]
+    },
+    {
+      "id": "en-vocab-13",
+      "lang": "en",
+      "category": "vocabulary",
+      "skill": "vocabulary",
+      "level": 1,
+      "prompt": "How do you say « sun » in French?",
+      "choices": [
+        "le soleil",
+        "le mystère",
+        "l'école",
+        "le pont"
+      ],
+      "answer": 0,
+      "hint": "Think about the island word list. « sun » is something you have seen in the game.",
+      "reward": 1,
+      "tags": [
+        "nature"
+      ]
+    },
+    {
+      "id": "en-vocab-14",
+      "lang": "en",
+      "category": "vocabulary",
+      "skill": "vocabulary",
+      "level": 1,
+      "prompt": "How do you say « moon » in French?",
+      "choices": [
+        "le fromage",
+        "la fleur",
+        "la lune",
+        "le bonheur"
+      ],
+      "answer": 2,
+      "hint": "Think about the island word list. « moon » is something you have seen in the game.",
+      "reward": 1,
+      "tags": [
+        "nature"
+      ]
+    },
+    {
+      "id": "en-vocab-15",
+      "lang": "en",
+      "category": "vocabulary",
+      "skill": "vocabulary",
+      "level": 1,
+      "prompt": "How do you say « flower » in French?",
+      "choices": [
+        "la fleur",
+        "la voiture",
+        "le chien",
+        "le voyage"
+      ],
+      "answer": 0,
+      "hint": "Think about the island word list. « flower » is something you have seen in the game.",
+      "reward": 1,
+      "tags": [
+        "nature"
+      ]
+    },
+    {
+      "id": "en-vocab-16",
+      "lang": "en",
+      "category": "vocabulary",
+      "skill": "vocabulary",
+      "level": 2,
+      "prompt": "How do you say « frog » in French?",
+      "choices": [
+        "le chien",
+        "le frère",
+        "la grenouille",
+        "le pain"
+      ],
+      "answer": 2,
+      "hint": "Think about the island word list. « frog » is something you have seen in the game.",
+      "reward": 1,
+      "tags": [
+        "animals"
+      ]
+    },
+    {
+      "id": "en-vocab-17",
+      "lang": "en",
+      "category": "vocabulary",
+      "skill": "vocabulary",
+      "level": 2,
+      "prompt": "How do you say « butterfly » in French?",
+      "choices": [
+        "le papillon",
+        "la sœur",
+        "l'oiseau",
+        "le cheval"
+      ],
+      "answer": 0,
+      "hint": "Think about the island word list. « butterfly » is something you have seen in the game.",
+      "reward": 1,
+      "tags": [
+        "animals"
+      ]
+    },
+    {
+      "id": "en-vocab-18",
+      "lang": "en",
+      "category": "vocabulary",
+      "skill": "vocabulary",
+      "level": 2,
+      "prompt": "How do you say « turtle » in French?",
+      "choices": [
+        "le fromage",
+        "l'aventure",
+        "la tortue",
+        "le chat"
+      ],
+      "answer": 2,
+      "hint": "Think about the island word list. « turtle » is something you have seen in the game.",
+      "reward": 1,
+      "tags": [
+        "animals"
+      ]
+    },
+    {
+      "id": "en-vocab-19",
+      "lang": "en",
+      "category": "vocabulary",
+      "skill": "vocabulary",
+      "level": 2,
+      "prompt": "How do you say « beach » in French?",
+      "choices": [
+        "la plage",
+        "l'oiseau",
+        "le secret",
+        "l'ami"
+      ],
+      "answer": 0,
+      "hint": "Think about the island word list. « beach » is something you have seen in the game.",
+      "reward": 1,
+      "tags": [
+        "nature"
+      ]
+    },
+    {
+      "id": "en-vocab-20",
+      "lang": "en",
+      "category": "vocabulary",
+      "skill": "vocabulary",
+      "level": 2,
+      "prompt": "How do you say « island » in French?",
+      "choices": [
+        "le pont",
+        "l'île",
+        "le train",
+        "la sœur"
+      ],
+      "answer": 1,
+      "hint": "Think about the island word list. « island » is something you have seen in the game.",
+      "reward": 1,
+      "tags": [
+        "island"
+      ]
+    },
+    {
+      "id": "en-vocab-21",
+      "lang": "en",
+      "category": "vocabulary",
+      "skill": "vocabulary",
+      "level": 2,
+      "prompt": "How do you say « bridge » in French?",
+      "choices": [
+        "le bonheur",
+        "la voiture",
+        "le pont",
+        "le train"
+      ],
+      "answer": 2,
+      "hint": "Think about the island word list. « bridge » is something you have seen in the game.",
+      "reward": 1,
+      "tags": [
+        "island"
+      ]
+    },
+    {
+      "id": "en-vocab-22",
+      "lang": "en",
+      "category": "vocabulary",
+      "skill": "vocabulary",
+      "level": 2,
+      "prompt": "How do you say « train » in French?",
+      "choices": [
+        "l'oiseau",
+        "le train",
+        "la banane",
+        "l'autobus"
+      ],
+      "answer": 1,
+      "hint": "Think about the island word list. « train » is something you have seen in the game.",
+      "reward": 1,
+      "tags": [
+        "transport"
+      ]
+    },
+    {
+      "id": "en-vocab-23",
+      "lang": "en",
+      "category": "vocabulary",
+      "skill": "vocabulary",
+      "level": 2,
+      "prompt": "How do you say « car » in French?",
+      "choices": [
+        "le chat",
+        "la maison",
+        "la voiture",
+        "le bonheur"
+      ],
+      "answer": 2,
+      "hint": "Think about the island word list. « car » is something you have seen in the game.",
+      "reward": 1,
+      "tags": [
+        "transport"
+      ]
+    },
+    {
+      "id": "en-vocab-24",
+      "lang": "en",
+      "category": "vocabulary",
+      "skill": "vocabulary",
+      "level": 2,
+      "prompt": "How do you say « bus » in French?",
+      "choices": [
+        "le médecin",
+        "l'autobus",
+        "le tonnerre",
+        "le train"
+      ],
+      "answer": 1,
+      "hint": "Think about the island word list. « bus » is something you have seen in the game.",
+      "reward": 1,
+      "tags": [
+        "transport"
+      ]
+    },
+    {
+      "id": "en-vocab-25",
+      "lang": "en",
+      "category": "vocabulary",
+      "skill": "vocabulary",
+      "level": 2,
+      "prompt": "How do you say « doctor » in French?",
+      "choices": [
+        "la sœur",
+        "la pomme",
+        "l'autobus",
+        "le médecin"
+      ],
+      "answer": 3,
+      "hint": "Think about the island word list. « doctor » is something you have seen in the game.",
+      "reward": 1,
+      "tags": [
+        "people"
+      ]
+    },
+    {
+      "id": "en-vocab-26",
+      "lang": "en",
+      "category": "vocabulary",
+      "skill": "vocabulary",
+      "level": 2,
+      "prompt": "How do you say « teacher » in French?",
+      "choices": [
+        "le papillon",
+        "la voiture",
+        "la gentillesse",
+        "le professeur"
+      ],
+      "answer": 3,
+      "hint": "Think about the island word list. « teacher » is something you have seen in the game.",
+      "reward": 1,
+      "tags": [
+        "school"
+      ]
+    },
+    {
+      "id": "en-vocab-27",
+      "lang": "en",
+      "category": "vocabulary",
+      "skill": "vocabulary",
+      "level": 2,
+      "prompt": "How do you say « friend » in French?",
+      "choices": [
+        "le train",
+        "l'ami",
+        "le fromage",
+        "l'île"
+      ],
+      "answer": 1,
+      "hint": "Think about the island word list. « friend » is something you have seen in the game.",
+      "reward": 1,
+      "tags": [
+        "family"
+      ]
+    },
+    {
+      "id": "en-vocab-28",
+      "lang": "en",
+      "category": "vocabulary",
+      "skill": "vocabulary",
+      "level": 2,
+      "prompt": "How do you say « brother » in French?",
+      "choices": [
+        "le pain",
+        "la sagesse",
+        "le train",
+        "le frère"
+      ],
+      "answer": 3,
+      "hint": "Think about the island word list. « brother » is something you have seen in the game.",
+      "reward": 1,
+      "tags": [
+        "family"
+      ]
+    },
+    {
+      "id": "en-vocab-29",
+      "lang": "en",
+      "category": "vocabulary",
+      "skill": "vocabulary",
+      "level": 2,
+      "prompt": "How do you say « sister » in French?",
+      "choices": [
+        "la fleur",
+        "le pain",
+        "le mystère",
+        "la sœur"
+      ],
+      "answer": 3,
+      "hint": "Think about the island word list. « sister » is something you have seen in the game.",
+      "reward": 1,
+      "tags": [
+        "family"
+      ]
+    },
+    {
+      "id": "en-vocab-30",
+      "lang": "en",
+      "category": "vocabulary",
+      "skill": "vocabulary",
+      "level": 2,
+      "prompt": "How do you say « horse » in French?",
+      "choices": [
+        "le cheval",
+        "le fromage",
+        "la gentillesse",
+        "le professeur"
+      ],
+      "answer": 0,
+      "hint": "Think about the island word list. « horse » is something you have seen in the game.",
+      "reward": 1,
+      "tags": [
+        "animals"
+      ]
+    },
+    {
+      "id": "en-vocab-31",
+      "lang": "en",
+      "category": "vocabulary",
+      "skill": "vocabulary",
+      "level": 3,
+      "prompt": "How do you say « bravery » in French?",
+      "choices": [
+        "le courage",
+        "le tonnerre",
+        "la voiture",
+        "le frère"
+      ],
+      "answer": 0,
+      "hint": "Think about the island word list. « bravery » is something you have seen in the game.",
+      "reward": 2,
+      "tags": [
+        "feelings"
+      ]
+    },
+    {
+      "id": "en-vocab-32",
+      "lang": "en",
+      "category": "vocabulary",
+      "skill": "vocabulary",
+      "level": 3,
+      "prompt": "How do you say « kindness » in French?",
+      "choices": [
+        "la gentillesse",
+        "le mystère",
+        "la voiture",
+        "le livre"
+      ],
+      "answer": 0,
+      "hint": "Think about the island word list. « kindness » is something you have seen in the game.",
+      "reward": 2,
+      "tags": [
+        "feelings"
+      ]
+    },
+    {
+      "id": "en-vocab-33",
+      "lang": "en",
+      "category": "vocabulary",
+      "skill": "vocabulary",
+      "level": 3,
+      "prompt": "How do you say « journey » in French?",
+      "choices": [
+        "la grenouille",
+        "le pain",
+        "le voyage",
+        "la tortue"
+      ],
+      "answer": 2,
+      "hint": "Think about the island word list. « journey » is something you have seen in the game.",
+      "reward": 2,
+      "tags": [
+        "island"
+      ]
+    },
+    {
+      "id": "en-vocab-34",
+      "lang": "en",
+      "category": "vocabulary",
+      "skill": "vocabulary",
+      "level": 3,
+      "prompt": "How do you say « mystery » in French?",
+      "choices": [
+        "la gentillesse",
+        "le mystère",
+        "le courage",
+        "le voyage"
+      ],
+      "answer": 1,
+      "hint": "Think about the island word list. « mystery » is something you have seen in the game.",
+      "reward": 2,
+      "tags": [
+        "island"
+      ]
+    },
+    {
+      "id": "en-vocab-35",
+      "lang": "en",
+      "category": "vocabulary",
+      "skill": "vocabulary",
+      "level": 3,
+      "prompt": "How do you say « adventure » in French?",
+      "choices": [
+        "le train",
+        "l'aventure",
+        "la grenouille",
+        "le livre"
+      ],
+      "answer": 1,
+      "hint": "Think about the island word list. « adventure » is something you have seen in the game.",
+      "reward": 2,
+      "tags": [
+        "island"
+      ]
+    },
+    {
+      "id": "en-vocab-36",
+      "lang": "en",
+      "category": "vocabulary",
+      "skill": "vocabulary",
+      "level": 3,
+      "prompt": "How do you say « secret » in French?",
+      "choices": [
+        "le secret",
+        "le pain",
+        "le courage",
+        "l'école"
+      ],
+      "answer": 0,
+      "hint": "Think about the island word list. « secret » is something you have seen in the game.",
+      "reward": 2,
+      "tags": [
+        "island"
+      ]
+    },
+    {
+      "id": "en-vocab-37",
+      "lang": "en",
+      "category": "vocabulary",
+      "skill": "vocabulary",
+      "level": 3,
+      "prompt": "How do you say « discovery » in French?",
+      "choices": [
+        "le secret",
+        "la découverte",
+        "le tonnerre",
+        "la pomme"
+      ],
+      "answer": 1,
+      "hint": "Think about the island word list. « discovery » is something you have seen in the game.",
+      "reward": 2,
+      "tags": [
+        "island"
+      ]
+    },
+    {
+      "id": "en-vocab-38",
+      "lang": "en",
+      "category": "vocabulary",
+      "skill": "vocabulary",
+      "level": 3,
+      "prompt": "How do you say « happiness » in French?",
+      "choices": [
+        "la sagesse",
+        "le poisson",
+        "le bonheur",
+        "le soleil"
+      ],
+      "answer": 2,
+      "hint": "Think about the island word list. « happiness » is something you have seen in the game.",
+      "reward": 2,
+      "tags": [
+        "feelings"
+      ]
+    },
+    {
+      "id": "en-vocab-39",
+      "lang": "en",
+      "category": "vocabulary",
+      "skill": "vocabulary",
+      "level": 3,
+      "prompt": "How do you say « wisdom » in French?",
+      "choices": [
+        "le secret",
+        "la sagesse",
+        "le cheval",
+        "le tonnerre"
+      ],
+      "answer": 1,
+      "hint": "Think about the island word list. « wisdom » is something you have seen in the game.",
+      "reward": 2,
+      "tags": [
+        "feelings"
+      ]
+    },
+    {
+      "id": "en-vocab-40",
+      "lang": "en",
+      "category": "vocabulary",
+      "skill": "vocabulary",
+      "level": 3,
+      "prompt": "How do you say « thunder » in French?",
+      "choices": [
+        "le professeur",
+        "la tortue",
+        "le fromage",
+        "le tonnerre"
+      ],
+      "answer": 3,
+      "hint": "Think about the island word list. « thunder » is something you have seen in the game.",
+      "reward": 2,
+      "tags": [
+        "weather"
+      ]
+    }
+  ],
+  "reading": [
+    {
+      "id": "fr-read-01",
+      "lang": "fr",
+      "category": "reading",
+      "skill": "reading",
+      "level": 1,
+      "passage": "Mia a un petit chien. Le chien s'appelle Bo. Bo aime courir dans le jardin.",
+      "question": "Comment s'appelle le chien de Mia ?",
+      "choices": [
+        "Max",
+        "Mia",
+        "Bo",
+        "Léo"
+      ],
+      "answer": 2,
+      "hint": "Le nom du chien est dans la deuxième phrase.",
+      "reward": 1,
+      "tags": [
+        "animals"
+      ]
+    },
+    {
+      "id": "fr-read-02",
+      "lang": "fr",
+      "category": "reading",
+      "skill": "reading",
+      "level": 1,
+      "passage": "Samedi, Léo va au marché avec sa maman. Il achète des pommes rouges. Il mange une pomme sur le chemin.",
+      "question": "Qu'est-ce que Léo achète au marché ?",
+      "choices": [
+        "Des pommes rouges",
+        "Un livre",
+        "Un vélo",
+        "Du pain"
+      ],
+      "answer": 0,
+      "hint": "Léo achète quelque chose de rouge qu'on peut manger.",
+      "reward": 1,
+      "tags": [
+        "food"
+      ]
+    },
+    {
+      "id": "fr-read-03",
+      "lang": "fr",
+      "category": "reading",
+      "skill": "reading",
+      "level": 1,
+      "passage": "Il pleut sur l'île. Ana reste à la maison. Elle lit un livre près de la fenêtre.",
+      "question": "Où est Ana pendant la pluie ?",
+      "choices": [
+        "Au marché",
+        "À l'école",
+        "À la maison",
+        "Dans le jardin"
+      ],
+      "answer": 2,
+      "hint": "Ana reste dans un endroit sec.",
+      "reward": 1,
+      "tags": [
+        "weather"
+      ]
+    },
+    {
+      "id": "fr-read-04",
+      "lang": "fr",
+      "category": "reading",
+      "skill": "reading",
+      "level": 1,
+      "passage": "Le bateau de Tom est bleu. Tom monte dans le bateau. Il traverse la rivière.",
+      "question": "De quelle couleur est le bateau de Tom ?",
+      "choices": [
+        "Jaune",
+        "Bleu",
+        "Rouge",
+        "Vert"
+      ],
+      "answer": 1,
+      "hint": "La couleur est dans la première phrase.",
+      "reward": 1,
+      "tags": [
+        "transport"
+      ]
+    },
+    {
+      "id": "fr-read-05",
+      "lang": "fr",
+      "category": "reading",
+      "skill": "reading",
+      "level": 1,
+      "passage": "Le chat de Zoé dort sous un arbre. Il est gris et très doux. Zoé lui donne du lait.",
+      "question": "Que donne Zoé à son chat ?",
+      "choices": [
+        "Un poisson",
+        "Du pain",
+        "Du lait",
+        "Une pomme"
+      ],
+      "answer": 2,
+      "hint": "Zoé donne une boisson blanche au chat.",
+      "reward": 1,
+      "tags": [
+        "animals"
+      ]
+    },
+    {
+      "id": "fr-read-06",
+      "lang": "fr",
+      "category": "reading",
+      "skill": "reading",
+      "level": 1,
+      "passage": "Dans le jardin, il y a des fleurs jaunes. Lina arrose les fleurs chaque matin. Les fleurs sentent bon.",
+      "question": "Que fait Lina chaque matin ?",
+      "choices": [
+        "Elle lit un livre",
+        "Elle peint la maison",
+        "Elle arrose les fleurs",
+        "Elle cueille des pommes"
+      ],
+      "answer": 2,
+      "hint": "Lina prend soin des fleurs tous les matins.",
+      "reward": 1,
+      "tags": [
+        "nature"
+      ]
+    },
+    {
+      "id": "fr-read-07",
+      "lang": "fr",
+      "category": "reading",
+      "skill": "reading",
+      "level": 1,
+      "passage": "À l'école, les enfants chantent une chanson. La chanson parle du soleil. Tout le monde sourit.",
+      "question": "De quoi parle la chanson ?",
+      "choices": [
+        "Du soleil",
+        "Du vent",
+        "De la lune",
+        "De la pluie"
+      ],
+      "answer": 0,
+      "hint": "La chanson parle de ce qui brille dans le ciel.",
+      "reward": 1,
+      "tags": [
+        "school"
+      ]
+    },
+    {
+      "id": "fr-read-08",
+      "lang": "fr",
+      "category": "reading",
+      "skill": "reading",
+      "level": 2,
+      "passage": "Un jour, Hugo trouve une vieille carte dans un coffre. La carte montre un arbre, une rivière et une croix rouge. Hugo suit la rivière jusqu'à l'arbre. Sous l'arbre, il trouve une petite boîte. Dans la boîte, il y a des pièces d'or et un mot gentil.",
+      "question": "Que trouve Hugo sous l'arbre ?",
+      "choices": [
+        "Un vélo",
+        "Un bateau",
+        "Un livre",
+        "Une petite boîte avec des pièces d'or"
+      ],
+      "answer": 3,
+      "hint": "Hugo creuse sous l'arbre et trouve quelque chose de brillant.",
+      "reward": 1,
+      "tags": [
+        "island"
+      ]
+    },
+    {
+      "id": "fr-read-09",
+      "lang": "fr",
+      "category": "reading",
+      "skill": "reading",
+      "level": 2,
+      "passage": "La tortue Tila marche très lentement. Tous les animaux se moquent d'elle. Un jour, il y a un grand feu dans la forêt. Tila porte de l'eau, goutte après goutte, jusqu'au feu. Grâce à elle, le feu s'éteint. Les animaux la remercient.",
+      "question": "Pourquoi les animaux remercient-ils Tila ?",
+      "choices": [
+        "Parce qu'elle a aidé à éteindre le feu",
+        "Parce qu'elle chante bien",
+        "Parce qu'elle court vite",
+        "Parce qu'elle a trouvé un trésor"
+      ],
+      "answer": 0,
+      "hint": "Tila a fait beaucoup de petits voyages avec de l'eau.",
+      "reward": 1,
+      "tags": [
+        "animals"
+      ]
+    },
+    {
+      "id": "fr-read-10",
+      "lang": "fr",
+      "category": "reading",
+      "skill": "reading",
+      "level": 2,
+      "passage": "Le pont de l'île est cassé. Les enfants ne peuvent pas aller à l'école. Alors, les familles travaillent ensemble. Elles apportent du bois et des cordes. Après trois jours, le pont est réparé. Les enfants traversent en chantant.",
+      "question": "Pourquoi les familles réparent-elles le pont ?",
+      "choices": [
+        "Pour que les enfants puissent aller à l'école",
+        "Pour faire une fête",
+        "Pour construire un château",
+        "Pour pêcher des poissons"
+      ],
+      "answer": 0,
+      "hint": "Sans le pont, les enfants ne peuvent pas traverser la rivière.",
+      "reward": 1,
+      "tags": [
+        "island"
+      ]
+    },
+    {
+      "id": "fr-read-11",
+      "lang": "fr",
+      "category": "reading",
+      "skill": "reading",
+      "level": 2,
+      "passage": "Le vent souffle fort sur la mer. Les bateaux rentrent au port. Le pêcheur Marc range ses filets. Sa fille, Emma, ferme les fenêtres de la maison. Le matin, le soleil revient et tout le monde sort.",
+      "question": "Que se passe-t-il d'abord dans l'histoire ?",
+      "choices": [
+        "Marc range ses filets",
+        "Le soleil revient",
+        "Emma ferme les fenêtres",
+        "Le vent souffle fort sur la mer"
+      ],
+      "answer": 3,
+      "hint": "La première phrase dit ce qui commence la tempête.",
+      "reward": 1,
+      "tags": [
+        "weather"
+      ]
+    },
+    {
+      "id": "fr-read-12",
+      "lang": "fr",
+      "category": "reading",
+      "skill": "reading",
+      "level": 2,
+      "passage": "Derrière la maison de Jade, il y a une petite porte. Jade l'ouvre et découvre un jardin secret. Dans le jardin, il y a des fleurs bleues et un vieil arbre. Un oiseau chante dans l'arbre. Jade revient chaque jour pour écouter l'oiseau.",
+      "question": "Quelle est l'idée principale de ce texte ?",
+      "choices": [
+        "Jade part en voyage",
+        "Jade achète un nouvel oiseau",
+        "Jade construit une maison",
+        "Jade découvre un jardin secret derrière sa maison"
+      ],
+      "answer": 3,
+      "hint": "Le texte parle surtout de ce que Jade trouve derrière sa maison.",
+      "reward": 1,
+      "tags": [
+        "nature"
+      ]
+    },
+    {
+      "id": "fr-read-13",
+      "lang": "fr",
+      "category": "reading",
+      "skill": "reading",
+      "level": 2,
+      "passage": "Le renard Roux a très faim. Il cherche de la nourriture dans la forêt. Il trouve des baies rouges, mais elles sont trop hautes. Il saute, mais il ne peut pas les attraper. Alors, il demande de l'aide à l'oiseau. L'oiseau prend les baies et les partage avec lui.",
+      "question": "Pourquoi le renard demande-t-il de l'aide à l'oiseau ?",
+      "choices": [
+        "Parce qu'il veut dormir",
+        "Parce qu'il a peur du noir",
+        "Parce qu'il veut jouer",
+        "Parce qu'il ne peut pas attraper les baies"
+      ],
+      "answer": 3,
+      "hint": "Les baies sont trop hautes pour le renard.",
+      "reward": 1,
+      "tags": [
+        "animals"
+      ]
+    },
+    {
+      "id": "fr-read-14",
+      "lang": "fr",
+      "category": "reading",
+      "skill": "reading",
+      "level": 2,
+      "passage": "Demain, c'est la fête du village. Les enfants préparent des guirlandes colorées. Les mamans cuisinent du pain et des gâteaux. Les papas installent des tables dans la place. Tout le monde est content, car la fête rassemble tous les voisins.",
+      "question": "Pourquoi tout le monde est-il content ?",
+      "choices": [
+        "Parce que la fête rassemble tous les voisins",
+        "Parce qu'il fait froid",
+        "Parce qu'il pleut",
+        "Parce que l'école est fermée"
+      ],
+      "answer": 0,
+      "hint": "La dernière phrase donne la raison.",
+      "reward": 1,
+      "tags": [
+        "island"
+      ]
+    },
+    {
+      "id": "fr-read-15",
+      "lang": "fr",
+      "category": "reading",
+      "skill": "reading",
+      "level": 3,
+      "passage": "Le phare de l'île est très vieux. Depuis cent ans, sa lumière guide les bateaux la nuit. Un soir d'hiver, la lumière s'éteint. Le gardien, Monsieur Paul, monte les escaliers en courant. Il découvre que le vent a cassé une fenêtre. Il répare la fenêtre avec du bois et de la colle. Une heure plus tard, la lumière brille de nouveau. Les bateaux retrouvent leur chemin. Monsieur Paul sourit : il sait que son travail est important, même si personne ne le voit.",
+      "question": "Que peut-on dire de Monsieur Paul ?",
+      "choices": [
+        "Il est courageux et prend son travail au sérieux",
+        "Il a peur de la nuit",
+        "Il veut quitter l'île",
+        "Il n'aime pas son travail"
+      ],
+      "answer": 0,
+      "hint": "Regarde ce qu'il fait quand la lumière s'éteint.",
+      "reward": 2,
+      "tags": [
+        "island"
+      ]
+    },
+    {
+      "id": "fr-read-16",
+      "lang": "fr",
+      "category": "reading",
+      "skill": "reading",
+      "level": 3,
+      "passage": "Sur l'île, il y a une grotte que personne n'ose visiter. On dit qu'elle chante la nuit. Un jour, la petite Inès décide d'y aller. Elle prend une lampe et son carnet. Dans la grotte, elle entend un son doux : c'est le vent qui passe entre les pierres. Inès dessine la grotte dans son carnet et écrit : « La grotte ne fait pas peur, elle chante. » Le lendemain, elle raconte son histoire à ses amis. Ils décident d'aller écouter la grotte ensemble, sans peur.",
+      "question": "Pourquoi Inès n'a-t-elle plus peur de la grotte ?",
+      "choices": [
+        "Parce qu'elle a compris que le son vient du vent entre les pierres",
+        "Parce qu'elle a trouvé de l'or",
+        "Parce que la grotte est fermée",
+        "Parce qu'il fait jour"
+      ],
+      "answer": 0,
+      "hint": "Inès découvre d'où vient le son.",
+      "reward": 2,
+      "tags": [
+        "island"
+      ]
+    },
+    {
+      "id": "fr-read-17",
+      "lang": "fr",
+      "category": "reading",
+      "skill": "reading",
+      "level": 3,
+      "passage": "Léo a deux pièces d'or. Il peut acheter un cerf-volant ou donner les pièces à son ami Sam, qui a perdu son sac. Léo regarde le cerf-volant, puis il regarde Sam. Sam est triste. Léo donne les pièces à Sam. Sam sourit et dit merci. Le soir, Sam offre à Léo un cerf-volant qu'il a fabriqué lui-même. Léo est très heureux.",
+      "question": "Qu'est-ce que cette histoire nous apprend ?",
+      "choices": [
+        "Il faut toujours garder son argent",
+        "Les cerfs-volants sont chers",
+        "Aider un ami peut apporter plus de joie qu'acheter quelque chose",
+        "Il ne faut jamais partager"
+      ],
+      "answer": 2,
+      "hint": "Pense à ce qui rend Léo heureux à la fin.",
+      "reward": 2,
+      "tags": [
+        "feelings"
+      ]
+    },
+    {
+      "id": "fr-read-18",
+      "lang": "fr",
+      "category": "reading",
+      "skill": "reading",
+      "level": 3,
+      "passage": "Maya plante une petite graine dans un pot. Chaque jour, elle l'arrose et lui parle. Après une semaine, rien ne pousse. Maya est déçue, mais elle continue. Après deux semaines, une petite feuille verte apparaît. Maya saute de joie. Elle comprend que les belles choses prennent du temps.",
+      "question": "Que va probablement faire Maya ensuite ?",
+      "choices": [
+        "Elle va oublier la plante",
+        "Elle va jeter le pot",
+        "Elle va continuer à s'occuper de la plante",
+        "Elle va arrêter d'arroser"
+      ],
+      "answer": 2,
+      "hint": "Maya a appris quelque chose : les belles choses prennent du temps.",
+      "reward": 2,
+      "tags": [
+        "nature"
+      ]
+    },
+    {
+      "id": "fr-read-19",
+      "lang": "fr",
+      "category": "reading",
+      "skill": "reading",
+      "level": 3,
+      "passage": "Dans une bouteille, les enfants trouvent un message. Le message dit : « Cherchez sous le grand chêne. » Les enfants courent jusqu'au chêne. Sous l'arbre, ils trouvent une boîte avec des graines. Une note dit : « Plantez ces graines et le jardin sera beau. » Les enfants plantent les graines le jour même.",
+      "question": "Quelle preuve montre que l'auteur du message voulait aider les enfants ?",
+      "choices": [
+        "Il a fermé la boîte à clé",
+        "Il a caché les graines très loin",
+        "Il n'a rien laissé",
+        "Il a laissé des graines et une note gentille"
+      ],
+      "answer": 3,
+      "hint": "L'auteur a laissé quelque chose d'utile et un message gentil.",
+      "reward": 2,
+      "tags": [
+        "island"
+      ]
+    },
+    {
+      "id": "fr-read-20",
+      "lang": "fr",
+      "category": "reading",
+      "skill": "reading",
+      "level": 3,
+      "passage": "Un nouveau voisin arrive sur l'île. Il s'appelle Karim. Il ne parle pas très bien français. Les enfants du village l'aident : ils lui montrent les mots pour « bonjour », « merci » et « au revoir ». Karim sourit et répète les mots. Le soir, il invite tout le monde à goûter son pain. Les enfants comprennent qu'on peut se faire des amis même quand on ne parle pas la même langue.",
+      "question": "Quelle est l'idée principale du texte ?",
+      "choices": [
+        "Le pain de Karim est le meilleur de l'île",
+        "On peut se faire des amis même sans parler la même langue",
+        "Karim ne veut pas parler aux enfants",
+        "Il est impossible de se faire des amis"
+      ],
+      "answer": 1,
+      "hint": "Pense à ce que les enfants comprennent à la fin.",
+      "reward": 2,
+      "tags": [
+        "feelings"
+      ]
+    },
+    {
+      "id": "en-read-01",
+      "lang": "en",
+      "category": "reading",
+      "skill": "reading",
+      "level": 1,
+      "passage": "Tom has a red bike. He rides his bike to the park. At the park, he meets his friend Sam.",
+      "question": "Where does Tom ride his bike?",
+      "choices": [
+        "To school",
+        "To the park",
+        "To the market",
+        "To the river"
+      ],
+      "answer": 1,
+      "hint": "Tom rides to a place where children play.",
+      "reward": 1,
+      "tags": [
+        "transport"
+      ]
+    },
+    {
+      "id": "en-read-02",
+      "lang": "en",
+      "category": "reading",
+      "skill": "reading",
+      "level": 1,
+      "passage": "Lucy bakes a cake. She puts the cake in the oven. The cake smells sweet. Lucy shares the cake with her family.",
+      "question": "What does Lucy bake?",
+      "choices": [
+        "Bread",
+        "A pie",
+        "A pizza",
+        "A cake"
+      ],
+      "answer": 3,
+      "hint": "Lucy puts something sweet in the oven.",
+      "reward": 1,
+      "tags": [
+        "food"
+      ]
+    },
+    {
+      "id": "en-read-03",
+      "lang": "en",
+      "category": "reading",
+      "skill": "reading",
+      "level": 1,
+      "passage": "It is snowing. Jack puts on his coat and his boots. He makes a snowman in the garden. The snowman has a carrot nose.",
+      "question": "What does the snowman have?",
+      "choices": [
+        "A stick arm",
+        "A red hat",
+        "A blue scarf",
+        "A carrot nose"
+      ],
+      "answer": 3,
+      "hint": "Look at the last sentence.",
+      "reward": 1,
+      "tags": [
+        "weather"
+      ]
+    },
+    {
+      "id": "en-read-04",
+      "lang": "en",
+      "category": "reading",
+      "skill": "reading",
+      "level": 1,
+      "passage": "The little frog lives in a pond. The frog jumps from leaf to leaf. It eats small flies. At night, it sings a soft song.",
+      "question": "Where does the frog live?",
+      "choices": [
+        "In a cave",
+        "In a tree",
+        "In a house",
+        "In a pond"
+      ],
+      "answer": 3,
+      "hint": "The frog lives where there is water.",
+      "reward": 1,
+      "tags": [
+        "animals"
+      ]
+    },
+    {
+      "id": "en-read-05",
+      "lang": "en",
+      "category": "reading",
+      "skill": "reading",
+      "level": 1,
+      "passage": "Grandma has a garden with tomatoes. She picks the tomatoes in the morning. She makes soup with the tomatoes. The soup is warm and tasty.",
+      "question": "What does Grandma make with the tomatoes?",
+      "choices": [
+        "Soup",
+        "A salad",
+        "A cake",
+        "A sandwich"
+      ],
+      "answer": 0,
+      "hint": "Grandma cooks something warm.",
+      "reward": 1,
+      "tags": [
+        "food"
+      ]
+    },
+    {
+      "id": "en-read-06",
+      "lang": "en",
+      "category": "reading",
+      "skill": "reading",
+      "level": 1,
+      "passage": "Ben has a new kite. The kite is green and yellow. Ben runs fast and the kite flies high. Ben smiles at the sky.",
+      "question": "What colours is Ben's kite?",
+      "choices": [
+        "Pink and purple",
+        "Green and yellow",
+        "Black and white",
+        "Red and blue"
+      ],
+      "answer": 1,
+      "hint": "The colours are in the second sentence.",
+      "reward": 1,
+      "tags": [
+        "nature"
+      ]
+    },
+    {
+      "id": "en-read-07",
+      "lang": "en",
+      "category": "reading",
+      "skill": "reading",
+      "level": 1,
+      "passage": "At the library, Anna finds a book about pirates. She reads the book at home. The pirates find a treasure chest on an island.",
+      "question": "What is Anna's book about?",
+      "choices": [
+        "Pirates",
+        "Dragons",
+        "Farmers",
+        "Knights"
+      ],
+      "answer": 0,
+      "hint": "The book is about people who look for treasure.",
+      "reward": 1,
+      "tags": [
+        "school"
+      ]
+    },
+    {
+      "id": "en-read-08",
+      "lang": "en",
+      "category": "reading",
+      "skill": "reading",
+      "level": 2,
+      "passage": "Every morning, the baker opens his shop at six o'clock. He bakes bread, rolls and cakes. People come from all over the village. One day, the baker is sick and cannot open the shop. The neighbours bake bread for him and bring it to his house. The baker is very happy.",
+      "question": "Why do the neighbours bake bread for the baker?",
+      "choices": [
+        "Because they want to buy bread",
+        "Because the baker is sick",
+        "Because it is a holiday",
+        "Because the shop is closed for a party"
+      ],
+      "answer": 1,
+      "hint": "The baker cannot open his shop one day.",
+      "reward": 1,
+      "tags": [
+        "island"
+      ]
+    },
+    {
+      "id": "en-read-09",
+      "lang": "en",
+      "category": "reading",
+      "skill": "reading",
+      "level": 2,
+      "passage": "A little seed falls from a tree. The wind carries it across the field. It lands in soft soil near a river. Rain falls and the sun shines. After a month, a small tree grows.",
+      "question": "What happens after the seed lands in the soil?",
+      "choices": [
+        "A small tree grows",
+        "It becomes a flower",
+        "It sinks in the river",
+        "It flies away"
+      ],
+      "answer": 0,
+      "hint": "Rain and sun help the seed grow.",
+      "reward": 1,
+      "tags": [
+        "nature"
+      ]
+    },
+    {
+      "id": "en-read-10",
+      "lang": "en",
+      "category": "reading",
+      "skill": "reading",
+      "level": 2,
+      "passage": "The school fair is on Friday. The children make posters and games. Mia makes a game with balls and cups. Leo makes lemonade. On Friday, many families come to the fair. Everybody plays the games and laughs.",
+      "question": "What is the main idea of this text?",
+      "choices": [
+        "Mia makes lemonade",
+        "The children prepare a school fair and everybody enjoys it",
+        "Leo plays a game",
+        "The fair is on Monday"
+      ],
+      "answer": 1,
+      "hint": "The text is about the fair from start to finish.",
+      "reward": 1,
+      "tags": [
+        "school"
+      ]
+    },
+    {
+      "id": "en-read-11",
+      "lang": "en",
+      "category": "reading",
+      "skill": "reading",
+      "level": 2,
+      "passage": "Omar loves to draw. He draws the sea, the boats and the birds. One day, he draws a picture of his village. His teacher puts the picture on the wall. All the children look at it and smile.",
+      "question": "Why does the teacher put Omar's picture on the wall?",
+      "choices": [
+        "Because Omar asked for money",
+        "To show the picture to everyone",
+        "Because the wall is empty",
+        "Because Omar is sad"
+      ],
+      "answer": 1,
+      "hint": "The teacher wants everybody to see the picture.",
+      "reward": 1,
+      "tags": [
+        "school"
+      ]
+    },
+    {
+      "id": "en-read-12",
+      "lang": "en",
+      "category": "reading",
+      "skill": "reading",
+      "level": 2,
+      "passage": "The old lighthouse keeper climbs the stairs every night. He lights the lamp so boats can see the rocks. One stormy night, the wind blows out the lamp. The keeper lights it again with a match. The boats sail safely past the island.",
+      "question": "What does the keeper do when the lamp goes out?",
+      "choices": [
+        "He goes to sleep",
+        "He closes the lighthouse",
+        "He lights it again with a match",
+        "He calls the boats"
+      ],
+      "answer": 2,
+      "hint": "The keeper does not give up.",
+      "reward": 1,
+      "tags": [
+        "island"
+      ]
+    },
+    {
+      "id": "en-read-13",
+      "lang": "en",
+      "category": "reading",
+      "skill": "reading",
+      "level": 2,
+      "passage": "Sara finds a lost puppy in the park. The puppy is small and brown. Sara takes it home and gives it food and water. She puts up posters to find its owner. The next day, a little girl comes to the door. 'That is my puppy!' she says. Sara is sad to say goodbye, but she is happy the puppy is home.",
+      "question": "Why is Sara happy at the end?",
+      "choices": [
+        "Because the puppy is brown",
+        "Because the puppy found its owner",
+        "Because she keeps the puppy",
+        "Because she found a new park"
+      ],
+      "answer": 1,
+      "hint": "Sara's posters helped.",
+      "reward": 1,
+      "tags": [
+        "animals"
+      ]
+    },
+    {
+      "id": "en-read-14",
+      "lang": "en",
+      "category": "reading",
+      "skill": "reading",
+      "level": 2,
+      "passage": "In autumn, the leaves turn red and gold. The children collect the leaves in the park. They make pictures with the leaves. They glue red leaves for the sun and gold leaves for the stars. Their teacher hangs the pictures in the classroom.",
+      "question": "What do the children do with the leaves?",
+      "choices": [
+        "They make pictures with them",
+        "They put them in a book",
+        "They throw them away",
+        "They eat them"
+      ],
+      "answer": 0,
+      "hint": "The children use the leaves like paint.",
+      "reward": 1,
+      "tags": [
+        "nature"
+      ]
+    },
+    {
+      "id": "en-read-15",
+      "lang": "en",
+      "category": "reading",
+      "skill": "reading",
+      "level": 3,
+      "passage": "When Ella was little, she was afraid of the dark. One night, her grandmother gave her a small lantern. 'This lantern has travelled the world,' her grandmother said. 'It has lit the way for sailors, for explorers and for dreamers.' Ella took the lantern to bed. The soft light made her feel brave. Soon, she was not afraid of the dark any more. Years later, Ella gave the lantern to her little brother.",
+      "question": "Why did the lantern help Ella?",
+      "choices": [
+        "Because it made her feel brave",
+        "Because it was made of gold",
+        "Because it was very bright",
+        "Because it was new"
+      ],
+      "answer": 0,
+      "hint": "Think about how Ella felt with the soft light.",
+      "reward": 2,
+      "tags": [
+        "feelings"
+      ]
+    },
+    {
+      "id": "en-read-16",
+      "lang": "en",
+      "category": "reading",
+      "skill": "reading",
+      "level": 3,
+      "passage": "The river near the village was getting dirty. Fish were disappearing and the water smelled bad. The children decided to help. They picked up rubbish along the banks every Saturday. They told their parents not to throw waste in the river. After a few months, the water was clear again. The fish came back, and the children celebrated with a picnic by the river.",
+      "question": "What evidence shows that the children's plan worked?",
+      "choices": [
+        "The water was clear again and the fish came back",
+        "The river was very long",
+        "The children had a picnic",
+        "It rained a lot"
+      ],
+      "answer": 0,
+      "hint": "Look for what changed after a few months.",
+      "reward": 2,
+      "tags": [
+        "nature"
+      ]
+    },
+    {
+      "id": "en-read-17",
+      "lang": "en",
+      "category": "reading",
+      "skill": "reading",
+      "level": 3,
+      "passage": "Kofi had saved his pocket money for a new football. On the way to the shop, he saw an old man who had dropped his shopping. Apples and bread were rolling down the street. Kofi helped the man pick everything up. The man thanked him and gave him a shiny coin. Kofi smiled. He still wanted a football, but he knew he had done the right thing.",
+      "question": "What does this story teach us?",
+      "choices": [
+        "Always buy what you want",
+        "Never help strangers",
+        "Doing the right thing matters more than getting what you want",
+        "Money is the most important thing"
+      ],
+      "answer": 2,
+      "hint": "Think about what makes Kofi smile at the end.",
+      "reward": 2,
+      "tags": [
+        "feelings"
+      ]
+    },
+    {
+      "id": "en-read-18",
+      "lang": "en",
+      "category": "reading",
+      "skill": "reading",
+      "level": 3,
+      "passage": "A mysterious box arrived at the school. Nobody knew who sent it. Inside the box were seeds of many colours and a note: 'Plant me and I will grow into something wonderful.' The children planted the seeds in the school garden. They watered them every day. After a few weeks, flowers of every colour opened. The garden became the most beautiful place in the school.",
+      "question": "What will the children probably do next?",
+      "choices": [
+        "They will throw the flowers away",
+        "They will keep looking after the garden",
+        "They will close the school",
+        "They will forget the garden"
+      ],
+      "answer": 1,
+      "hint": "The garden became their favourite place.",
+      "reward": 2,
+      "tags": [
+        "nature"
+      ]
+    },
+    {
+      "id": "en-read-19",
+      "lang": "en",
+      "category": "reading",
+      "skill": "reading",
+      "level": 3,
+      "passage": "Mina and her friends wanted to build a treehouse. First, they drew a plan. Then, they collected wood from the old shed. Mina's father helped them measure and cut the wood. It took three weekends to finish. When the treehouse was ready, they painted it blue and hung a flag on top. Now, it is their favourite place to read books.",
+      "question": "What happened first in the story?",
+      "choices": [
+        "They painted the treehouse blue",
+        "They drew a plan",
+        "They collected wood",
+        "They hung a flag on top"
+      ],
+      "answer": 1,
+      "hint": "The first step is in the second sentence.",
+      "reward": 2,
+      "tags": [
+        "island"
+      ]
+    },
+    {
+      "id": "en-read-20",
+      "lang": "en",
+      "category": "reading",
+      "skill": "reading",
+      "level": 3,
+      "passage": "The village wanted a new library, but there was no money to build one. So the people made a library in a different way. Each family put a small box of books outside their house. Anyone could take a book and leave a book. Soon, there were books all over the village. Children read on benches, in gardens and under trees.",
+      "question": "What is the main idea of this text?",
+      "choices": [
+        "The village had no books",
+        "The village built a big library",
+        "Nobody in the village likes reading",
+        "The village found a clever way to share books without building a library"
+      ],
+      "answer": 3,
+      "hint": "Think about how the village solved its problem.",
+      "reward": 2,
+      "tags": [
+        "island"
+      ]
+    }
+  ],
+  "writing": [
+    {
+      "id": "fr-write-01",
+      "lang": "fr",
+      "category": "writing",
+      "skill": "writing",
+      "level": 1,
+      "prompt": "Écris une phrase avec le mot « le chien ».",
+      "starter": "Mon chien…",
+      "example": "Mon chien court dans le jardin et il aboie quand il est content.",
+      "hint": "Dis ce que fait ton chien et où il est.",
+      "reward": 1,
+      "tags": [
+        "animals"
+      ]
+    },
+    {
+      "id": "fr-write-02",
+      "lang": "fr",
+      "category": "writing",
+      "skill": "writing",
+      "level": 1,
+      "prompt": "Écris une phrase avec le mot « la fleur ».",
+      "starter": "La fleur…",
+      "example": "La fleur rouge sent bon et elle est très belle.",
+      "hint": "Dis la couleur de la fleur et ce qu'elle fait.",
+      "reward": 1,
+      "tags": [
+        "nature"
+      ]
+    },
+    {
+      "id": "fr-write-03",
+      "lang": "fr",
+      "category": "writing",
+      "skill": "writing",
+      "level": 1,
+      "prompt": "Décris ta maison en une phrase.",
+      "starter": "Ma maison est…",
+      "example": "Ma maison est jaune. Elle a une porte bleue et un petit jardin.",
+      "hint": "Dis la couleur de ta maison et une chose qu'elle a.",
+      "reward": 1,
+      "tags": [
+        "home"
+      ]
+    },
+    {
+      "id": "fr-write-04",
+      "lang": "fr",
+      "category": "writing",
+      "skill": "writing",
+      "level": 1,
+      "prompt": "Écris une phrase avec le mot « le soleil ».",
+      "starter": "Le soleil…",
+      "example": "Le soleil brille et il fait chaud aujourd'hui.",
+      "hint": "Dis ce que fait le soleil et comment tu te sens.",
+      "reward": 1,
+      "tags": [
+        "nature"
+      ]
+    },
+    {
+      "id": "fr-write-05",
+      "lang": "fr",
+      "category": "writing",
+      "skill": "writing",
+      "level": 1,
+      "prompt": "Écris une phrase sur ton meilleur ami ou ta meilleure amie.",
+      "starter": "Mon ami(e)…",
+      "example": "Mon amie s'appelle Lina. Elle aime jouer au ballon avec moi.",
+      "hint": "Dis son nom et une chose qu'il ou elle aime faire.",
+      "reward": 1,
+      "tags": [
+        "family"
+      ]
+    },
+    {
+      "id": "fr-write-06",
+      "lang": "fr",
+      "category": "writing",
+      "skill": "writing",
+      "level": 1,
+      "prompt": "Écris une phrase avec le mot « le bateau ».",
+      "starter": "Le bateau…",
+      "example": "Le bateau bleu traverse la rivière lentement.",
+      "hint": "Dis la couleur du bateau et où il va.",
+      "reward": 1,
+      "tags": [
+        "transport"
+      ]
+    },
+    {
+      "id": "fr-write-07",
+      "lang": "fr",
+      "category": "writing",
+      "skill": "writing",
+      "level": 1,
+      "prompt": "Écris une phrase sur un jour de pluie.",
+      "starter": "Quand il pleut,…",
+      "example": "Quand il pleut, je lis un livre près de la fenêtre.",
+      "hint": "Dis ce que tu fais quand il pleut.",
+      "reward": 1,
+      "tags": [
+        "weather"
+      ]
+    },
+    {
+      "id": "fr-write-08",
+      "lang": "fr",
+      "category": "writing",
+      "skill": "writing",
+      "level": 2,
+      "prompt": "Développe cette phrase : « Le village est beau. »",
+      "starter": "Le village est beau parce que…",
+      "example": "Le village est beau parce que des fleurs colorées poussent devant chaque maison.",
+      "hint": "Ajoute une raison avec « parce que ».",
+      "reward": 1,
+      "tags": [
+        "island"
+      ]
+    },
+    {
+      "id": "fr-write-09",
+      "lang": "fr",
+      "category": "writing",
+      "skill": "writing",
+      "level": 2,
+      "prompt": "Décris un animal de l'île en deux phrases.",
+      "starter": "Cet animal…",
+      "example": "Cet animal a une longue queue et des oreilles pointues. Il vit dans la forêt et il mange des baies.",
+      "hint": "Dis à quoi il ressemble et où il vit.",
+      "reward": 1,
+      "tags": [
+        "animals"
+      ]
+    },
+    {
+      "id": "fr-write-10",
+      "lang": "fr",
+      "category": "writing",
+      "skill": "writing",
+      "level": 2,
+      "prompt": "Continue cette histoire : « Un matin, Léo trouve une carte. »",
+      "starter": "Il suit la carte et…",
+      "example": "Il suit la carte et il arrive devant un vieil arbre. Sous l'arbre, il trouve une boîte avec des pièces d'or.",
+      "hint": "Dis où va Léo et ce qu'il trouve.",
+      "reward": 1,
+      "tags": [
+        "island"
+      ]
+    },
+    {
+      "id": "fr-write-11",
+      "lang": "fr",
+      "category": "writing",
+      "skill": "writing",
+      "level": 2,
+      "prompt": "Convaincs un joueur d'échanger une brique contre du bois.",
+      "starter": "Je voudrais échanger…",
+      "example": "Je voudrais échanger mon bois contre ta brique, parce que j'ai besoin d'une brique pour construire ma maison. En échange, je te donne deux morceaux de bois.",
+      "hint": "Dis ce que tu veux et ce que tu donnes en échange.",
+      "reward": 1,
+      "tags": [
+        "island"
+      ]
+    },
+    {
+      "id": "fr-write-12",
+      "lang": "fr",
+      "category": "writing",
+      "skill": "writing",
+      "level": 2,
+      "prompt": "Décris ton village en deux ou trois phrases.",
+      "starter": "Mon village est…",
+      "example": "Mon village est petit mais très joyeux. Les maisons sont colorées et tout le monde se connaît.",
+      "hint": "Dis comment est ton village et qui y vit.",
+      "reward": 1,
+      "tags": [
+        "island"
+      ]
+    },
+    {
+      "id": "fr-write-13",
+      "lang": "fr",
+      "category": "writing",
+      "skill": "writing",
+      "level": 2,
+      "prompt": "Écris dans ton journal ce qui s'est passé pendant ton tour de jeu.",
+      "starter": "Aujourd'hui, j'ai…",
+      "example": "Aujourd'hui, j'ai construit une route et j'ai trouvé un trésor. C'était une journée très amusante.",
+      "hint": "Dis ce que tu as fait et comment tu t'es senti.",
+      "reward": 1,
+      "tags": [
+        "island"
+      ]
+    },
+    {
+      "id": "fr-write-14",
+      "lang": "fr",
+      "category": "writing",
+      "skill": "writing",
+      "level": 2,
+      "prompt": "Invente un nouvel animal de l'île et décris-le.",
+      "starter": "Mon animal s'appelle…",
+      "example": "Mon animal s'appelle le Plouf. Il a des ailes bleues et il peut nager très vite. Il mange des fruits de mer.",
+      "hint": "Donne-lui un nom, dis à quoi il ressemble et ce qu'il mange.",
+      "reward": 1,
+      "tags": [
+        "animals"
+      ]
+    },
+    {
+      "id": "fr-write-15",
+      "lang": "fr",
+      "category": "writing",
+      "skill": "writing",
+      "level": 3,
+      "prompt": "Écris un petit paragraphe pour expliquer pourquoi ton village est le meilleur de l'île.",
+      "starter": "Mon village est le meilleur parce que…",
+      "example": "Mon village est le meilleur parce que les gens s'entraident. Nous avons un beau jardin et une grande place pour jouer. Tout le monde est le bienvenu chez nous.",
+      "hint": "Donne au moins deux raisons et un exemple.",
+      "reward": 2,
+      "tags": [
+        "island"
+      ]
+    },
+    {
+      "id": "fr-write-16",
+      "lang": "fr",
+      "category": "writing",
+      "skill": "writing",
+      "level": 3,
+      "prompt": "Continue cette histoire : « Dans la grotte, j'ai entendu un son étrange. »",
+      "starter": "J'ai suivi le son et…",
+      "example": "J'ai suivi le son et j'ai découvert une salle pleine de cristaux bleus. Le vent passait entre les pierres et faisait une douce musique.",
+      "hint": "Dis ce que tu découvres et ce que tu ressens.",
+      "reward": 2,
+      "tags": [
+        "island"
+      ]
+    },
+    {
+      "id": "fr-write-17",
+      "lang": "fr",
+      "category": "writing",
+      "skill": "writing",
+      "level": 3,
+      "prompt": "Décris un animal mystérieux avec au moins trois indices.",
+      "starter": "Cet animal est un mystère parce que…",
+      "example": "Cet animal est un mystère parce qu'on ne le voit que la nuit. Il laisse des traces bleues sur le sable et il chante comme un oiseau. Personne ne sait où il dort.",
+      "hint": "Donne trois indices, mais ne dis pas le nom de l'animal.",
+      "reward": 2,
+      "tags": [
+        "animals"
+      ]
+    },
+    {
+      "id": "fr-write-18",
+      "lang": "fr",
+      "category": "writing",
+      "skill": "writing",
+      "level": 3,
+      "prompt": "Écris une lettre à un explorateur qui arrive sur l'île.",
+      "starter": "Cher explorateur,…",
+      "example": "Cher explorateur, bienvenue sur notre île ! Tu vas aimer notre village et notre forêt. Si tu as besoin d'aide, demande aux enfants du village.",
+      "hint": "Dis bonjour, donne un conseil et souhaite la bienvenue.",
+      "reward": 2,
+      "tags": [
+        "island"
+      ]
+    },
+    {
+      "id": "fr-write-19",
+      "lang": "fr",
+      "category": "writing",
+      "skill": "writing",
+      "level": 3,
+      "prompt": "Invente une ressource magique et explique à quoi elle sert.",
+      "starter": "J'ai découvert une ressource magique…",
+      "example": "J'ai découvert une ressource magique : la pierre de lumière. Elle brille la nuit et elle aide les bateaux à trouver leur chemin.",
+      "hint": "Dis comment elle s'appelle et ce qu'elle fait.",
+      "reward": 2,
+      "tags": [
+        "island"
+      ]
+    },
+    {
+      "id": "fr-write-20",
+      "lang": "fr",
+      "category": "writing",
+      "skill": "writing",
+      "level": 3,
+      "prompt": "Raconte un jour où tu as aidé un ami.",
+      "starter": "Un jour, j'ai aidé mon ami…",
+      "example": "Un jour, j'ai aidé mon ami Sam à porter ses livres. Il était très content et il m'a remercié. Après, nous avons joué ensemble dans le jardin.",
+      "hint": "Dis ce qui s'est passé, ce que tu as fait et comment ton ami s'est senti.",
+      "reward": 2,
+      "tags": [
+        "feelings"
+      ]
+    },
+    {
+      "id": "en-write-01",
+      "lang": "en",
+      "category": "writing",
+      "skill": "writing",
+      "level": 1,
+      "prompt": "Write a sentence with the word « dog ».",
+      "starter": "My dog…",
+      "example": "My dog runs in the garden and barks when he is happy.",
+      "hint": "Say what your dog does and where he is.",
+      "reward": 1,
+      "tags": [
+        "animals"
+      ]
+    },
+    {
+      "id": "en-write-02",
+      "lang": "en",
+      "category": "writing",
+      "skill": "writing",
+      "level": 1,
+      "prompt": "Write a sentence with the word « flower ».",
+      "starter": "The flower…",
+      "example": "The red flower smells lovely and it is very beautiful.",
+      "hint": "Say the colour of the flower and what it does.",
+      "reward": 1,
+      "tags": [
+        "nature"
+      ]
+    },
+    {
+      "id": "en-write-03",
+      "lang": "en",
+      "category": "writing",
+      "skill": "writing",
+      "level": 1,
+      "prompt": "Describe your house in one sentence.",
+      "starter": "My house is…",
+      "example": "My house is yellow. It has a blue door and a little garden.",
+      "hint": "Say the colour of your house and one thing it has.",
+      "reward": 1,
+      "tags": [
+        "home"
+      ]
+    },
+    {
+      "id": "en-write-04",
+      "lang": "en",
+      "category": "writing",
+      "skill": "writing",
+      "level": 1,
+      "prompt": "Write a sentence with the word « sun ».",
+      "starter": "The sun…",
+      "example": "The sun is shining and it is warm today.",
+      "hint": "Say what the sun does and how you feel.",
+      "reward": 1,
+      "tags": [
+        "nature"
+      ]
+    },
+    {
+      "id": "en-write-05",
+      "lang": "en",
+      "category": "writing",
+      "skill": "writing",
+      "level": 1,
+      "prompt": "Write a sentence about your best friend.",
+      "starter": "My friend…",
+      "example": "My friend is called Mia. She likes to play ball with me.",
+      "hint": "Say your friend's name and one thing they like to do.",
+      "reward": 1,
+      "tags": [
+        "family"
+      ]
+    },
+    {
+      "id": "en-write-06",
+      "lang": "en",
+      "category": "writing",
+      "skill": "writing",
+      "level": 1,
+      "prompt": "Write a sentence with the word « boat ».",
+      "starter": "The boat…",
+      "example": "The blue boat sails slowly across the river.",
+      "hint": "Say the colour of the boat and where it goes.",
+      "reward": 1,
+      "tags": [
+        "transport"
+      ]
+    },
+    {
+      "id": "en-write-07",
+      "lang": "en",
+      "category": "writing",
+      "skill": "writing",
+      "level": 1,
+      "prompt": "Write a sentence about a rainy day.",
+      "starter": "When it rains,…",
+      "example": "When it rains, I read a book by the window.",
+      "hint": "Say what you do when it rains.",
+      "reward": 1,
+      "tags": [
+        "weather"
+      ]
+    },
+    {
+      "id": "en-write-08",
+      "lang": "en",
+      "category": "writing",
+      "skill": "writing",
+      "level": 2,
+      "prompt": "Expand this sentence: « The village is beautiful. »",
+      "starter": "The village is beautiful because…",
+      "example": "The village is beautiful because colourful flowers grow beside every house.",
+      "hint": "Add a reason with « because ».",
+      "reward": 1,
+      "tags": [
+        "island"
+      ]
+    },
+    {
+      "id": "en-write-09",
+      "lang": "en",
+      "category": "writing",
+      "skill": "writing",
+      "level": 2,
+      "prompt": "Describe an island animal in two sentences.",
+      "starter": "This animal…",
+      "example": "This animal has a long tail and pointy ears. It lives in the forest and eats berries.",
+      "hint": "Say what it looks like and where it lives.",
+      "reward": 1,
+      "tags": [
+        "animals"
+      ]
+    },
+    {
+      "id": "en-write-10",
+      "lang": "en",
+      "category": "writing",
+      "skill": "writing",
+      "level": 2,
+      "prompt": "Continue this story: « One morning, Leo finds a map. »",
+      "starter": "He follows the map and…",
+      "example": "He follows the map and comes to an old tree. Under the tree, he finds a box with gold coins.",
+      "hint": "Say where Leo goes and what he finds.",
+      "reward": 1,
+      "tags": [
+        "island"
+      ]
+    },
+    {
+      "id": "en-write-11",
+      "lang": "en",
+      "category": "writing",
+      "skill": "writing",
+      "level": 2,
+      "prompt": "Convince another player to trade a brick for some wood.",
+      "starter": "I would like to trade…",
+      "example": "I would like to trade my wood for your brick, because I need a brick to build my house. In return, I will give you two pieces of wood.",
+      "hint": "Say what you want and what you give in return.",
+      "reward": 1,
+      "tags": [
+        "island"
+      ]
+    },
+    {
+      "id": "en-write-12",
+      "lang": "en",
+      "category": "writing",
+      "skill": "writing",
+      "level": 2,
+      "prompt": "Describe your village in two or three sentences.",
+      "starter": "My village is…",
+      "example": "My village is small but very happy. The houses are colourful and everybody knows each other.",
+      "hint": "Say what your village is like and who lives there.",
+      "reward": 1,
+      "tags": [
+        "island"
+      ]
+    },
+    {
+      "id": "en-write-13",
+      "lang": "en",
+      "category": "writing",
+      "skill": "writing",
+      "level": 2,
+      "prompt": "Write in your island journal about what happened on your turn.",
+      "starter": "Today, I…",
+      "example": "Today, I built a road and found a treasure. It was a very fun day.",
+      "hint": "Say what you did and how you felt.",
+      "reward": 1,
+      "tags": [
+        "island"
+      ]
+    },
+    {
+      "id": "en-write-14",
+      "lang": "en",
+      "category": "writing",
+      "skill": "writing",
+      "level": 2,
+      "prompt": "Invent a new island animal and describe it.",
+      "starter": "My animal is called…",
+      "example": "My animal is called the Splash. It has blue wings and it can swim very fast. It eats sea fruit.",
+      "hint": "Give it a name, say what it looks like and what it eats.",
+      "reward": 1,
+      "tags": [
+        "animals"
+      ]
+    },
+    {
+      "id": "en-write-15",
+      "lang": "en",
+      "category": "writing",
+      "skill": "writing",
+      "level": 3,
+      "prompt": "Write a short paragraph to explain why your village is the best on the island.",
+      "starter": "My village is the best because…",
+      "example": "My village is the best because people help each other. We have a beautiful garden and a big square to play in. Everybody is welcome here.",
+      "hint": "Give at least two reasons and one example.",
+      "reward": 2,
+      "tags": [
+        "island"
+      ]
+    },
+    {
+      "id": "en-write-16",
+      "lang": "en",
+      "category": "writing",
+      "skill": "writing",
+      "level": 3,
+      "prompt": "Continue this story: « In the cave, I heard a strange sound. »",
+      "starter": "I followed the sound and…",
+      "example": "I followed the sound and found a room full of blue crystals. The wind moved between the stones and made soft music.",
+      "hint": "Say what you find and how you feel.",
+      "reward": 2,
+      "tags": [
+        "island"
+      ]
+    },
+    {
+      "id": "en-write-17",
+      "lang": "en",
+      "category": "writing",
+      "skill": "writing",
+      "level": 3,
+      "prompt": "Describe a mystery animal using at least three clues.",
+      "starter": "This animal is a mystery because…",
+      "example": "This animal is a mystery because you only see it at night. It leaves blue footprints on the sand and sings like a bird. Nobody knows where it sleeps.",
+      "hint": "Give three clues, but do not say the animal's name.",
+      "reward": 2,
+      "tags": [
+        "animals"
+      ]
+    },
+    {
+      "id": "en-write-18",
+      "lang": "en",
+      "category": "writing",
+      "skill": "writing",
+      "level": 3,
+      "prompt": "Write a letter to an explorer who is arriving on the island.",
+      "starter": "Dear explorer,…",
+      "example": "Dear explorer, welcome to our island! You will love our village and our forest. If you need help, ask the village children.",
+      "hint": "Say hello, give one tip and welcome them.",
+      "reward": 2,
+      "tags": [
+        "island"
+      ]
+    },
+    {
+      "id": "en-write-19",
+      "lang": "en",
+      "category": "writing",
+      "skill": "writing",
+      "level": 3,
+      "prompt": "Invent a magical resource and explain what it is for.",
+      "starter": "I found a magical resource…",
+      "example": "I found a magical resource: the light stone. It glows at night and helps boats find their way home.",
+      "hint": "Say what it is called and what it does.",
+      "reward": 2,
+      "tags": [
+        "island"
+      ]
+    },
+    {
+      "id": "en-write-20",
+      "lang": "en",
+      "category": "writing",
+      "skill": "writing",
+      "level": 3,
+      "prompt": "Tell about a day when you helped a friend.",
+      "starter": "One day, I helped my friend…",
+      "example": "One day, I helped my friend Sam carry his books. He was very happy and thanked me. After that, we played together in the garden.",
+      "hint": "Say what happened, what you did and how your friend felt.",
+      "reward": 2,
+      "tags": [
+        "feelings"
+      ]
+    }
+  ],
+  "speaking": [
+    {
+      "id": "speak-fr-01",
+      "lang": "fr",
+      "category": "speaking",
+      "skill": "speaking",
+      "level": 1,
+      "prompt": "Décris ton animal préféré en français. Dis comment il est et ce qu'il aime faire.",
+      "hint": "Dis sa couleur, sa taille et une chose qu'il aime.",
+      "reward": 1,
+      "tags": [
+        "animals"
+      ]
+    },
+    {
+      "id": "speak-fr-02",
+      "lang": "fr",
+      "category": "speaking",
+      "skill": "speaking",
+      "level": 1,
+      "prompt": "Dis en français pourquoi tu veux échanger une ressource avec un autre joueur.",
+      "hint": "Dis ce que tu veux et ce que tu donnes.",
+      "reward": 1,
+      "tags": [
+        "island"
+      ]
+    },
+    {
+      "id": "speak-fr-03",
+      "lang": "fr",
+      "category": "speaking",
+      "skill": "speaking",
+      "level": 2,
+      "prompt": "Raconte une petite histoire en français avec ces trois mots : forêt, trésor, ami.",
+      "hint": "Commence par « Un jour, dans la forêt… »",
+      "reward": 1,
+      "tags": [
+        "island"
+      ]
+    },
+    {
+      "id": "speak-fr-04",
+      "lang": "fr",
+      "category": "speaking",
+      "skill": "speaking",
+      "level": 2,
+      "prompt": "Décris ton village en français, en deux ou trois phrases.",
+      "hint": "Dis où est ton village et qui y vit.",
+      "reward": 1,
+      "tags": [
+        "island"
+      ]
+    },
+    {
+      "id": "speak-fr-05",
+      "lang": "fr",
+      "category": "speaking",
+      "skill": "speaking",
+      "level": 2,
+      "prompt": "Explique en français comment tu as construit ta route.",
+      "hint": "Dis d'abord ce que tu as fait, puis pourquoi.",
+      "reward": 1,
+      "tags": [
+        "island"
+      ]
+    },
+    {
+      "id": "speak-fr-06",
+      "lang": "fr",
+      "category": "speaking",
+      "skill": "speaking",
+      "level": 3,
+      "prompt": "Convaincs un autre joueur d'accepter ton échange, en français.",
+      "hint": "Explique pourquoi ton échange est juste pour les deux joueurs.",
+      "reward": 1,
+      "tags": [
+        "island"
+      ]
+    },
+    {
+      "id": "speak-fr-07",
+      "lang": "fr",
+      "category": "speaking",
+      "skill": "speaking",
+      "level": 3,
+      "prompt": "Raconte en français une histoire que tu as lue, avec tes propres mots.",
+      "hint": "Dis qui est le personnage principal et ce qui se passe.",
+      "reward": 1,
+      "tags": [
+        "reading"
+      ]
+    },
+    {
+      "id": "speak-fr-08",
+      "lang": "fr",
+      "category": "speaking",
+      "skill": "speaking",
+      "level": 1,
+      "prompt": "Dis en français trois choses que tu vois sur l'île.",
+      "hint": "Regarde autour de toi et nomme trois choses.",
+      "reward": 1,
+      "tags": [
+        "nature"
+      ]
+    },
+    {
+      "id": "speak-fr-09",
+      "lang": "fr",
+      "category": "speaking",
+      "skill": "speaking",
+      "level": 2,
+      "prompt": "Décris en français un animal mystérieux sans dire son nom. Les autres joueurs doivent deviner.",
+      "hint": "Donne trois indices, un par un.",
+      "reward": 1,
+      "tags": [
+        "animals"
+      ]
+    },
+    {
+      "id": "speak-fr-10",
+      "lang": "fr",
+      "category": "speaking",
+      "skill": "speaking",
+      "level": 3,
+      "prompt": "Explique en français pourquoi ton village est un bon endroit pour vivre.",
+      "hint": "Donne deux raisons et un exemple.",
+      "reward": 1,
+      "tags": [
+        "island"
+      ]
+    },
+    {
+      "id": "speak-en-01",
+      "lang": "en",
+      "category": "speaking",
+      "skill": "speaking",
+      "level": 1,
+      "prompt": "Describe your favourite animal in English. Say what it looks like and what it likes to do.",
+      "hint": "Say its colour, its size and one thing it likes.",
+      "reward": 1,
+      "tags": [
+        "animals"
+      ]
+    },
+    {
+      "id": "speak-en-02",
+      "lang": "en",
+      "category": "speaking",
+      "skill": "speaking",
+      "level": 1,
+      "prompt": "Say in English why you want to trade a resource with another player.",
+      "hint": "Say what you want and what you give.",
+      "reward": 1,
+      "tags": [
+        "island"
+      ]
+    },
+    {
+      "id": "speak-en-03",
+      "lang": "en",
+      "category": "speaking",
+      "skill": "speaking",
+      "level": 2,
+      "prompt": "Tell a short story in English using these three words: forest, treasure, friend.",
+      "hint": "Start with « One day, in the forest… »",
+      "reward": 1,
+      "tags": [
+        "island"
+      ]
+    },
+    {
+      "id": "speak-en-04",
+      "lang": "en",
+      "category": "speaking",
+      "skill": "speaking",
+      "level": 2,
+      "prompt": "Describe your village in English, in two or three sentences.",
+      "hint": "Say where your village is and who lives there.",
+      "reward": 1,
+      "tags": [
+        "island"
+      ]
+    },
+    {
+      "id": "speak-en-05",
+      "lang": "en",
+      "category": "speaking",
+      "skill": "speaking",
+      "level": 2,
+      "prompt": "Explain in English how you built your road.",
+      "hint": "Say first what you did, then why.",
+      "reward": 1,
+      "tags": [
+        "island"
+      ]
+    },
+    {
+      "id": "speak-en-06",
+      "lang": "en",
+      "category": "speaking",
+      "skill": "speaking",
+      "level": 3,
+      "prompt": "Convince another player to accept your trade, in English.",
+      "hint": "Explain why your trade is fair for both players.",
+      "reward": 1,
+      "tags": [
+        "island"
+      ]
+    },
+    {
+      "id": "speak-en-07",
+      "lang": "en",
+      "category": "speaking",
+      "skill": "speaking",
+      "level": 3,
+      "prompt": "Retell a story you have read, in English, in your own words.",
+      "hint": "Say who the main character is and what happens.",
+      "reward": 1,
+      "tags": [
+        "reading"
+      ]
+    },
+    {
+      "id": "speak-en-08",
+      "lang": "en",
+      "category": "speaking",
+      "skill": "speaking",
+      "level": 1,
+      "prompt": "Say in English three things you can see on the island.",
+      "hint": "Look around you and name three things.",
+      "reward": 1,
+      "tags": [
+        "nature"
+      ]
+    },
+    {
+      "id": "speak-en-09",
+      "lang": "en",
+      "category": "speaking",
+      "skill": "speaking",
+      "level": 2,
+      "prompt": "Describe a mystery animal in English without saying its name. The other players have to guess it.",
+      "hint": "Give three clues, one at a time.",
+      "reward": 1,
+      "tags": [
+        "animals"
+      ]
+    },
+    {
+      "id": "speak-en-10",
+      "lang": "en",
+      "category": "speaking",
+      "skill": "speaking",
+      "level": 3,
+      "prompt": "Explain in English why your village is a good place to live.",
+      "hint": "Give two reasons and one example.",
+      "reward": 1,
+      "tags": [
+        "island"
+      ]
+    }
+  ],
+  "quests": [
+    {
+      "id": "quest-01",
+      "title": "The Lost Explorer",
+      "lang": "fr",
+      "skill": "reading",
+      "level": 2,
+      "story": "Un explorateur a disparu sur l'île. Il a laissé trois indices : un chapeau près de la rivière, une corde près du pont et une lampe dans la grotte. Les enfants du village suivent les indices un par un.",
+      "prompt": "D'après les indices, où est l'explorateur ?",
+      "choices": [
+        "Dans la grotte",
+        "Dans la forêt",
+        "Sur le bateau",
+        "Dans le château"
+      ],
+      "answer": 0,
+      "hint": "Le dernier indice est une lampe dans la grotte.",
+      "rewardTokens": 2,
+      "rewardText": "2 Language Tokens + 1 wood",
+      "tags": [
+        "island",
+        "reading"
+      ]
+    },
+    {
+      "id": "quest-02",
+      "title": "The Village Mayor",
+      "lang": "en",
+      "skill": "writing",
+      "level": 2,
+      "story": "The village needs a new mayor. The mayor must tell everyone why the village is a great place to live. The children write speeches to help choose the mayor.",
+      "prompt": "Write three sentences describing your village and why it is a good place to live.",
+      "hint": "Say what your village looks like, what people do there, and why you love it.",
+      "rewardTokens": 2,
+      "rewardText": "2 Language Tokens + 1 grain",
+      "tags": [
+        "island",
+        "writing"
+      ]
+    },
+    {
+      "id": "quest-03",
+      "title": "The Island Diplomat",
+      "lang": "fr",
+      "skill": "speaking",
+      "level": 2,
+      "story": "Deux villages veulent échanger des ressources, mais ils ne sont pas d'accord. Un diplomate doit les aider à se mettre d'accord. Tu es le diplomate !",
+      "prompt": "Négocie un échange avec un autre joueur en français. Explique pourquoi ton échange est juste pour tout le monde.",
+      "hint": "Dis ce que tu donnes, ce que tu veux et pourquoi c'est juste.",
+      "rewardTokens": 2,
+      "rewardText": "2 Language Tokens + 1 brick",
+      "tags": [
+        "island",
+        "speaking"
+      ]
+    },
+    {
+      "id": "quest-04",
+      "title": "The Mystery Animal",
+      "lang": "en",
+      "skill": "speaking",
+      "level": 1,
+      "story": "A strange animal lives on the island. Nobody knows its name. It comes out only at night, it leaves blue footprints, and it sings like a bird.",
+      "prompt": "Describe the mystery animal using at least three clues, without saying its name. The other players must guess what it is.",
+      "hint": "Give one clue at a time: when it comes out, what it leaves, and what it sounds like.",
+      "rewardTokens": 2,
+      "rewardText": "2 Language Tokens + 1 wool",
+      "tags": [
+        "animals",
+        "speaking"
+      ]
+    },
+    {
+      "id": "quest-05",
+      "title": "The Treasure Map",
+      "lang": "fr",
+      "skill": "reading",
+      "level": 1,
+      "story": "Les enfants trouvent une vieille carte. La carte dit : « Traverse la rivière, passe devant le grand chêne, et cherche sous la pierre rouge. »",
+      "prompt": "D'après la carte, où est le trésor ?",
+      "choices": [
+        "Sous la pierre rouge",
+        "Dans le bateau",
+        "Sur le toit",
+        "Dans l'école"
+      ],
+      "answer": 0,
+      "hint": "La carte dit de chercher sous une pierre d'une couleur.",
+      "rewardTokens": 2,
+      "rewardText": "2 Language Tokens + 1 stone",
+      "tags": [
+        "island",
+        "reading"
+      ]
+    },
+    {
+      "id": "quest-06",
+      "title": "The Dragon's Library",
+      "lang": "en",
+      "skill": "reading",
+      "level": 3,
+      "story": "Deep in the forest there is a library run by a friendly dragon. The dragon loves stories. One day, a young explorer named Rosa finds a book with no ending. The dragon says: 'If you can tell me what happens next, the treasure is yours.' Rosa reads the book carefully. The hero is lost in a cave, and a small light is shining in the dark.",
+      "prompt": "What will probably happen next in the story?",
+      "choices": [
+        "The hero will follow the light and find a way out",
+        "The hero will go to sleep in the cave",
+        "The book will close by itself",
+        "The dragon will eat the book"
+      ],
+      "answer": 0,
+      "hint": "The small light is a clue. What would a lost hero do with a light?",
+      "rewardTokens": 3,
+      "rewardText": "3 Language Tokens + 1 grain",
+      "tags": [
+        "reading",
+        "island"
+      ]
+    },
+    {
+      "id": "quest-07",
+      "title": "Le Pont Cassé",
+      "lang": "fr",
+      "skill": "vocabulary",
+      "level": 2,
+      "story": "Le pont de l'île est cassé et les enfants ne peuvent pas aller à l'école. Pour le réparer, il faut du bois, des cordes et beaucoup de courage.",
+      "prompt": "Comment dit-on « bridge » en français ?",
+      "choices": [
+        "Le bateau",
+        "Le pont",
+        "La rivière",
+        "Le château"
+      ],
+      "answer": 1,
+      "hint": "C'est ce qui permet de traverser une rivière.",
+      "rewardTokens": 2,
+      "rewardText": "2 Language Tokens + 1 wood",
+      "tags": [
+        "island",
+        "vocabulary"
+      ]
+    },
+    {
+      "id": "quest-08",
+      "title": "The Singing Cave",
+      "lang": "en",
+      "skill": "writing",
+      "level": 3,
+      "story": "Ines found a cave that sings at night. The wind moves between the stones and makes soft music. Her friends want to hear it, but they are a little bit afraid.",
+      "prompt": "Write a short paragraph to convince your friends that the cave is not scary.",
+      "hint": "Explain where the sound comes from and what you found in the cave.",
+      "rewardTokens": 3,
+      "rewardText": "3 Language Tokens + 1 stone",
+      "tags": [
+        "island",
+        "writing"
+      ]
+    },
+    {
+      "id": "quest-09",
+      "title": "Le Marché des Mots",
+      "lang": "fr",
+      "skill": "vocabulary",
+      "level": 1,
+      "story": "Au marché de l'île, chaque vendeur vend un mot. Pour acheter un mot, il faut connaître sa signification en anglais.",
+      "prompt": "Que veut dire « le soleil » en anglais ?",
+      "choices": [
+        "The moon",
+        "The sun",
+        "The rain",
+        "The wind"
+      ],
+      "answer": 1,
+      "hint": "C'est ce qui brille dans le ciel le jour.",
+      "rewardTokens": 2,
+      "rewardText": "2 Language Tokens + 1 grain",
+      "tags": [
+        "vocabulary",
+        "nature"
+      ]
+    },
+    {
+      "id": "quest-10",
+      "title": "The Stormy Night",
+      "lang": "en",
+      "skill": "reading",
+      "level": 2,
+      "story": "One night, a big storm comes to the island. The wind blows hard and the rain falls fast. Sara and her brother close all the windows. In the morning, the sun comes back. They go outside and see a rainbow over the sea.",
+      "prompt": "What happens first in the story?",
+      "choices": [
+        "The sun comes back",
+        "Sara and her brother close the windows",
+        "A big storm comes to the island",
+        "They see a rainbow"
+      ],
+      "answer": 2,
+      "hint": "The first sentence tells what starts the story.",
+      "rewardTokens": 2,
+      "rewardText": "2 Language Tokens + 1 wool",
+      "tags": [
+        "weather",
+        "reading"
+      ]
+    },
+    {
+      "id": "quest-11",
+      "title": "La Graine Magique",
+      "lang": "fr",
+      "skill": "writing",
+      "level": 1,
+      "story": "Maya plante une petite graine dans un pot. Chaque jour, elle l'arrose. Un matin, une petite feuille verte apparaît.",
+      "prompt": "Écris une phrase pour dire ce que Maya va faire ensuite.",
+      "hint": "Dis ce que Maya va faire avec sa plante.",
+      "rewardTokens": 2,
+      "rewardText": "2 Language Tokens + 1 grain",
+      "tags": [
+        "nature",
+        "writing"
+      ]
+    },
+    {
+      "id": "quest-12",
+      "title": "The Helpful Neighbour",
+      "lang": "en",
+      "skill": "speaking",
+      "level": 3,
+      "story": "A new neighbour arrives on the island. He does not speak English very well. The children help him learn words, and he shares his bread with them.",
+      "prompt": "Explain to the other players why helping a new neighbour is a good idea. Give two reasons.",
+      "hint": "Think about what happens when people help each other.",
+      "rewardTokens": 2,
+      "rewardText": "2 Language Tokens + 1 brick",
+      "tags": [
+        "feelings",
+        "speaking"
+      ]
+    },
+    {
+      "id": "quest-13",
+      "title": "Le Trésor du Renard",
+      "lang": "fr",
+      "skill": "reading",
+      "level": 3,
+      "story": "Le renard Roux a caché un trésor dans la forêt. Il a laissé un message : « Mon trésor est là où le soleil se lève, près de l'arbre le plus vieux. » Léo lit le message et réfléchit. Le soleil se lève à l'est. L'arbre le plus vieux est près de la rivière. Léo court vers l'est, jusqu'à la rivière.",
+      "prompt": "Où Léo va-t-il chercher le trésor ?",
+      "choices": [
+        "À l'ouest, près du pont",
+        "À l'est, près de la rivière",
+        "Au nord, près du château",
+        "Au sud, près de l'école"
+      ],
+      "answer": 1,
+      "hint": "Le soleil se lève à l'est, et le vieil arbre est près de la rivière.",
+      "rewardTokens": 3,
+      "rewardText": "3 Language Tokens + 1 stone",
+      "tags": [
+        "island",
+        "reading"
+      ]
+    },
+    {
+      "id": "quest-14",
+      "title": "The Word Market",
+      "lang": "en",
+      "skill": "vocabulary",
+      "level": 1,
+      "story": "At the island market, every seller sells a word. To buy a word, you must know what it means in French.",
+      "prompt": "How do you say « the cat » in French?",
+      "choices": [
+        "Le chien",
+        "Le chat",
+        "Le poisson",
+        "L'oiseau"
+      ],
+      "answer": 1,
+      "hint": "This animal says 'miaou'.",
+      "rewardTokens": 2,
+      "rewardText": "2 Language Tokens + 1 wool",
+      "tags": [
+        "vocabulary",
+        "animals"
+      ]
+    },
+    {
+      "id": "quest-15",
+      "title": "The Island Feast",
+      "lang": "fr",
+      "skill": "speaking",
+      "level": 2,
+      "story": "Demain, c'est la fête du village. Tout le monde apporte quelque chose à manger. Les enfants doivent inviter les voisins.",
+      "prompt": "Invite un autre joueur à la fête en français. Dis quand c'est, où c'est et ce qu'il faut apporter.",
+      "hint": "Dis le jour, le lieu et une chose à apporter.",
+      "rewardTokens": 2,
+      "rewardText": "2 Language Tokens + 1 grain",
+      "tags": [
+        "island",
+        "speaking"
+      ]
+    }
+  ]
+}
