@@ -18,7 +18,8 @@
       "reward": 1,
       "tags": [
         "animals"
-      ]
+      ],
+      "topic": "animals"
     },
     {
       "id": "fr-vocab-02",
@@ -38,7 +39,8 @@
       "reward": 1,
       "tags": [
         "animals"
-      ]
+      ],
+      "topic": "animals"
     },
     {
       "id": "fr-vocab-03",
@@ -58,7 +60,8 @@
       "reward": 1,
       "tags": [
         "home"
-      ]
+      ],
+      "topic": "home"
     },
     {
       "id": "fr-vocab-04",
@@ -78,7 +81,8 @@
       "reward": 1,
       "tags": [
         "nature"
-      ]
+      ],
+      "topic": "nature"
     },
     {
       "id": "fr-vocab-05",
@@ -98,7 +102,8 @@
       "reward": 1,
       "tags": [
         "nature"
-      ]
+      ],
+      "topic": "nature"
     },
     {
       "id": "fr-vocab-06",
@@ -118,7 +123,8 @@
       "reward": 1,
       "tags": [
         "food"
-      ]
+      ],
+      "topic": "grocery"
     },
     {
       "id": "fr-vocab-07",
@@ -138,7 +144,8 @@
       "reward": 1,
       "tags": [
         "food"
-      ]
+      ],
+      "topic": "grocery"
     },
     {
       "id": "fr-vocab-08",
@@ -158,7 +165,8 @@
       "reward": 1,
       "tags": [
         "food"
-      ]
+      ],
+      "topic": "grocery"
     },
     {
       "id": "fr-vocab-09",
@@ -178,7 +186,8 @@
       "reward": 1,
       "tags": [
         "school"
-      ]
+      ],
+      "topic": "school"
     },
     {
       "id": "fr-vocab-10",
@@ -198,7 +207,8 @@
       "reward": 1,
       "tags": [
         "school"
-      ]
+      ],
+      "topic": "school"
     },
     {
       "id": "fr-vocab-11",
@@ -218,7 +228,8 @@
       "reward": 1,
       "tags": [
         "family"
-      ]
+      ],
+      "topic": "home"
     },
     {
       "id": "fr-vocab-12",
@@ -238,7 +249,8 @@
       "reward": 1,
       "tags": [
         "family"
-      ]
+      ],
+      "topic": "home"
     },
     {
       "id": "fr-vocab-13",
@@ -258,7 +270,8 @@
       "reward": 1,
       "tags": [
         "animals"
-      ]
+      ],
+      "topic": "animals"
     },
     {
       "id": "fr-vocab-14",
@@ -278,7 +291,8 @@
       "reward": 1,
       "tags": [
         "animals"
-      ]
+      ],
+      "topic": "animals"
     },
     {
       "id": "fr-vocab-15",
@@ -298,7 +312,8 @@
       "reward": 1,
       "tags": [
         "nature"
-      ]
+      ],
+      "topic": "nature"
     },
     {
       "id": "fr-vocab-16",
@@ -318,7 +333,8 @@
       "reward": 1,
       "tags": [
         "animals"
-      ]
+      ],
+      "topic": "animals"
     },
     {
       "id": "fr-vocab-17",
@@ -338,7 +354,8 @@
       "reward": 1,
       "tags": [
         "animals"
-      ]
+      ],
+      "topic": "animals"
     },
     {
       "id": "fr-vocab-18",
@@ -358,7 +375,8 @@
       "reward": 1,
       "tags": [
         "nature"
-      ]
+      ],
+      "topic": "nature"
     },
     {
       "id": "fr-vocab-19",
@@ -378,7 +396,8 @@
       "reward": 1,
       "tags": [
         "nature"
-      ]
+      ],
+      "topic": "nature"
     },
     {
       "id": "fr-vocab-20",
@@ -398,7 +417,8 @@
       "reward": 1,
       "tags": [
         "transport"
-      ]
+      ],
+      "topic": "nature"
     },
     {
       "id": "fr-vocab-21",
@@ -418,7 +438,8 @@
       "reward": 1,
       "tags": [
         "island"
-      ]
+      ],
+      "topic": "home"
     },
     {
       "id": "fr-vocab-22",
@@ -438,7 +459,8 @@
       "reward": 1,
       "tags": [
         "island"
-      ]
+      ],
+      "topic": "home"
     },
     {
       "id": "fr-vocab-23",
@@ -458,7 +480,8 @@
       "reward": 1,
       "tags": [
         "weather"
-      ]
+      ],
+      "topic": "nature"
     },
     {
       "id": "fr-vocab-24",
@@ -478,7 +501,8 @@
       "reward": 1,
       "tags": [
         "weather"
-      ]
+      ],
+      "topic": "nature"
     },
     {
       "id": "fr-vocab-25",
@@ -498,7 +522,8 @@
       "reward": 1,
       "tags": [
         "weather"
-      ]
+      ],
+      "topic": "nature"
     },
     {
       "id": "fr-vocab-26",
@@ -518,7 +543,8 @@
       "reward": 1,
       "tags": [
         "home"
-      ]
+      ],
+      "topic": "home"
     },
     {
       "id": "fr-vocab-27",
@@ -538,7 +564,8 @@
       "reward": 1,
       "tags": [
         "home"
-      ]
+      ],
+      "topic": "home"
     },
     {
       "id": "fr-vocab-28",
@@ -558,7 +585,8 @@
       "reward": 1,
       "tags": [
         "transport"
-      ]
+      ],
+      "topic": "nature"
     },
     {
       "id": "fr-vocab-29",
@@ -578,7 +606,8 @@
       "reward": 1,
       "tags": [
         "nature"
-      ]
+      ],
+      "topic": "nature"
     },
     {
       "id": "fr-vocab-30",
@@ -598,7 +627,8 @@
       "reward": 1,
       "tags": [
         "island"
-      ]
+      ],
+      "topic": "grocery"
     },
     {
       "id": "fr-vocab-31",
@@ -618,7 +648,8 @@
       "reward": 2,
       "tags": [
         "feelings"
-      ]
+      ],
+      "topic": "school"
     },
     {
       "id": "fr-vocab-32",
@@ -638,7 +669,8 @@
       "reward": 2,
       "tags": [
         "feelings"
-      ]
+      ],
+      "topic": "school"
     },
     {
       "id": "fr-vocab-33",
@@ -658,7 +690,8 @@
       "reward": 2,
       "tags": [
         "island"
-      ]
+      ],
+      "topic": "nature"
     },
     {
       "id": "fr-vocab-34",
@@ -678,7 +711,8 @@
       "reward": 2,
       "tags": [
         "island"
-      ]
+      ],
+      "topic": "school"
     },
     {
       "id": "fr-vocab-35",
@@ -698,7 +732,8 @@
       "reward": 2,
       "tags": [
         "island"
-      ]
+      ],
+      "topic": "nature"
     },
     {
       "id": "fr-vocab-36",
@@ -718,7 +753,8 @@
       "reward": 2,
       "tags": [
         "island"
-      ]
+      ],
+      "topic": "school"
     },
     {
       "id": "fr-vocab-37",
@@ -738,7 +774,8 @@
       "reward": 2,
       "tags": [
         "island"
-      ]
+      ],
+      "topic": "nature"
     },
     {
       "id": "fr-vocab-38",
@@ -758,7 +795,8 @@
       "reward": 2,
       "tags": [
         "feelings"
-      ]
+      ],
+      "topic": "school"
     },
     {
       "id": "fr-vocab-39",
@@ -778,7 +816,8 @@
       "reward": 2,
       "tags": [
         "feelings"
-      ]
+      ],
+      "topic": "school"
     },
     {
       "id": "fr-vocab-40",
@@ -798,7 +837,8 @@
       "reward": 2,
       "tags": [
         "weather"
-      ]
+      ],
+      "topic": "nature"
     },
     {
       "id": "en-vocab-01",
@@ -818,7 +858,8 @@
       "reward": 1,
       "tags": [
         "animals"
-      ]
+      ],
+      "topic": "animals"
     },
     {
       "id": "en-vocab-02",
@@ -838,7 +879,8 @@
       "reward": 1,
       "tags": [
         "animals"
-      ]
+      ],
+      "topic": "animals"
     },
     {
       "id": "en-vocab-03",
@@ -858,7 +900,8 @@
       "reward": 1,
       "tags": [
         "animals"
-      ]
+      ],
+      "topic": "animals"
     },
     {
       "id": "en-vocab-04",
@@ -878,7 +921,8 @@
       "reward": 1,
       "tags": [
         "animals"
-      ]
+      ],
+      "topic": "animals"
     },
     {
       "id": "en-vocab-05",
@@ -898,7 +942,8 @@
       "reward": 1,
       "tags": [
         "food"
-      ]
+      ],
+      "topic": "grocery"
     },
     {
       "id": "en-vocab-06",
@@ -918,7 +963,8 @@
       "reward": 1,
       "tags": [
         "food"
-      ]
+      ],
+      "topic": "grocery"
     },
     {
       "id": "en-vocab-07",
@@ -938,7 +984,8 @@
       "reward": 1,
       "tags": [
         "food"
-      ]
+      ],
+      "topic": "grocery"
     },
     {
       "id": "en-vocab-08",
@@ -958,7 +1005,8 @@
       "reward": 1,
       "tags": [
         "food"
-      ]
+      ],
+      "topic": "grocery"
     },
     {
       "id": "en-vocab-09",
@@ -978,7 +1026,8 @@
       "reward": 1,
       "tags": [
         "food"
-      ]
+      ],
+      "topic": "grocery"
     },
     {
       "id": "en-vocab-10",
@@ -998,7 +1047,8 @@
       "reward": 1,
       "tags": [
         "school"
-      ]
+      ],
+      "topic": "school"
     },
     {
       "id": "en-vocab-11",
@@ -1018,7 +1068,8 @@
       "reward": 1,
       "tags": [
         "school"
-      ]
+      ],
+      "topic": "school"
     },
     {
       "id": "en-vocab-12",
@@ -1038,7 +1089,8 @@
       "reward": 1,
       "tags": [
         "home"
-      ]
+      ],
+      "topic": "home"
     },
     {
       "id": "en-vocab-13",
@@ -1058,7 +1110,8 @@
       "reward": 1,
       "tags": [
         "nature"
-      ]
+      ],
+      "topic": "nature"
     },
     {
       "id": "en-vocab-14",
@@ -1078,7 +1131,8 @@
       "reward": 1,
       "tags": [
         "nature"
-      ]
+      ],
+      "topic": "nature"
     },
     {
       "id": "en-vocab-15",
@@ -1098,7 +1152,8 @@
       "reward": 1,
       "tags": [
         "nature"
-      ]
+      ],
+      "topic": "nature"
     },
     {
       "id": "en-vocab-16",
@@ -1118,7 +1173,8 @@
       "reward": 1,
       "tags": [
         "animals"
-      ]
+      ],
+      "topic": "animals"
     },
     {
       "id": "en-vocab-17",
@@ -1138,7 +1194,8 @@
       "reward": 1,
       "tags": [
         "animals"
-      ]
+      ],
+      "topic": "animals"
     },
     {
       "id": "en-vocab-18",
@@ -1158,7 +1215,8 @@
       "reward": 1,
       "tags": [
         "animals"
-      ]
+      ],
+      "topic": "animals"
     },
     {
       "id": "en-vocab-19",
@@ -1178,7 +1236,8 @@
       "reward": 1,
       "tags": [
         "nature"
-      ]
+      ],
+      "topic": "nature"
     },
     {
       "id": "en-vocab-20",
@@ -1198,7 +1257,8 @@
       "reward": 1,
       "tags": [
         "island"
-      ]
+      ],
+      "topic": "nature"
     },
     {
       "id": "en-vocab-21",
@@ -1218,7 +1278,8 @@
       "reward": 1,
       "tags": [
         "island"
-      ]
+      ],
+      "topic": "nature"
     },
     {
       "id": "en-vocab-22",
@@ -1238,7 +1299,8 @@
       "reward": 1,
       "tags": [
         "transport"
-      ]
+      ],
+      "topic": "nature"
     },
     {
       "id": "en-vocab-23",
@@ -1258,7 +1320,8 @@
       "reward": 1,
       "tags": [
         "transport"
-      ]
+      ],
+      "topic": "nature"
     },
     {
       "id": "en-vocab-24",
@@ -1278,7 +1341,8 @@
       "reward": 1,
       "tags": [
         "transport"
-      ]
+      ],
+      "topic": "nature"
     },
     {
       "id": "en-vocab-25",
@@ -1298,7 +1362,8 @@
       "reward": 1,
       "tags": [
         "people"
-      ]
+      ],
+      "topic": "body"
     },
     {
       "id": "en-vocab-26",
@@ -1318,7 +1383,8 @@
       "reward": 1,
       "tags": [
         "school"
-      ]
+      ],
+      "topic": "school"
     },
     {
       "id": "en-vocab-27",
@@ -1338,7 +1404,8 @@
       "reward": 1,
       "tags": [
         "family"
-      ]
+      ],
+      "topic": "home"
     },
     {
       "id": "en-vocab-28",
@@ -1358,7 +1425,8 @@
       "reward": 1,
       "tags": [
         "family"
-      ]
+      ],
+      "topic": "home"
     },
     {
       "id": "en-vocab-29",
@@ -1378,7 +1446,8 @@
       "reward": 1,
       "tags": [
         "family"
-      ]
+      ],
+      "topic": "home"
     },
     {
       "id": "en-vocab-30",
@@ -1398,7 +1467,8 @@
       "reward": 1,
       "tags": [
         "animals"
-      ]
+      ],
+      "topic": "animals"
     },
     {
       "id": "en-vocab-31",
@@ -1418,7 +1488,8 @@
       "reward": 2,
       "tags": [
         "feelings"
-      ]
+      ],
+      "topic": "school"
     },
     {
       "id": "en-vocab-32",
@@ -1438,7 +1509,8 @@
       "reward": 2,
       "tags": [
         "feelings"
-      ]
+      ],
+      "topic": "school"
     },
     {
       "id": "en-vocab-33",
@@ -1458,7 +1530,8 @@
       "reward": 2,
       "tags": [
         "island"
-      ]
+      ],
+      "topic": "nature"
     },
     {
       "id": "en-vocab-34",
@@ -1478,7 +1551,8 @@
       "reward": 2,
       "tags": [
         "island"
-      ]
+      ],
+      "topic": "school"
     },
     {
       "id": "en-vocab-35",
@@ -1498,7 +1572,8 @@
       "reward": 2,
       "tags": [
         "island"
-      ]
+      ],
+      "topic": "nature"
     },
     {
       "id": "en-vocab-36",
@@ -1518,7 +1593,8 @@
       "reward": 2,
       "tags": [
         "island"
-      ]
+      ],
+      "topic": "school"
     },
     {
       "id": "en-vocab-37",
@@ -1538,7 +1614,8 @@
       "reward": 2,
       "tags": [
         "island"
-      ]
+      ],
+      "topic": "nature"
     },
     {
       "id": "en-vocab-38",
@@ -1558,7 +1635,8 @@
       "reward": 2,
       "tags": [
         "feelings"
-      ]
+      ],
+      "topic": "school"
     },
     {
       "id": "en-vocab-39",
@@ -1578,7 +1656,8 @@
       "reward": 2,
       "tags": [
         "feelings"
-      ]
+      ],
+      "topic": "school"
     },
     {
       "id": "en-vocab-40",
@@ -1598,6 +1677,1267 @@
       "reward": 2,
       "tags": [
         "weather"
+      ],
+      "topic": "nature"
+    },
+    {
+      "id": "fr-vocab-41",
+      "lang": "fr",
+      "category": "vocabulary",
+      "skill": "vocabulary",
+      "level": 1,
+      "topic": "body",
+      "prompt": "What does « la tête » mean in English?",
+      "choices": [
+        "hand",
+        "arm",
+        "head",
+        "leg"
+      ],
+      "answer": 2,
+      "hint": "Your head is at the top — « la tête » is where your brain is.",
+      "reward": 1,
+      "tags": [
+        "body"
+      ]
+    },
+    {
+      "id": "fr-vocab-42",
+      "lang": "fr",
+      "category": "vocabulary",
+      "skill": "vocabulary",
+      "level": 1,
+      "topic": "body",
+      "prompt": "What does « le bras » mean in English?",
+      "choices": [
+        "foot",
+        "knee",
+        "hand",
+        "arm"
+      ],
+      "answer": 3,
+      "hint": "You have two of them, and you use them to hug.",
+      "reward": 1,
+      "tags": [
+        "body"
+      ]
+    },
+    {
+      "id": "fr-vocab-43",
+      "lang": "fr",
+      "category": "vocabulary",
+      "skill": "vocabulary",
+      "level": 2,
+      "topic": "body",
+      "prompt": "What does « la jambe » mean in English?",
+      "choices": [
+        "arm",
+        "leg",
+        "toe",
+        "foot"
+      ],
+      "answer": 1,
+      "hint": "You walk on your legs — « la jambe » helps you run and jump.",
+      "reward": 1,
+      "tags": [
+        "body"
+      ]
+    },
+    {
+      "id": "fr-vocab-44",
+      "lang": "fr",
+      "category": "vocabulary",
+      "skill": "vocabulary",
+      "level": 3,
+      "topic": "body",
+      "prompt": "What does « le coude » mean in English?",
+      "choices": [
+        "ankle",
+        "wrist",
+        "elbow",
+        "shoulder"
+      ],
+      "answer": 2,
+      "hint": "The bend in the middle of your arm is your elbow.",
+      "reward": 1,
+      "tags": [
+        "body"
+      ]
+    },
+    {
+      "id": "en-vocab-41",
+      "lang": "en",
+      "category": "vocabulary",
+      "skill": "vocabulary",
+      "level": 1,
+      "topic": "body",
+      "prompt": "What does « hand » mean in French?",
+      "choices": [
+        "le bras",
+        "la main",
+        "le pied",
+        "la tête"
+      ],
+      "answer": 1,
+      "hint": "You hold things with it — five fingers!",
+      "reward": 1,
+      "tags": [
+        "body"
+      ]
+    },
+    {
+      "id": "en-vocab-42",
+      "lang": "en",
+      "category": "vocabulary",
+      "skill": "vocabulary",
+      "level": 1,
+      "topic": "body",
+      "prompt": "What does « ear » mean in French?",
+      "choices": [
+        "l'œil",
+        "la bouche",
+        "l'oreille",
+        "le nez"
+      ],
+      "answer": 2,
+      "hint": "You listen with it.",
+      "reward": 1,
+      "tags": [
+        "body"
+      ]
+    },
+    {
+      "id": "en-vocab-43",
+      "lang": "en",
+      "category": "vocabulary",
+      "skill": "vocabulary",
+      "level": 2,
+      "topic": "body",
+      "prompt": "What does « eye » mean in French?",
+      "choices": [
+        "le nez",
+        "l'oreille",
+        "la bouche",
+        "l'œil"
+      ],
+      "answer": 3,
+      "hint": "You see with it.",
+      "reward": 1,
+      "tags": [
+        "body"
+      ]
+    },
+    {
+      "id": "en-vocab-44",
+      "lang": "en",
+      "category": "vocabulary",
+      "skill": "vocabulary",
+      "level": 3,
+      "topic": "body",
+      "prompt": "What does « shoulder » mean in French?",
+      "choices": [
+        "le poignet",
+        "l'épaule",
+        "le genou",
+        "le coude"
+      ],
+      "answer": 1,
+      "hint": "The part of your body where your arm joins your body.",
+      "reward": 1,
+      "tags": [
+        "body"
+      ]
+    },
+    {
+      "id": "fr-vocab-45",
+      "lang": "fr",
+      "category": "vocabulary",
+      "skill": "vocabulary",
+      "level": 1,
+      "topic": "verbs",
+      "prompt": "What does « manger » mean in English?",
+      "choices": [
+        "to drink",
+        "to sleep",
+        "to eat",
+        "to run"
+      ],
+      "answer": 2,
+      "hint": "Manger is what you do at dinner time.",
+      "reward": 1,
+      "tags": [
+        "verbs"
+      ]
+    },
+    {
+      "id": "fr-vocab-46",
+      "lang": "fr",
+      "category": "vocabulary",
+      "skill": "vocabulary",
+      "level": 1,
+      "topic": "verbs",
+      "prompt": "What does « courir » mean in English?",
+      "choices": [
+        "to walk",
+        "to swim",
+        "to jump",
+        "to run"
+      ],
+      "answer": 3,
+      "hint": "Courir is fast — faster than walking!",
+      "reward": 1,
+      "tags": [
+        "verbs"
+      ]
+    },
+    {
+      "id": "fr-vocab-47",
+      "lang": "fr",
+      "category": "vocabulary",
+      "skill": "vocabulary",
+      "level": 2,
+      "topic": "verbs",
+      "prompt": "What does « dormir » mean in English?",
+      "choices": [
+        "to read",
+        "to sleep",
+        "to dream",
+        "to wake up"
+      ],
+      "answer": 1,
+      "hint": "You do this in bed at night.",
+      "reward": 1,
+      "tags": [
+        "verbs"
+      ]
+    },
+    {
+      "id": "fr-vocab-48",
+      "lang": "fr",
+      "category": "vocabulary",
+      "skill": "vocabulary",
+      "level": 3,
+      "topic": "verbs",
+      "prompt": "What does « étudier » mean in English?",
+      "choices": [
+        "to play",
+        "to teach",
+        "to write",
+        "to study"
+      ],
+      "answer": 3,
+      "hint": "You do this with your books to learn new things.",
+      "reward": 1,
+      "tags": [
+        "verbs"
+      ]
+    },
+    {
+      "id": "en-vocab-45",
+      "lang": "en",
+      "category": "vocabulary",
+      "skill": "vocabulary",
+      "level": 1,
+      "topic": "verbs",
+      "prompt": "What does « play » mean in French?",
+      "choices": [
+        "rire",
+        "chanter",
+        "jouer",
+        "danser"
+      ],
+      "answer": 2,
+      "hint": "What you do with your friends at recess.",
+      "reward": 1,
+      "tags": [
+        "verbs"
+      ]
+    },
+    {
+      "id": "en-vocab-46",
+      "lang": "en",
+      "category": "vocabulary",
+      "skill": "vocabulary",
+      "level": 1,
+      "topic": "verbs",
+      "prompt": "What does « read » mean in French?",
+      "choices": [
+        "écrire",
+        "parler",
+        "lire",
+        "écouter"
+      ],
+      "answer": 2,
+      "hint": "What you do with a book.",
+      "reward": 1,
+      "tags": [
+        "verbs"
+      ]
+    },
+    {
+      "id": "en-vocab-47",
+      "lang": "en",
+      "category": "vocabulary",
+      "skill": "vocabulary",
+      "level": 2,
+      "topic": "verbs",
+      "prompt": "What does « jump » mean in French?",
+      "choices": [
+        "courir",
+        "nager",
+        "marcher",
+        "sauter"
+      ],
+      "answer": 3,
+      "hint": "You go up in the air with both feet.",
+      "reward": 1,
+      "tags": [
+        "verbs"
+      ]
+    },
+    {
+      "id": "en-vocab-48",
+      "lang": "en",
+      "category": "vocabulary",
+      "skill": "vocabulary",
+      "level": 3,
+      "topic": "verbs",
+      "prompt": "What does « dance » mean in French?",
+      "choices": [
+        "danser",
+        "chanter",
+        "jouer",
+        "sauter"
+      ],
+      "answer": 0,
+      "hint": "You move to music.",
+      "reward": 1,
+      "tags": [
+        "verbs"
+      ]
+    },
+    {
+      "id": "fr-vocab-49",
+      "lang": "fr",
+      "category": "vocabulary",
+      "skill": "vocabulary",
+      "level": 1,
+      "topic": "grocery",
+      "prompt": "What does « la carotte » mean in English?",
+      "choices": [
+        "carrot",
+        "cucumber",
+        "potato",
+        "cabbage"
+      ],
+      "answer": 0,
+      "hint": "Orange and crunchy — rabbits love it.",
+      "reward": 1,
+      "tags": [
+        "grocery"
+      ]
+    },
+    {
+      "id": "fr-vocab-50",
+      "lang": "fr",
+      "category": "vocabulary",
+      "skill": "vocabulary",
+      "level": 1,
+      "topic": "grocery",
+      "prompt": "What does « le riz » mean in English?",
+      "choices": [
+        "corn",
+        "rice",
+        "bread",
+        "pasta"
+      ],
+      "answer": 1,
+      "hint": "Small white grains you eat with a spoon or chopsticks.",
+      "reward": 1,
+      "tags": [
+        "grocery"
+      ]
+    },
+    {
+      "id": "fr-vocab-51",
+      "lang": "fr",
+      "category": "vocabulary",
+      "skill": "vocabulary",
+      "level": 2,
+      "topic": "grocery",
+      "prompt": "What does « la tomate » mean in English?",
+      "choices": [
+        "pepper",
+        "tomato",
+        "carrot",
+        "potato"
+      ],
+      "answer": 1,
+      "hint": "Red and round — it grows on a plant in the garden.",
+      "reward": 1,
+      "tags": [
+        "grocery"
+      ]
+    },
+    {
+      "id": "fr-vocab-52",
+      "lang": "fr",
+      "category": "vocabulary",
+      "skill": "vocabulary",
+      "level": 3,
+      "topic": "grocery",
+      "prompt": "What does « le yaourt » mean in English?",
+      "choices": [
+        "cream",
+        "cheese",
+        "butter",
+        "yogurt"
+      ],
+      "answer": 3,
+      "hint": "A creamy snack that often comes in a little pot.",
+      "reward": 1,
+      "tags": [
+        "grocery"
+      ]
+    },
+    {
+      "id": "en-vocab-49",
+      "lang": "en",
+      "category": "vocabulary",
+      "skill": "vocabulary",
+      "level": 1,
+      "topic": "grocery",
+      "prompt": "What does « egg » mean in French?",
+      "choices": [
+        "l'œuf",
+        "le lait",
+        "le beurre",
+        "le sucre"
+      ],
+      "answer": 0,
+      "hint": "It comes from a hen — you eat it for breakfast.",
+      "reward": 1,
+      "tags": [
+        "grocery"
+      ]
+    },
+    {
+      "id": "en-vocab-50",
+      "lang": "en",
+      "category": "vocabulary",
+      "skill": "vocabulary",
+      "level": 1,
+      "topic": "grocery",
+      "prompt": "What does « orange » mean in French?",
+      "choices": [
+        "la pomme",
+        "l'orange",
+        "la poire",
+        "la banane"
+      ],
+      "answer": 1,
+      "hint": "A round orange fruit full of juice.",
+      "reward": 1,
+      "tags": [
+        "grocery"
+      ]
+    },
+    {
+      "id": "en-vocab-51",
+      "lang": "en",
+      "category": "vocabulary",
+      "skill": "vocabulary",
+      "level": 2,
+      "topic": "grocery",
+      "prompt": "What does « butter » mean in French?",
+      "choices": [
+        "le yaourt",
+        "le fromage",
+        "la crème",
+        "le beurre"
+      ],
+      "answer": 3,
+      "hint": "You spread it on bread.",
+      "reward": 1,
+      "tags": [
+        "grocery"
+      ]
+    },
+    {
+      "id": "en-vocab-52",
+      "lang": "en",
+      "category": "vocabulary",
+      "skill": "vocabulary",
+      "level": 3,
+      "topic": "grocery",
+      "prompt": "What does « honey » mean in French?",
+      "choices": [
+        "la confiture",
+        "le miel",
+        "le sirop",
+        "le sucre"
+      ],
+      "answer": 1,
+      "hint": "Sweet and golden — bees make it.",
+      "reward": 1,
+      "tags": [
+        "grocery"
+      ]
+    },
+    {
+      "id": "fr-vocab-53",
+      "lang": "fr",
+      "category": "vocabulary",
+      "skill": "vocabulary",
+      "level": 1,
+      "topic": "animals",
+      "prompt": "What does « le lion » mean in English?",
+      "choices": [
+        "bear",
+        "lion",
+        "tiger",
+        "wolf"
+      ],
+      "answer": 1,
+      "hint": "The king of the animals, with a big mane.",
+      "reward": 1,
+      "tags": [
+        "animals"
+      ]
+    },
+    {
+      "id": "fr-vocab-54",
+      "lang": "fr",
+      "category": "vocabulary",
+      "skill": "vocabulary",
+      "level": 1,
+      "topic": "animals",
+      "prompt": "What does « la vache » mean in English?",
+      "choices": [
+        "sheep",
+        "pig",
+        "goat",
+        "cow"
+      ],
+      "answer": 3,
+      "hint": "It says « meuh » and gives us milk.",
+      "reward": 1,
+      "tags": [
+        "animals"
+      ]
+    },
+    {
+      "id": "fr-vocab-55",
+      "lang": "fr",
+      "category": "vocabulary",
+      "skill": "vocabulary",
+      "level": 2,
+      "topic": "animals",
+      "prompt": "What does « l'ours » mean in English?",
+      "choices": [
+        "bear",
+        "wolf",
+        "deer",
+        "fox"
+      ],
+      "answer": 0,
+      "hint": "A big furry animal that sleeps all winter.",
+      "reward": 1,
+      "tags": [
+        "animals"
+      ]
+    },
+    {
+      "id": "fr-vocab-56",
+      "lang": "fr",
+      "category": "vocabulary",
+      "skill": "vocabulary",
+      "level": 3,
+      "topic": "animals",
+      "prompt": "What does « le singe » mean in English?",
+      "choices": [
+        "monkey",
+        "gorilla",
+        "lemur",
+        "panda"
+      ],
+      "answer": 0,
+      "hint": "It swings from tree to tree and loves bananas.",
+      "reward": 1,
+      "tags": [
+        "animals"
+      ]
+    },
+    {
+      "id": "en-vocab-53",
+      "lang": "en",
+      "category": "vocabulary",
+      "skill": "vocabulary",
+      "level": 1,
+      "topic": "animals",
+      "prompt": "What does « duck » mean in French?",
+      "choices": [
+        "la poule",
+        "le cochon",
+        "l'oie",
+        "le canard"
+      ],
+      "answer": 3,
+      "hint": "It says « coin coin » and swims on the pond.",
+      "reward": 1,
+      "tags": [
+        "animals"
+      ]
+    },
+    {
+      "id": "en-vocab-54",
+      "lang": "en",
+      "category": "vocabulary",
+      "skill": "vocabulary",
+      "level": 1,
+      "topic": "animals",
+      "prompt": "What does « pig » mean in French?",
+      "choices": [
+        "la vache",
+        "le cochon",
+        "le mouton",
+        "la chèvre"
+      ],
+      "answer": 1,
+      "hint": "A pink farm animal that loves mud.",
+      "reward": 1,
+      "tags": [
+        "animals"
+      ]
+    },
+    {
+      "id": "en-vocab-55",
+      "lang": "en",
+      "category": "vocabulary",
+      "skill": "vocabulary",
+      "level": 2,
+      "topic": "animals",
+      "prompt": "What does « mouse » mean in French?",
+      "choices": [
+        "l'écureuil",
+        "le rat",
+        "le lapin",
+        "la souris"
+      ],
+      "answer": 3,
+      "hint": "A tiny animal with a long tail that likes cheese.",
+      "reward": 1,
+      "tags": [
+        "animals"
+      ]
+    },
+    {
+      "id": "en-vocab-56",
+      "lang": "en",
+      "category": "vocabulary",
+      "skill": "vocabulary",
+      "level": 3,
+      "topic": "animals",
+      "prompt": "What does « snake » mean in French?",
+      "choices": [
+        "le serpent",
+        "le ver",
+        "le lézard",
+        "la grenouille"
+      ],
+      "answer": 0,
+      "hint": "It has no legs and slides along the ground.",
+      "reward": 1,
+      "tags": [
+        "animals"
+      ]
+    },
+    {
+      "id": "fr-vocab-57",
+      "lang": "fr",
+      "category": "vocabulary",
+      "skill": "vocabulary",
+      "level": 1,
+      "topic": "home",
+      "prompt": "What does « la table » mean in English?",
+      "choices": [
+        "sofa",
+        "chair",
+        "table",
+        "bed"
+      ],
+      "answer": 2,
+      "hint": "You eat your meals at it.",
+      "reward": 1,
+      "tags": [
+        "home"
+      ]
+    },
+    {
+      "id": "fr-vocab-58",
+      "lang": "fr",
+      "category": "vocabulary",
+      "skill": "vocabulary",
+      "level": 1,
+      "topic": "home",
+      "prompt": "What does « la chaise » mean in English?",
+      "choices": [
+        "table",
+        "desk",
+        "chair",
+        "lamp"
+      ],
+      "answer": 2,
+      "hint": "You sit on it at the table.",
+      "reward": 1,
+      "tags": [
+        "home"
+      ]
+    },
+    {
+      "id": "fr-vocab-59",
+      "lang": "fr",
+      "category": "vocabulary",
+      "skill": "vocabulary",
+      "level": 2,
+      "topic": "home",
+      "prompt": "What does « la porte » mean in English?",
+      "choices": [
+        "window",
+        "wall",
+        "door",
+        "roof"
+      ],
+      "answer": 2,
+      "hint": "You open it to go in or out of a room.",
+      "reward": 1,
+      "tags": [
+        "home"
+      ]
+    },
+    {
+      "id": "fr-vocab-60",
+      "lang": "fr",
+      "category": "vocabulary",
+      "skill": "vocabulary",
+      "level": 3,
+      "topic": "home",
+      "prompt": "What does « la fenêtre » mean in English?",
+      "choices": [
+        "door",
+        "balcony",
+        "window",
+        "curtain"
+      ],
+      "answer": 2,
+      "hint": "You look through it to see outside.",
+      "reward": 1,
+      "tags": [
+        "home"
+      ]
+    },
+    {
+      "id": "en-vocab-57",
+      "lang": "en",
+      "category": "vocabulary",
+      "skill": "vocabulary",
+      "level": 1,
+      "topic": "home",
+      "prompt": "What does « bed » mean in French?",
+      "choices": [
+        "le lit",
+        "la chaise",
+        "la table",
+        "le canapé"
+      ],
+      "answer": 0,
+      "hint": "You sleep in it.",
+      "reward": 1,
+      "tags": [
+        "home"
+      ]
+    },
+    {
+      "id": "en-vocab-58",
+      "lang": "en",
+      "category": "vocabulary",
+      "skill": "vocabulary",
+      "level": 1,
+      "topic": "home",
+      "prompt": "What does « lamp » mean in French?",
+      "choices": [
+        "la lumière",
+        "la bougie",
+        "la torche",
+        "la lampe"
+      ],
+      "answer": 3,
+      "hint": "You switch it on to see in the dark.",
+      "reward": 1,
+      "tags": [
+        "home"
+      ]
+    },
+    {
+      "id": "en-vocab-59",
+      "lang": "en",
+      "category": "vocabulary",
+      "skill": "vocabulary",
+      "level": 2,
+      "topic": "home",
+      "prompt": "What does « stairs » mean in French?",
+      "choices": [
+        "l'escalier",
+        "le couloir",
+        "l'ascenseur",
+        "le balcon"
+      ],
+      "answer": 0,
+      "hint": "You walk up and down them to change floors.",
+      "reward": 1,
+      "tags": [
+        "home"
+      ]
+    },
+    {
+      "id": "en-vocab-60",
+      "lang": "en",
+      "category": "vocabulary",
+      "skill": "vocabulary",
+      "level": 3,
+      "topic": "home",
+      "prompt": "What does « bathroom » mean in French?",
+      "choices": [
+        "la salle de bain",
+        "la chambre",
+        "le salon",
+        "la cuisine"
+      ],
+      "answer": 0,
+      "hint": "The room where you brush your teeth and take a shower.",
+      "reward": 1,
+      "tags": [
+        "home"
+      ]
+    },
+    {
+      "id": "fr-vocab-61",
+      "lang": "fr",
+      "category": "vocabulary",
+      "skill": "vocabulary",
+      "level": 1,
+      "topic": "school",
+      "prompt": "What does « le crayon » mean in English?",
+      "choices": [
+        "pencil",
+        "ruler",
+        "pen",
+        "eraser"
+      ],
+      "answer": 0,
+      "hint": "You write and draw with it — you can rub it out.",
+      "reward": 1,
+      "tags": [
+        "school"
+      ]
+    },
+    {
+      "id": "fr-vocab-62",
+      "lang": "fr",
+      "category": "vocabulary",
+      "skill": "vocabulary",
+      "level": 2,
+      "topic": "school",
+      "prompt": "What does « le cahier » mean in English?",
+      "choices": [
+        "diary",
+        "folder",
+        "notebook",
+        "book"
+      ],
+      "answer": 2,
+      "hint": "A book with empty pages where you write your lessons.",
+      "reward": 1,
+      "tags": [
+        "school"
+      ]
+    },
+    {
+      "id": "fr-vocab-63",
+      "lang": "fr",
+      "category": "vocabulary",
+      "skill": "vocabulary",
+      "level": 3,
+      "topic": "school",
+      "prompt": "What does « la règle » mean in English?",
+      "choices": [
+        "glue",
+        "scissors",
+        "ruler",
+        "compass"
+      ],
+      "answer": 2,
+      "hint": "A straight tool for drawing lines and measuring.",
+      "reward": 1,
+      "tags": [
+        "school"
+      ]
+    },
+    {
+      "id": "en-vocab-61",
+      "lang": "en",
+      "category": "vocabulary",
+      "skill": "vocabulary",
+      "level": 1,
+      "topic": "school",
+      "prompt": "What does « pen » mean in French?",
+      "choices": [
+        "la règle",
+        "la gomme",
+        "le stylo",
+        "le crayon"
+      ],
+      "answer": 2,
+      "hint": "You write with it — the ink does not rub out.",
+      "reward": 1,
+      "tags": [
+        "school"
+      ]
+    },
+    {
+      "id": "en-vocab-62",
+      "lang": "en",
+      "category": "vocabulary",
+      "skill": "vocabulary",
+      "level": 1,
+      "topic": "school",
+      "prompt": "What does « desk » mean in French?",
+      "choices": [
+        "le bureau",
+        "la table",
+        "l'étagère",
+        "la chaise"
+      ],
+      "answer": 0,
+      "hint": "You sit at it in class to write.",
+      "reward": 1,
+      "tags": [
+        "school"
+      ]
+    },
+    {
+      "id": "en-vocab-63",
+      "lang": "en",
+      "category": "vocabulary",
+      "skill": "vocabulary",
+      "level": 2,
+      "topic": "school",
+      "prompt": "What does « student » mean in French?",
+      "choices": [
+        "le directeur",
+        "le professeur",
+        "le camarade",
+        "l'élève"
+      ],
+      "answer": 3,
+      "hint": "A child who goes to school to learn.",
+      "reward": 1,
+      "tags": [
+        "school"
+      ]
+    },
+    {
+      "id": "fr-vocab-64",
+      "lang": "fr",
+      "category": "vocabulary",
+      "skill": "vocabulary",
+      "level": 1,
+      "topic": "nature",
+      "prompt": "What does « l'arbre » mean in English?",
+      "choices": [
+        "tree",
+        "bush",
+        "leaf",
+        "flower"
+      ],
+      "answer": 0,
+      "hint": "Tall, with a trunk and leaves — birds build nests in it.",
+      "reward": 1,
+      "tags": [
+        "nature"
+      ]
+    },
+    {
+      "id": "fr-vocab-65",
+      "lang": "fr",
+      "category": "vocabulary",
+      "skill": "vocabulary",
+      "level": 1,
+      "topic": "nature",
+      "prompt": "What does « la mer » mean in English?",
+      "choices": [
+        "ocean",
+        "sea",
+        "river",
+        "lake"
+      ],
+      "answer": 1,
+      "hint": "Big salty water where you swim at the beach.",
+      "reward": 1,
+      "tags": [
+        "nature"
+      ]
+    },
+    {
+      "id": "fr-vocab-66",
+      "lang": "fr",
+      "category": "vocabulary",
+      "skill": "vocabulary",
+      "level": 2,
+      "topic": "nature",
+      "prompt": "What does « le lac » mean in English?",
+      "choices": [
+        "lake",
+        "pond",
+        "river",
+        "stream"
+      ],
+      "answer": 0,
+      "hint": "A big pool of water in the middle of the land.",
+      "reward": 1,
+      "tags": [
+        "nature"
+      ]
+    },
+    {
+      "id": "fr-vocab-67",
+      "lang": "fr",
+      "category": "vocabulary",
+      "skill": "vocabulary",
+      "level": 3,
+      "topic": "nature",
+      "prompt": "What does « l'étoile » mean in English?",
+      "choices": [
+        "star",
+        "cloud",
+        "moon",
+        "comet"
+      ],
+      "answer": 0,
+      "hint": "It twinkles in the night sky.",
+      "reward": 1,
+      "tags": [
+        "nature"
+      ]
+    },
+    {
+      "id": "en-vocab-64",
+      "lang": "en",
+      "category": "vocabulary",
+      "skill": "vocabulary",
+      "level": 1,
+      "topic": "nature",
+      "prompt": "What does « cloud » mean in French?",
+      "choices": [
+        "le ciel",
+        "le vent",
+        "la pluie",
+        "le nuage"
+      ],
+      "answer": 3,
+      "hint": "White and fluffy in the sky — rain can fall from it.",
+      "reward": 1,
+      "tags": [
+        "nature"
+      ]
+    },
+    {
+      "id": "en-vocab-65",
+      "lang": "en",
+      "category": "vocabulary",
+      "skill": "vocabulary",
+      "level": 2,
+      "topic": "nature",
+      "prompt": "What does « grass » mean in French?",
+      "choices": [
+        "la feuille",
+        "la fleur",
+        "la branche",
+        "l'herbe"
+      ],
+      "answer": 3,
+      "hint": "Green and soft — it covers the ground.",
+      "reward": 1,
+      "tags": [
+        "nature"
+      ]
+    },
+    {
+      "id": "en-vocab-66",
+      "lang": "en",
+      "category": "vocabulary",
+      "skill": "vocabulary",
+      "level": 3,
+      "topic": "nature",
+      "prompt": "What does « rock » mean in French?",
+      "choices": [
+        "la colline",
+        "le rocher",
+        "le sable",
+        "la montagne"
+      ],
+      "answer": 1,
+      "hint": "A hard grey stone, big enough to sit on.",
+      "reward": 1,
+      "tags": [
+        "nature"
+      ]
+    },
+    {
+      "id": "fr-vocab-68",
+      "lang": "fr",
+      "category": "vocabulary",
+      "skill": "vocabulary",
+      "level": 1,
+      "topic": "clothes",
+      "prompt": "What does « le chapeau » mean in English?",
+      "choices": [
+        "scarf",
+        "glove",
+        "cap",
+        "hat"
+      ],
+      "answer": 3,
+      "hint": "You wear it on your head on a sunny day.",
+      "reward": 1,
+      "tags": [
+        "clothes"
+      ]
+    },
+    {
+      "id": "fr-vocab-69",
+      "lang": "fr",
+      "category": "vocabulary",
+      "skill": "vocabulary",
+      "level": 2,
+      "topic": "clothes",
+      "prompt": "What does « la robe » mean in English?",
+      "choices": [
+        "skirt",
+        "shirt",
+        "coat",
+        "dress"
+      ],
+      "answer": 3,
+      "hint": "A long piece of clothing often worn to a party.",
+      "reward": 1,
+      "tags": [
+        "clothes"
+      ]
+    },
+    {
+      "id": "fr-vocab-70",
+      "lang": "fr",
+      "category": "vocabulary",
+      "skill": "vocabulary",
+      "level": 3,
+      "topic": "clothes",
+      "prompt": "What does « le manteau » mean in English?",
+      "choices": [
+        "sweater",
+        "raincoat",
+        "jacket",
+        "coat"
+      ],
+      "answer": 3,
+      "hint": "A warm, long coat you wear in winter.",
+      "reward": 1,
+      "tags": [
+        "clothes"
+      ]
+    },
+    {
+      "id": "en-vocab-67",
+      "lang": "en",
+      "category": "vocabulary",
+      "skill": "vocabulary",
+      "level": 1,
+      "topic": "clothes",
+      "prompt": "What does « shirt » mean in French?",
+      "choices": [
+        "la robe",
+        "le pantalon",
+        "le manteau",
+        "la chemise"
+      ],
+      "answer": 3,
+      "hint": "You wear it on top, with buttons down the front.",
+      "reward": 1,
+      "tags": [
+        "clothes"
+      ]
+    },
+    {
+      "id": "en-vocab-68",
+      "lang": "en",
+      "category": "vocabulary",
+      "skill": "vocabulary",
+      "level": 1,
+      "topic": "clothes",
+      "prompt": "What does « shoes » mean in French?",
+      "choices": [
+        "les chaussures",
+        "les sandales",
+        "les bottes",
+        "les chaussettes"
+      ],
+      "answer": 0,
+      "hint": "You wear them on your feet to walk outside.",
+      "reward": 1,
+      "tags": [
+        "clothes"
+      ]
+    },
+    {
+      "id": "en-vocab-69",
+      "lang": "en",
+      "category": "vocabulary",
+      "skill": "vocabulary",
+      "level": 2,
+      "topic": "clothes",
+      "prompt": "What does « pants » mean in French?",
+      "choices": [
+        "le pantalon",
+        "la chemise",
+        "le manteau",
+        "la robe"
+      ],
+      "answer": 0,
+      "hint": "You wear them on your legs.",
+      "reward": 1,
+      "tags": [
+        "clothes"
+      ]
+    },
+    {
+      "id": "en-vocab-70",
+      "lang": "en",
+      "category": "vocabulary",
+      "skill": "vocabulary",
+      "level": 3,
+      "topic": "clothes",
+      "prompt": "What does « socks » mean in French?",
+      "choices": [
+        "les chaussures",
+        "les gants",
+        "les chaussettes",
+        "les bottes"
+      ],
+      "answer": 2,
+      "hint": "You wear them inside your shoes.",
+      "reward": 1,
+      "tags": [
+        "clothes"
       ]
     }
   ],
@@ -3602,6 +4942,1208 @@
       "tags": [
         "island",
         "speaking"
+      ]
+    }
+  ],
+  "conjugation": [
+    {
+      "id": "fr-conj-01",
+      "lang": "fr",
+      "category": "conjugation",
+      "skill": "conjugation",
+      "level": 1,
+      "prompt": "Complete: Je ___ à l'école. (être)",
+      "choices": [
+        "suis",
+        "est",
+        "es",
+        "sommes"
+      ],
+      "answer": 0,
+      "hint": "« Je » with être is « je suis ».",
+      "reward": 1,
+      "tags": [
+        "conjugation"
+      ]
+    },
+    {
+      "id": "fr-conj-02",
+      "lang": "fr",
+      "category": "conjugation",
+      "skill": "conjugation",
+      "level": 1,
+      "prompt": "Complete: Tu ___ un chien. (avoir)",
+      "choices": [
+        "ai",
+        "as",
+        "a",
+        "avons"
+      ],
+      "answer": 1,
+      "hint": "« Tu » with avoir is « tu as ».",
+      "reward": 1,
+      "tags": [
+        "conjugation"
+      ]
+    },
+    {
+      "id": "fr-conj-03",
+      "lang": "fr",
+      "category": "conjugation",
+      "skill": "conjugation",
+      "level": 1,
+      "prompt": "Complete: Il ___ au marché. (aller)",
+      "choices": [
+        "allons",
+        "vais",
+        "va",
+        "vas"
+      ],
+      "answer": 2,
+      "hint": "« Il » with aller is « il va ».",
+      "reward": 1,
+      "tags": [
+        "conjugation"
+      ]
+    },
+    {
+      "id": "fr-conj-04",
+      "lang": "fr",
+      "category": "conjugation",
+      "skill": "conjugation",
+      "level": 1,
+      "prompt": "Complete: Nous ___ un gâteau. (faire)",
+      "choices": [
+        "fais",
+        "faisons",
+        "faites",
+        "font"
+      ],
+      "answer": 1,
+      "hint": "« Nous » with faire ends in « -ons »: « nous faisons ».",
+      "reward": 1,
+      "tags": [
+        "conjugation"
+      ]
+    },
+    {
+      "id": "fr-conj-05",
+      "lang": "fr",
+      "category": "conjugation",
+      "skill": "conjugation",
+      "level": 1,
+      "prompt": "Complete: Vous ___ français. (parler)",
+      "choices": [
+        "parles",
+        "parle",
+        "parlons",
+        "parlez"
+      ],
+      "answer": 3,
+      "hint": "« Vous » with -er verbs ends in « -ez »: « vous parlez ».",
+      "reward": 1,
+      "tags": [
+        "conjugation"
+      ]
+    },
+    {
+      "id": "fr-conj-06",
+      "lang": "fr",
+      "category": "conjugation",
+      "skill": "conjugation",
+      "level": 1,
+      "prompt": "Complete: Ils ___ dans le jardin. (jouer)",
+      "choices": [
+        "jouons",
+        "jouent",
+        "joues",
+        "joue"
+      ],
+      "answer": 1,
+      "hint": "« Ils » with -er verbs ends in « -ent »: « ils jouent ».",
+      "reward": 1,
+      "tags": [
+        "conjugation"
+      ]
+    },
+    {
+      "id": "fr-conj-07",
+      "lang": "fr",
+      "category": "conjugation",
+      "skill": "conjugation",
+      "level": 1,
+      "prompt": "Complete: Elle ___ contente. (être)",
+      "choices": [
+        "es",
+        "est",
+        "sont",
+        "suis"
+      ],
+      "answer": 1,
+      "hint": "« Elle » with être is « elle est ».",
+      "reward": 1,
+      "tags": [
+        "conjugation"
+      ]
+    },
+    {
+      "id": "fr-conj-08",
+      "lang": "fr",
+      "category": "conjugation",
+      "skill": "conjugation",
+      "level": 1,
+      "prompt": "Complete: Je ___ dix ans. (avoir)",
+      "choices": [
+        "ai",
+        "as",
+        "ont",
+        "a"
+      ],
+      "answer": 0,
+      "hint": "« Je » with avoir is « j'ai ».",
+      "reward": 1,
+      "tags": [
+        "conjugation"
+      ]
+    },
+    {
+      "id": "fr-conj-09",
+      "lang": "fr",
+      "category": "conjugation",
+      "skill": "conjugation",
+      "level": 1,
+      "prompt": "Complete: Nous ___ à la plage. (aller)",
+      "choices": [
+        "vais",
+        "allons",
+        "vont",
+        "allez"
+      ],
+      "answer": 1,
+      "hint": "« Nous » with aller is « nous allons » — aller is irregular.",
+      "reward": 1,
+      "tags": [
+        "conjugation"
+      ]
+    },
+    {
+      "id": "fr-conj-10",
+      "lang": "fr",
+      "category": "conjugation",
+      "skill": "conjugation",
+      "level": 1,
+      "prompt": "Complete: Tu ___ tes devoirs. (faire)",
+      "choices": [
+        "fait",
+        "fais",
+        "faisons",
+        "font"
+      ],
+      "answer": 1,
+      "hint": "« Tu » with faire is « tu fais ».",
+      "reward": 1,
+      "tags": [
+        "conjugation"
+      ]
+    },
+    {
+      "id": "fr-conj-11",
+      "lang": "fr",
+      "category": "conjugation",
+      "skill": "conjugation",
+      "level": 1,
+      "prompt": "Complete: Je ___ une pomme. (manger)",
+      "choices": [
+        "mangeons",
+        "mangent",
+        "mange",
+        "manges"
+      ],
+      "answer": 2,
+      "hint": "« Je » with -er verbs ends in « -e »: « je mange ».",
+      "reward": 1,
+      "tags": [
+        "conjugation"
+      ]
+    },
+    {
+      "id": "fr-conj-12",
+      "lang": "fr",
+      "category": "conjugation",
+      "skill": "conjugation",
+      "level": 1,
+      "prompt": "Complete: Ils ___ à la maison. (être)",
+      "choices": [
+        "sommes",
+        "êtes",
+        "sont",
+        "est"
+      ],
+      "answer": 2,
+      "hint": "« Ils » with être is « ils sont ».",
+      "reward": 1,
+      "tags": [
+        "conjugation"
+      ]
+    },
+    {
+      "id": "fr-conj-13",
+      "lang": "fr",
+      "category": "conjugation",
+      "skill": "conjugation",
+      "level": 1,
+      "prompt": "Complete: Vous ___ un livre. (avoir)",
+      "choices": [
+        "avons",
+        "avez",
+        "as",
+        "ont"
+      ],
+      "answer": 1,
+      "hint": "« Vous » with avoir is « vous avez ».",
+      "reward": 1,
+      "tags": [
+        "conjugation"
+      ]
+    },
+    {
+      "id": "fr-conj-14",
+      "lang": "fr",
+      "category": "conjugation",
+      "skill": "conjugation",
+      "level": 1,
+      "prompt": "Complete: Elle ___ une chanson. (chanter)",
+      "choices": [
+        "chantent",
+        "chantons",
+        "chantes",
+        "chante"
+      ],
+      "answer": 3,
+      "hint": "« Elle » with -er verbs ends in « -e »: « elle chante ».",
+      "reward": 1,
+      "tags": [
+        "conjugation"
+      ]
+    },
+    {
+      "id": "fr-conj-15",
+      "lang": "fr",
+      "category": "conjugation",
+      "skill": "conjugation",
+      "level": 2,
+      "prompt": "Complete: Je ___ mon livre. (finir)",
+      "choices": [
+        "finissons",
+        "finit",
+        "finis",
+        "finissent"
+      ],
+      "answer": 2,
+      "hint": "« Je » with -ir verbs like finir ends in « -is »: « je finis ».",
+      "reward": 1,
+      "tags": [
+        "conjugation"
+      ]
+    },
+    {
+      "id": "fr-conj-16",
+      "lang": "fr",
+      "category": "conjugation",
+      "skill": "conjugation",
+      "level": 2,
+      "prompt": "Complete: Nous ___ une pomme rouge. (choisir)",
+      "choices": [
+        "choisissons",
+        "choisis",
+        "choisissez",
+        "choisissent"
+      ],
+      "answer": 0,
+      "hint": "« Nous » with -ir verbs ends in « -issons »: « nous choisissons ».",
+      "reward": 1,
+      "tags": [
+        "conjugation"
+      ]
+    },
+    {
+      "id": "fr-conj-17",
+      "lang": "fr",
+      "category": "conjugation",
+      "skill": "conjugation",
+      "level": 2,
+      "prompt": "Complete: Il ___ des légumes. (vendre)",
+      "choices": [
+        "vends",
+        "vendent",
+        "vend",
+        "vendons"
+      ],
+      "answer": 2,
+      "hint": "« Il » with -re verbs like vendre ends in « -d »: « il vend ».",
+      "reward": 1,
+      "tags": [
+        "conjugation"
+      ]
+    },
+    {
+      "id": "fr-conj-18",
+      "lang": "fr",
+      "category": "conjugation",
+      "skill": "conjugation",
+      "level": 2,
+      "prompt": "Complete: Tu ___ à l'école avec moi. (venir)",
+      "choices": [
+        "venons",
+        "vient",
+        "venez",
+        "viens"
+      ],
+      "answer": 3,
+      "hint": "« Tu » with venir is « tu viens » — venir is irregular.",
+      "reward": 1,
+      "tags": [
+        "conjugation"
+      ]
+    },
+    {
+      "id": "fr-conj-19",
+      "lang": "fr",
+      "category": "conjugation",
+      "skill": "conjugation",
+      "level": 2,
+      "prompt": "Complete: Nous ___ un film. (voir)",
+      "choices": [
+        "voyez",
+        "voyons",
+        "voient",
+        "vois"
+      ],
+      "answer": 1,
+      "hint": "« Nous » with voir is « nous voyons ».",
+      "reward": 1,
+      "tags": [
+        "conjugation"
+      ]
+    },
+    {
+      "id": "fr-conj-20",
+      "lang": "fr",
+      "category": "conjugation",
+      "skill": "conjugation",
+      "level": 2,
+      "prompt": "Complete: Elle ___ le bus. (prendre)",
+      "choices": [
+        "prends",
+        "prend",
+        "prenons",
+        "prenez"
+      ],
+      "answer": 1,
+      "hint": "« Elle » with prendre is « elle prend » — the « d » disappears.",
+      "reward": 1,
+      "tags": [
+        "conjugation"
+      ]
+    },
+    {
+      "id": "fr-conj-21",
+      "lang": "fr",
+      "category": "conjugation",
+      "skill": "conjugation",
+      "level": 2,
+      "prompt": "Complete: Je ___ nager. (pouvoir)",
+      "choices": [
+        "peux",
+        "peut",
+        "pouvons",
+        "peuvent"
+      ],
+      "answer": 0,
+      "hint": "« Je » with pouvoir is « je peux ».",
+      "reward": 1,
+      "tags": [
+        "conjugation"
+      ]
+    },
+    {
+      "id": "fr-conj-22",
+      "lang": "fr",
+      "category": "conjugation",
+      "skill": "conjugation",
+      "level": 2,
+      "prompt": "Complete: Tu ___ un gâteau ? (vouloir)",
+      "choices": [
+        "veut",
+        "voulez",
+        "voulons",
+        "veux"
+      ],
+      "answer": 3,
+      "hint": "« Tu » with vouloir is « tu veux ».",
+      "reward": 1,
+      "tags": [
+        "conjugation"
+      ]
+    },
+    {
+      "id": "fr-conj-23",
+      "lang": "fr",
+      "category": "conjugation",
+      "skill": "conjugation",
+      "level": 2,
+      "prompt": "Complete: J'___ mangé une pomme. (avoir, passé composé)",
+      "choices": [
+        "as",
+        "ai",
+        "a",
+        "avons"
+      ],
+      "answer": 1,
+      "hint": "Passé composé with avoir: « j'ai mangé » — the helper matches « je ».",
+      "reward": 1,
+      "tags": [
+        "conjugation"
+      ]
+    },
+    {
+      "id": "fr-conj-24",
+      "lang": "fr",
+      "category": "conjugation",
+      "skill": "conjugation",
+      "level": 2,
+      "prompt": "Complete: Il ___ allé au marché. (être, passé composé)",
+      "choices": [
+        "es",
+        "a",
+        "est",
+        "ont"
+      ],
+      "answer": 2,
+      "hint": "Aller takes être in the passé composé: « il est allé ».",
+      "reward": 1,
+      "tags": [
+        "conjugation"
+      ]
+    },
+    {
+      "id": "fr-conj-25",
+      "lang": "fr",
+      "category": "conjugation",
+      "skill": "conjugation",
+      "level": 2,
+      "prompt": "Complete: Nous ___ vu un lion. (avoir, passé composé)",
+      "choices": [
+        "ai",
+        "avez",
+        "avons",
+        "ont"
+      ],
+      "answer": 2,
+      "hint": "Passé composé with avoir: « nous avons vu ».",
+      "reward": 1,
+      "tags": [
+        "conjugation"
+      ]
+    },
+    {
+      "id": "fr-conj-26",
+      "lang": "fr",
+      "category": "conjugation",
+      "skill": "conjugation",
+      "level": 2,
+      "prompt": "Complete: Elle ___ pris le bus. (avoir, passé composé)",
+      "choices": [
+        "as",
+        "a",
+        "ai",
+        "ont"
+      ],
+      "answer": 1,
+      "hint": "Passé composé with avoir: « elle a pris ».",
+      "reward": 1,
+      "tags": [
+        "conjugation"
+      ]
+    },
+    {
+      "id": "fr-conj-27",
+      "lang": "fr",
+      "category": "conjugation",
+      "skill": "conjugation",
+      "level": 2,
+      "prompt": "Complete: Ils ___ venus à la fête. (être, passé composé)",
+      "choices": [
+        "ont",
+        "sommes",
+        "sont",
+        "est"
+      ],
+      "answer": 2,
+      "hint": "Venir takes être in the passé composé: « ils sont venus ».",
+      "reward": 1,
+      "tags": [
+        "conjugation"
+      ]
+    },
+    {
+      "id": "fr-conj-28",
+      "lang": "fr",
+      "category": "conjugation",
+      "skill": "conjugation",
+      "level": 2,
+      "prompt": "Complete: Tu ___ fini tes devoirs. (avoir, passé composé)",
+      "choices": [
+        "a",
+        "ai",
+        "avez",
+        "as"
+      ],
+      "answer": 3,
+      "hint": "Passé composé with avoir: « tu as fini ».",
+      "reward": 1,
+      "tags": [
+        "conjugation"
+      ]
+    },
+    {
+      "id": "fr-conj-29",
+      "lang": "fr",
+      "category": "conjugation",
+      "skill": "conjugation",
+      "level": 3,
+      "prompt": "Complete: Quand j'étais petit, je ___ dans le jardin. (jouer, imparfait)",
+      "choices": [
+        "jouais",
+        "ai joué",
+        "jouerai",
+        "joue"
+      ],
+      "answer": 0,
+      "hint": "Imparfait for « je » ends in « -ais »: « je jouais » — a habit in the past.",
+      "reward": 1,
+      "tags": [
+        "conjugation"
+      ]
+    },
+    {
+      "id": "fr-conj-30",
+      "lang": "fr",
+      "category": "conjugation",
+      "skill": "conjugation",
+      "level": 3,
+      "prompt": "Complete: Quand il pleuvait, nous ___ à la maison. (rester, imparfait)",
+      "choices": [
+        "restons",
+        "sommes restés",
+        "restions",
+        "resterons"
+      ],
+      "answer": 2,
+      "hint": "Imparfait for « nous » ends in « -ions »: « nous restions ».",
+      "reward": 1,
+      "tags": [
+        "conjugation"
+      ]
+    },
+    {
+      "id": "fr-conj-31",
+      "lang": "fr",
+      "category": "conjugation",
+      "skill": "conjugation",
+      "level": 3,
+      "prompt": "Complete: Demain, je ___ à l'école. (aller, futur)",
+      "choices": [
+        "vais",
+        "allais",
+        "suis allé",
+        "irai"
+      ],
+      "answer": 3,
+      "hint": "Futur of aller is irregular: « j'irai » — « demain » means future.",
+      "reward": 1,
+      "tags": [
+        "conjugation"
+      ]
+    },
+    {
+      "id": "fr-conj-32",
+      "lang": "fr",
+      "category": "conjugation",
+      "skill": "conjugation",
+      "level": 3,
+      "prompt": "Complete: Tu ___ un bon chanteur un jour. (être, futur)",
+      "choices": [
+        "étais",
+        "seras",
+        "as été",
+        "es"
+      ],
+      "answer": 1,
+      "hint": "Futur of être is irregular: « tu seras ».",
+      "reward": 1,
+      "tags": [
+        "conjugation"
+      ]
+    },
+    {
+      "id": "fr-conj-33",
+      "lang": "fr",
+      "category": "conjugation",
+      "skill": "conjugation",
+      "level": 3,
+      "prompt": "Complete: Ils ___ un gâteau demain. (faire, futur)",
+      "choices": [
+        "faisaient",
+        "ont fait",
+        "feront",
+        "font"
+      ],
+      "answer": 2,
+      "hint": "Futur of faire is irregular: « ils feront ».",
+      "reward": 1,
+      "tags": [
+        "conjugation"
+      ]
+    },
+    {
+      "id": "fr-conj-34",
+      "lang": "fr",
+      "category": "conjugation",
+      "skill": "conjugation",
+      "level": 3,
+      "prompt": "Complete: Elle ___ un vélo quand elle était petite. (avoir, imparfait)",
+      "choices": [
+        "aura",
+        "avait",
+        "a eu",
+        "a"
+      ],
+      "answer": 1,
+      "hint": "Imparfait for « elle » ends in « -ait »: « elle avait ».",
+      "reward": 1,
+      "tags": [
+        "conjugation"
+      ]
+    },
+    {
+      "id": "fr-conj-35",
+      "lang": "fr",
+      "category": "conjugation",
+      "skill": "conjugation",
+      "level": 3,
+      "prompt": "Complete: Nous ___ des pâtes hier soir. (manger, passé composé)",
+      "choices": [
+        "avons mangé",
+        "mangerons",
+        "mangeons",
+        "mangions"
+      ],
+      "answer": 0,
+      "hint": "« Hier soir » means past: passé composé « nous avons mangé ».",
+      "reward": 1,
+      "tags": [
+        "conjugation"
+      ]
+    },
+    {
+      "id": "fr-conj-36",
+      "lang": "fr",
+      "category": "conjugation",
+      "skill": "conjugation",
+      "level": 3,
+      "prompt": "Complete: Je ___ le film demain. (voir, futur)",
+      "choices": [
+        "voyais",
+        "ai vu",
+        "verrai",
+        "vois"
+      ],
+      "answer": 2,
+      "hint": "Futur of voir is irregular: « je verrai ».",
+      "reward": 1,
+      "tags": [
+        "conjugation"
+      ]
+    },
+    {
+      "id": "fr-conj-37",
+      "lang": "fr",
+      "category": "conjugation",
+      "skill": "conjugation",
+      "level": 3,
+      "prompt": "Complete: Vous ___ le train quand vous étiez jeunes ? (prendre, imparfait)",
+      "choices": [
+        "preniez",
+        "prenez",
+        "prendrez",
+        "avez pris"
+      ],
+      "answer": 0,
+      "hint": "Imparfait for « vous » ends in « -iez »: « vous preniez » — a past habit.",
+      "reward": 1,
+      "tags": [
+        "conjugation"
+      ]
+    },
+    {
+      "id": "fr-conj-38",
+      "lang": "fr",
+      "category": "conjugation",
+      "skill": "conjugation",
+      "level": 3,
+      "prompt": "Complete: Il ___ ses devoirs avant de jouer demain. (finir, futur)",
+      "choices": [
+        "a fini",
+        "finira",
+        "finissait",
+        "finit"
+      ],
+      "answer": 1,
+      "hint": "« Demain » means future: « il finira ».",
+      "reward": 1,
+      "tags": [
+        "conjugation"
+      ]
+    },
+    {
+      "id": "fr-conj-39",
+      "lang": "fr",
+      "category": "conjugation",
+      "skill": "conjugation",
+      "level": 3,
+      "prompt": "Complete: Quand nous étions à la plage, le soleil ___. (briller, imparfait)",
+      "choices": [
+        "brillera",
+        "a brillé",
+        "brille",
+        "brillait"
+      ],
+      "answer": 3,
+      "hint": "Imparfait for « il » ends in « -ait »: « il brillait » — describing the past.",
+      "reward": 1,
+      "tags": [
+        "conjugation"
+      ]
+    },
+    {
+      "id": "fr-conj-40",
+      "lang": "fr",
+      "category": "conjugation",
+      "skill": "conjugation",
+      "level": 3,
+      "prompt": "Complete: L'année prochaine, nous ___ en France. (voyager, futur)",
+      "choices": [
+        "voyageons",
+        "voyagions",
+        "avons voyagé",
+        "voyagerons"
+      ],
+      "answer": 3,
+      "hint": "« L'année prochaine » means future: « nous voyagerons ».",
+      "reward": 1,
+      "tags": [
+        "conjugation"
+      ]
+    },
+    {
+      "id": "en-conj-01",
+      "lang": "en",
+      "category": "conjugation",
+      "skill": "conjugation",
+      "level": 1,
+      "prompt": "Complete: She ___ football every day. (play)",
+      "choices": [
+        "playing",
+        "plays",
+        "played",
+        "play"
+      ],
+      "answer": 1,
+      "hint": "With he/she/it, add « -s »: « she plays ».",
+      "reward": 1,
+      "tags": [
+        "conjugation"
+      ]
+    },
+    {
+      "id": "en-conj-02",
+      "lang": "en",
+      "category": "conjugation",
+      "skill": "conjugation",
+      "level": 1,
+      "prompt": "Complete: He ___ a book now. (read)",
+      "choices": [
+        "reading",
+        "is read",
+        "reads",
+        "is reading"
+      ],
+      "answer": 3,
+      "hint": "« Now » means happening now: « he is reading ».",
+      "reward": 1,
+      "tags": [
+        "conjugation"
+      ]
+    },
+    {
+      "id": "en-conj-03",
+      "lang": "en",
+      "category": "conjugation",
+      "skill": "conjugation",
+      "level": 1,
+      "prompt": "Complete: The dog ___ in the park. (run)",
+      "choices": [
+        "run",
+        "ran",
+        "running",
+        "runs"
+      ],
+      "answer": 3,
+      "hint": "With he/she/it, add « -s »: « the dog runs ».",
+      "reward": 1,
+      "tags": [
+        "conjugation"
+      ]
+    },
+    {
+      "id": "en-conj-04",
+      "lang": "en",
+      "category": "conjugation",
+      "skill": "conjugation",
+      "level": 1,
+      "prompt": "Complete: They ___ in the pool now. (swim)",
+      "choices": [
+        "are swim",
+        "swims",
+        "are swimming",
+        "is swimming"
+      ],
+      "answer": 2,
+      "hint": "With « they », use « are » + « -ing »: « they are swimming ».",
+      "reward": 1,
+      "tags": [
+        "conjugation"
+      ]
+    },
+    {
+      "id": "en-conj-05",
+      "lang": "en",
+      "category": "conjugation",
+      "skill": "conjugation",
+      "level": 1,
+      "prompt": "Complete: My mum ___ dinner every evening. (cook)",
+      "choices": [
+        "cooking",
+        "cook",
+        "cooked",
+        "cooks"
+      ],
+      "answer": 3,
+      "hint": "With he/she/it, add « -s »: « mum cooks ».",
+      "reward": 1,
+      "tags": [
+        "conjugation"
+      ]
+    },
+    {
+      "id": "en-conj-06",
+      "lang": "en",
+      "category": "conjugation",
+      "skill": "conjugation",
+      "level": 1,
+      "prompt": "Complete: I ___ an apple now. (eat)",
+      "choices": [
+        "am eat",
+        "is eating",
+        "eats",
+        "am eating"
+      ],
+      "answer": 3,
+      "hint": "With « I », use « am » + « -ing »: « I am eating ».",
+      "reward": 1,
+      "tags": [
+        "conjugation"
+      ]
+    },
+    {
+      "id": "en-conj-07",
+      "lang": "en",
+      "category": "conjugation",
+      "skill": "conjugation",
+      "level": 1,
+      "prompt": "Complete: The bird ___ in the tree. (sing)",
+      "choices": [
+        "sing",
+        "sings",
+        "sang",
+        "singing"
+      ],
+      "answer": 1,
+      "hint": "With he/she/it, add « -s »: « the bird sings ».",
+      "reward": 1,
+      "tags": [
+        "conjugation"
+      ]
+    },
+    {
+      "id": "en-conj-08",
+      "lang": "en",
+      "category": "conjugation",
+      "skill": "conjugation",
+      "level": 2,
+      "prompt": "Complete: Yesterday, I ___ to school. (go)",
+      "choices": [
+        "went",
+        "gone",
+        "go",
+        "goes"
+      ],
+      "answer": 0,
+      "hint": "Past of « go » is irregular: « went ».",
+      "reward": 1,
+      "tags": [
+        "conjugation"
+      ]
+    },
+    {
+      "id": "en-conj-09",
+      "lang": "en",
+      "category": "conjugation",
+      "skill": "conjugation",
+      "level": 2,
+      "prompt": "Complete: She ___ a big apple. (eat)",
+      "choices": [
+        "ate",
+        "eaten",
+        "eats",
+        "eat"
+      ],
+      "answer": 0,
+      "hint": "Past of « eat » is irregular: « ate ».",
+      "reward": 1,
+      "tags": [
+        "conjugation"
+      ]
+    },
+    {
+      "id": "en-conj-10",
+      "lang": "en",
+      "category": "conjugation",
+      "skill": "conjugation",
+      "level": 2,
+      "prompt": "Complete: We ___ a lion at the zoo. (see)",
+      "choices": [
+        "sees",
+        "saw",
+        "seen",
+        "see"
+      ],
+      "answer": 1,
+      "hint": "Past of « see » is irregular: « saw ».",
+      "reward": 1,
+      "tags": [
+        "conjugation"
+      ]
+    },
+    {
+      "id": "en-conj-11",
+      "lang": "en",
+      "category": "conjugation",
+      "skill": "conjugation",
+      "level": 2,
+      "prompt": "Complete: He ___ the bus this morning. (take)",
+      "choices": [
+        "takes",
+        "take",
+        "took",
+        "taken"
+      ],
+      "answer": 2,
+      "hint": "Past of « take » is irregular: « took ».",
+      "reward": 1,
+      "tags": [
+        "conjugation"
+      ]
+    },
+    {
+      "id": "en-conj-12",
+      "lang": "en",
+      "category": "conjugation",
+      "skill": "conjugation",
+      "level": 2,
+      "prompt": "Complete: They ___ a picnic yesterday. (have)",
+      "choices": [
+        "has",
+        "had",
+        "have",
+        "having"
+      ],
+      "answer": 1,
+      "hint": "Past of « have » is irregular: « had ».",
+      "reward": 1,
+      "tags": [
+        "conjugation"
+      ]
+    },
+    {
+      "id": "en-conj-13",
+      "lang": "en",
+      "category": "conjugation",
+      "skill": "conjugation",
+      "level": 2,
+      "prompt": "Complete: The cat ___ up the tree. (run)",
+      "choices": [
+        "runs",
+        "ran",
+        "running",
+        "run"
+      ],
+      "answer": 1,
+      "hint": "Past of « run » is irregular: « ran ».",
+      "reward": 1,
+      "tags": [
+        "conjugation"
+      ]
+    },
+    {
+      "id": "en-conj-14",
+      "lang": "en",
+      "category": "conjugation",
+      "skill": "conjugation",
+      "level": 2,
+      "prompt": "Complete: I ___ a letter to my friend. (write)",
+      "choices": [
+        "wrote",
+        "written",
+        "writes",
+        "write"
+      ],
+      "answer": 0,
+      "hint": "Past of « write » is irregular: « wrote ».",
+      "reward": 1,
+      "tags": [
+        "conjugation"
+      ]
+    },
+    {
+      "id": "en-conj-15",
+      "lang": "en",
+      "category": "conjugation",
+      "skill": "conjugation",
+      "level": 3,
+      "prompt": "Complete: We ___ at the beach last summer. (be)",
+      "choices": [
+        "was",
+        "are",
+        "been",
+        "were"
+      ],
+      "answer": 3,
+      "hint": "Past of « be » with « we » is « were ».",
+      "reward": 1,
+      "tags": [
+        "conjugation"
+      ]
+    },
+    {
+      "id": "en-conj-16",
+      "lang": "en",
+      "category": "conjugation",
+      "skill": "conjugation",
+      "level": 3,
+      "prompt": "Complete: He ___ a new bike last week. (buy)",
+      "choices": [
+        "buys",
+        "bought",
+        "buying",
+        "buy"
+      ],
+      "answer": 1,
+      "hint": "Past of « buy » is irregular: « bought ».",
+      "reward": 1,
+      "tags": [
+        "conjugation"
+      ]
+    },
+    {
+      "id": "en-conj-17",
+      "lang": "en",
+      "category": "conjugation",
+      "skill": "conjugation",
+      "level": 3,
+      "prompt": "Complete: The children ___ in the lake yesterday. (swim)",
+      "choices": [
+        "swim",
+        "swims",
+        "swam",
+        "swum"
+      ],
+      "answer": 2,
+      "hint": "Past of « swim » is irregular: « swam ».",
+      "reward": 1,
+      "tags": [
+        "conjugation"
+      ]
+    },
+    {
+      "id": "en-conj-18",
+      "lang": "en",
+      "category": "conjugation",
+      "skill": "conjugation",
+      "level": 3,
+      "prompt": "Complete: She ___ us a new song last Friday. (teach)",
+      "choices": [
+        "teaches",
+        "taught",
+        "teach",
+        "teaching"
+      ],
+      "answer": 1,
+      "hint": "Past of « teach » is irregular: « taught ».",
+      "reward": 1,
+      "tags": [
+        "conjugation"
+      ]
+    },
+    {
+      "id": "en-conj-19",
+      "lang": "en",
+      "category": "conjugation",
+      "skill": "conjugation",
+      "level": 3,
+      "prompt": "Complete: I ___ my red sock under the bed. (find)",
+      "choices": [
+        "finds",
+        "finding",
+        "found",
+        "find"
+      ],
+      "answer": 2,
+      "hint": "Past of « find » is irregular: « found ».",
+      "reward": 1,
+      "tags": [
+        "conjugation"
+      ]
+    },
+    {
+      "id": "en-conj-20",
+      "lang": "en",
+      "category": "conjugation",
+      "skill": "conjugation",
+      "level": 3,
+      "prompt": "Complete: They ___ sandwiches to the park. (bring)",
+      "choices": [
+        "brought",
+        "brings",
+        "bring",
+        "bringing"
+      ],
+      "answer": 0,
+      "hint": "Past of « bring » is irregular: « brought ».",
+      "reward": 1,
+      "tags": [
+        "conjugation"
       ]
     }
   ]

@@ -301,13 +301,19 @@
     return Math.random() < 0.5 ? "fr" : "en"; // mixed
   }
   function levelForPlayer(p, lang, category) {
-    var key = (lang === "fr" ? "fr" : "en") + (category === "vocabulary" ? "Vocab" : category === "reading" ? "Reading" : category === "writing" ? "Writing" : "Vocab");
-    return (p.levels && p.levels[key]) || 2;
+    var key = (lang === "fr" ? "fr" : "en") + (category === "vocabulary" ? "Vocab" : category === "reading" ? "Reading" : category === "writing" ? "Writing" : category === "conjugation" ? "Conj" : "Vocab");
+    // Older saves have no conjugation level — fall back to the vocabulary level.
+    var v = (p.levels && p.levels[key]) || (p.levels && p.levels[(lang === "fr" ? "fr" : "en") + "Vocab"]);
+    return v || 2;
   }
-  function drawCard(category) {
+  function drawCard(category, topic) {
     var p = cur();
     var lang = category === "quests" ? null : langForPlayer(p, category);
-    var pool = cards[category === "quests" ? "quests" : category];
+    // The data file keys vocabulary cards under "vocab", not "vocabulary"
+    // — using cards["vocabulary"] returned undefined and Word Quest died.
+    var key = category === "vocabulary" ? "vocab" : category;
+    var pool = (cards && cards[key]) || [];
+    if (category === "vocabulary" && topic) pool = pool.filter(function (c) { return c.topic === topic; });
     var level = lang ? levelForPlayer(p, lang, category) : 2;
     var unused = pool.filter(function (c) { return state.usedCards.indexOf(c.id) < 0; });
     var pick = function (list) { return list.length ? list[Math.floor(Math.random() * list.length)] : null; };
@@ -326,6 +332,7 @@
     p.tokens += total;
     p.stats.completed++; p.stats.tokensEarned += total;
     if (category === "vocabulary") p.stats.vocab++;
+    if (category === "conjugation") p.stats.conjugation = (p.stats.conjugation || 0) + 1;
     if (category === "reading") p.stats.reading++;
     if (category === "writing") p.stats.writing++;
     if (category === "speaking") p.stats.speaking++;
@@ -599,7 +606,8 @@
     openModal(
       '<h2>Choose your adventure!</h2><p>Pick a challenge — or skip. Every try earns something, and hints are always free.</p>' +
       '<div class="choice-grid">' +
-      '<button class="choice" data-cat="vocabulary">🟢 Word Quest<br><small>Vocabulary · 1–2 tokens</small></button>' +
+      '<button class="choice" data-cat="vocabulary">🟢 Word Quest<br><small>Vocabulary by topic · 1–2 tokens</small></button>' +
+      '<button class="choice" data-cat="conjugation">🟠 Conjugation Corner<br><small>Verb forms · 1–2 tokens</small></button>' +
       '<button class="choice" data-cat="reading">🔵 Reading Detective<br><small>Reading · 1–2 tokens</small></button>' +
       '<button class="choice" data-cat="writing">🟡 Writing Workshop<br><small>Writing · 1–2 tokens</small></button>' +
       '<button class="choice" data-cat="speaking">🟣 Speak &amp; Trade<br><small>Speaking · 1 token</small></button>' +
@@ -609,18 +617,32 @@
     document.querySelectorAll("#modal-body .choice").forEach(function (b) {
       b.addEventListener("click", function () {
         if (b.getAttribute("data-cat") === "skip") { closeModal(); log(cur().name + " skipped the language challenge — no penalty."); render(); return; }
+        if (b.getAttribute("data-cat") === "vocabulary") { showTopicPicker(); return; }
         showChallenge(b.getAttribute("data-cat"));
       });
     });
     document.getElementById("modal-close").addEventListener("click", closeModal);
   }
-  function showChallenge(category) {
-    var card = drawCard(category);
+  var TOPIC_LABELS = { body: "🧍 Body", verbs: "🏃 Verbs", grocery: "🛒 Food & grocery", animals: "🐶 Animals", home: "🏠 Home", school: "🎒 School", nature: "🌳 Nature", clothes: "👕 Clothes" };
+  function showTopicPicker() {
+    var counts = {};
+    (cards.vocab || []).forEach(function (c) { if (c.topic) counts[c.topic] = (counts[c.topic] || 0) + 1; });
+    var topics = Object.keys(TOPIC_LABELS).filter(function (t) { return counts[t]; });
+    var btns = '<button class="choice" data-topic="">🎲 Any topic<br><small>Mix of everything</small></button>' +
+      topics.map(function (t) { return '<button class="choice" data-topic="' + t + '">' + TOPIC_LABELS[t] + '<br><small>' + counts[t] + ' words</small></button>'; }).join("");
+    openModal('<h2>Word Quest — pick a topic</h2><p>Which words do you want to practise?</p><div class="choice-grid">' + btns + '</div><button class="btn ghost" id="modal-close">Back</button>');
+    document.getElementById("modal-close").addEventListener("click", closeModal);
+    document.querySelectorAll("#modal-body .choice").forEach(function (b) {
+      b.addEventListener("click", function () { showChallenge("vocabulary", b.getAttribute("data-topic") || null); });
+    });
+  }
+  function showChallenge(category, topic) {
+    var card = drawCard(category, topic);
     if (!card) { toast("No more cards of that kind — try another adventure!"); return; }
     recordAttempt();
     var langName = card.lang === "fr" ? "French 🇫🇷" : "English 🇬🇧";
-    var head = '<h2>' + esc(card.title || (category === "vocabulary" ? "Word Quest" : category === "reading" ? "Reading Detective" : category === "writing" ? "Writing Workshop" : category === "speaking" ? "Speak & Trade" : "Mystery Quest")) + '</h2>' +
-      '<p class="tag">' + langName + ' · Level ' + card.level + ' · Reward up to ' + (card.rewardTokens || card.reward || 1) + ' token(s)</p>';
+    var head = '<h2>' + esc(card.title || (category === "vocabulary" ? "Word Quest" : category === "conjugation" ? "Conjugation Corner" : category === "reading" ? "Reading Detective" : category === "writing" ? "Writing Workshop" : category === "speaking" ? "Speak & Trade" : "Mystery Quest")) + '</h2>' +
+      '<p class="tag">' + langName + ' · Level ' + card.level + (topic ? ' · ' + (TOPIC_LABELS[topic] || topic) : '') + ' · Reward up to ' + (card.rewardTokens || card.reward || 1) + ' token(s)</p>';
     if (card.story) head += '<p class="story">' + esc(card.story) + '</p>';
     if (category === "writing") {
       openModal(head + '<p class="prompt">' + esc(card.prompt) + '</p>' +
@@ -809,14 +831,21 @@
       window.location.href = "index.html";
       return;
     }
-    fetch("data/cards.json").then(function (r) { return r.json(); }).then(function (d) { cards = d; render(); }).catch(function () { cards = { vocabulary: [], reading: [], writing: [], speaking: [], quests: [] }; render(); });
+    fetch("data/cards.json").then(function (r) { return r.json(); }).then(function (d) { cards = d; render(); }).catch(function () { cards = { vocab: [], reading: [], writing: [], speaking: [], quests: [], conjugation: [] }; render(); });
     document.getElementById("btn-roll").addEventListener("click", rollDice);
     document.getElementById("btn-challenge").addEventListener("click", showChallengeMenu);
     document.getElementById("btn-trade").addEventListener("click", showTrade);
     document.getElementById("btn-build").addEventListener("click", showBuild);
     document.getElementById("btn-tokens").addEventListener("click", showTokens);
     document.getElementById("btn-end").addEventListener("click", endTurn);
-    document.getElementById("btn-new").addEventListener("click", function () { if (confirm("Start a brand-new game? The saved game will be replaced.")) { clearSave(); window.location.href = "index.html"; } });
+    document.getElementById("btn-new").addEventListener("click", function () {
+      // In-game modal, not the browser's confirm() — the browser dialog
+      // never appeared for some players, so the button looked dead.
+      openModal('<h2>Start a brand-new game?</h2><p>The saved game will be replaced.</p>' +
+        '<button class="btn danger" id="new-yes">Yes, start over</button> <button class="btn ghost" id="modal-close">Keep playing</button>');
+      document.getElementById("modal-close").addEventListener("click", closeModal);
+      document.getElementById("new-yes").addEventListener("click", function () { clearSave(); window.location.href = "index.html"; });
+    });
     document.getElementById("modal").addEventListener("click", function (e) { if (e.target.id === "modal") closeModal(); });
     render();
     scheduleAI();
@@ -830,6 +859,7 @@
     upgradeSettlement: upgradeSettlement, bankTrade: bankTrade, playerTrade: playerTrade,
     spendToken: spendToken, endTurn: endTurn, canPlaceSettlement: canPlaceSettlement,
     canPlaceRoad: canPlaceRoad, save: save, load: load, clearSave: clearSave,
-    aiBestVertex: aiBestVertex, aiTryBuild: aiTryBuild, aiTurn: aiTurn, scheduleAI: scheduleAI
+    aiBestVertex: aiBestVertex, aiTryBuild: aiTryBuild, aiTurn: aiTurn, scheduleAI: scheduleAI,
+    drawCard: drawCard, loadCards: function (d) { cards = d; }
   };
 })();

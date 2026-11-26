@@ -91,10 +91,12 @@
             '<label>Colour</label><select id="p-color-' + i + '">' + COLORS.map(function (c, ci) { return '<option value="' + c + '"' + (ci === i ? " selected" : "") + ">" + ["Red", "Blue", "Green", "Orange"][ci] + "</option>"; }).join("") + "</select>" +
             '<label>Levels — French</label><div class="level-grid">' +
             '<span>Vocabulary</span>' + levelSelect("p-frvocab-" + i, 2) +
+            '<span>Conjugation</span>' + levelSelect("p-frconj-" + i, 1) +
             '<span>Reading</span>' + levelSelect("p-frread-" + i, 1) +
             '<span>Writing</span>' + levelSelect("p-frwrite-" + i, 1) + "</div>" +
             '<label>Levels — English</label><div class="level-grid">' +
             '<span>Vocabulary</span>' + levelSelect("p-envocab-" + i, 3) +
+            '<span>Conjugation</span>' + levelSelect("p-enconj-" + i, 2) +
             '<span>Reading</span>' + levelSelect("p-enread-" + i, 3) +
             '<span>Writing</span>' + levelSelect("p-enwrite-" + i, 2) + "</div></div>";
         }
@@ -118,13 +120,13 @@
             avatar: document.getElementById("p-avatar-" + i).value,
             color: document.getElementById("p-color-" + i).value,
             levels: {
-              frVocab: lv("p-frvocab-" + i), frReading: lv("p-frread-" + i), frWriting: lv("p-frwrite-" + i),
-              enVocab: lv("p-envocab-" + i), enReading: lv("p-enread-" + i), enWriting: lv("p-enwrite-" + i)
+              frVocab: lv("p-frvocab-" + i), frConj: lv("p-frconj-" + i), frReading: lv("p-frread-" + i), frWriting: lv("p-frwrite-" + i),
+              enVocab: lv("p-envocab-" + i), enConj: lv("p-enconj-" + i), enReading: lv("p-enread-" + i), enWriting: lv("p-enwrite-" + i)
             }
           });
         }
         if (solo) {
-          var aiLevels = { frVocab: 2, frReading: 1, frWriting: 1, enVocab: 3, enReading: 3, enWriting: 2 };
+          var aiLevels = { frVocab: 2, frConj: 2, frReading: 1, frWriting: 1, enVocab: 3, enConj: 2, enReading: 3, enWriting: 2 };
           players.push({ name: "Pip", avatar: "🤖", color: "#1971c2", levels: aiLevels, isAI: true });
           players.push({ name: "Captain Compass", avatar: "🦜", color: "#2f9e44", levels: aiLevels, isAI: true });
         }
@@ -145,6 +147,7 @@
         document.getElementById("modal-body").innerHTML = '<h2>How to play Language Island</h2>' +
           '<p>Three explorers arrive on an island. Roll dice to collect wood, brick, wool, grain and stone. Build roads and settlements to reach 10 victory points — and complete French and English challenges to earn Language Tokens that buy resources, quests, and bonus points.</p>' +
           '<p><strong>Settlements</strong> go on the dots where tiles meet. A settlement must not sit right next to another settlement, and new settlements must connect to your roads. <strong>Roads</strong> go on the lines between dots, connected to your settlements or roads.</p>' +
+          '<p><strong>When can you play a challenge?</strong> After you roll the dice on your turn — once per turn, before you end it. The Language challenge button lights up once you have rolled. Word Quest lets you pick a topic (body, verbs, food &amp; grocery, animals, home, school, nature, clothes); Conjugation Corner practises verb forms.</p>' +
           '<p><strong>Challenges are optional.</strong> Wrong answers never take resources away — you get a hint and a second try. Writing and speaking are checked by a parent or another player, not by a computer.</p>' +
           '<button class="btn" id="how-close">Got it!</button>';
         m.classList.add("show");
