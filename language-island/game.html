@@ -30,6 +30,7 @@
           <button class="btn" id="btn-trade">🤝 Trade</button>
           <button class="btn" id="btn-build">🏗️ Build</button>
           <button class="btn" id="btn-tokens">🪙 Spend tokens</button>
+          <button class="btn" id="btn-dev">🎴 Dev Cards</button>
           <button class="btn ghost" id="btn-end">➡️ End turn</button>
           <button class="btn danger" id="btn-new">↺ New game</button>
         </div>
@@ -60,7 +61,7 @@
       } catch (e) {}
       var html = "";
       for (var i = 0; i < count; i++) {
-        html += '<div class="player-card"><div class="pc-name"></div><div class="pc-vp"></div><div class="pc-tokens"></div><div class="pc-res"></div></div>';
+        html += '<div class="player-card"><div class="pc-name"></div><div class="pc-vp"></div><div class="pc-tokens"></div><div class="pc-dev"></div><div class="pc-res"></div></div>';
       }
       document.getElementById("players-panel").innerHTML = html;
       Island.initGame();

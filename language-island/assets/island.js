@@ -23,6 +23,33 @@
   };
   var SAVE_KEY = "language-island-save-v1";
 
+  /* ---------- Development Cards (Catan-style) ----------
+     The deck is defined data-first in data/cards.json under "devCards".
+     DEV_FALLBACK mirrors it for games started before the data loads, or
+     if the fetch fails. Deck: 8 Guardian, 4 Island Legend (VP),
+     3 Trail Blazer (2 free roads), 3 Harvest Festival (2 resources),
+     2 Market Day (monopoly). Cost: 1 grain + 1 wool + 1 stone. */
+  var DEV_FALLBACK = {
+    cost: { grain: 1, wool: 1, stone: 1 },
+    types: {
+      guardian: { name: "Guardian", icon: "🛡️", count: 8, text: "Take 1 resource of your choice from one opponent. Play 3 Guardians to become the Island Protector (+2 VP)." },
+      victory: { name: "Island Legend", icon: "⭐", count: 4, text: "Worth 1 victory point as soon as you buy it." },
+      roads: { name: "Trail Blazer", icon: "🛤️", count: 3, text: "Place 2 free roads." },
+      plenty: { name: "Harvest Festival", icon: "🌾", count: 3, text: "Take any 2 resources from the bank." },
+      monopoly: { name: "Market Day", icon: "🏪", count: 2, text: "Name a resource and take all of it from every other player." }
+    }
+  };
+  function devData() { return (cards && cards.devCards) || DEV_FALLBACK; }
+  function devType(t) { return devData().types[t]; }
+  function devDeckList() {
+    var d = devData(), list = [];
+    Object.keys(d.types).forEach(function (t) {
+      var i;
+      for (i = 0; i < d.types[t].count; i++) list.push(t);
+    });
+    return shuffle(list);
+  }
+
   /* ---------- board math (pure) ---------- */
   function axialCoords() {
     var out = [];
@@ -131,7 +158,7 @@
       return {
         name: p.name, avatar: p.avatar, color: p.color, levels: p.levels, isAI: !!p.isAI,
         resources: { wood: 1, brick: 1, wool: 1, grain: 1, stone: 0 },
-        tokens: 0, vp: 0, tokenVP: 0,
+        tokens: 0, vp: 0, tokenVP: 0, devHand: [], guardiansPlayed: 0,
         stats: { attempted: 0, completed: 0, vocab: 0, reading: 0, writing: 0, speaking: 0, quests: 0, trades: 0, tokensEarned: 0, fr: 0, en: 0 }
       };
     });
@@ -139,7 +166,8 @@
       config: config, board: board, players: players,
       turn: 0, phase: "setup", setupPlacements: 0, rolled: false, dice: [null, null],
       mode: null, log: ["Welcome, explorers! Place your first settlements."],
-      usedCards: [], winner: null, createdAt: Date.now()
+      usedCards: [], winner: null, createdAt: Date.now(),
+      devDeck: devDeckList(), protector: null, freeRoads: 0, turnCount: 0, devPlayedTurn: -1
     };
   }
   function cur() { return state.players[state.turn]; }
@@ -234,12 +262,16 @@
       return x.v1 === e.v1 || x.v1 === e.v2 || x.v2 === e.v1 || x.v2 === e.v2;
     }) || [e.v1, e.v2].some(function (v) { return state.board.vertices[v].settlement && state.board.vertices[v].settlement.player === pi; });
   }
-  function placeRoad(eid, pi) {
+  function placeRoad(eid, pi, free) {
     var p = state.players[pi];
-    if (!canAfford(p, COSTS.road)) return "You need 1 wood and 1 brick.";
-    pay(p, COSTS.road);
+    if (!free) {
+      if (!canAfford(p, COSTS.road)) return "You need 1 wood and 1 brick.";
+      pay(p, COSTS.road);
+    } else if (state.freeRoads > 0) {
+      state.freeRoads -= 1;
+    }
     state.board.edges[eid].road = pi;
-    log("🛤️ " + p.name + " built a road.");
+    log("🛤️ " + p.name + " built a road" + (free ? " (free — Trail Blazer)." : "."));
     save(); render();
     return null;
   }
@@ -289,6 +321,97 @@
       log("⭐ " + p.name + " spent 4 tokens for a bonus victory point!");
       checkWin();
     }
+    save(); render();
+    return null;
+  }
+
+  /* ---------- Development Cards ---------- */
+  function buyDevCard(pi) {
+    if (pi === undefined) pi = state.turn;
+    var p = state.players[pi];
+    if (state.phase !== "play" || state.winner) return "You can only buy Development Cards during your turn.";
+    if (pi !== state.turn) return "It is not your turn.";
+    if (!state.devDeck || !state.devDeck.length) return "The Development Card deck is empty.";
+    var cost = devData().cost;
+    if (!canAfford(p, cost)) return "You need 1 grain, 1 wool and 1 stone.";
+    pay(p, cost);
+    var type = state.devDeck.pop();
+    p.devHand.push({ type: type, turnBought: state.turnCount });
+    if (type === "victory") {
+      p.vp += 1;
+      log("🎴 " + p.name + " bought an Island Legend — a Development Card worth 1 victory point!");
+      checkWin();
+    } else {
+      log("🎴 " + p.name + " bought a Development Card (" + devType(type).name + ").");
+    }
+    save(); render();
+    return null;
+  }
+  function updateProtector() {
+    // Island Protector (Largest Army): +2 VP for the player with the most
+    // Guardians played, once someone reaches 3. The title moves when
+    // another player passes the holder's Guardian count (ties stay put).
+    var best = null, bestN = 2;
+    state.players.forEach(function (p, i) {
+      if (p.guardiansPlayed > bestN) { bestN = p.guardiansPlayed; best = i; }
+    });
+    if (best === state.protector) return;
+    var old = state.protector;
+    if (old !== null && old !== undefined) {
+      state.players[old].vp -= 2;
+      log("🛡️ " + state.players[old].name + " lost the Island Protector title.");
+    }
+    state.protector = best;
+    if (best !== null) {
+      state.players[best].vp += 2;
+      log("🛡️ " + state.players[best].name + " is the Island Protector with " + bestN + " Guardians (+2 VP)!");
+      checkWin();
+    }
+  }
+  function playDevCard(pi, handIndex, opts) {
+    if (pi === undefined) pi = state.turn;
+    var p = state.players[pi];
+    if (state.phase !== "play" || state.winner) return "You can only play Development Cards during your turn.";
+    if (pi !== state.turn) return "It is not your turn.";
+    var card = p.devHand[handIndex];
+    if (!card) return "You do not have that card.";
+    if (card.type === "victory") return "Island Legend cards already gave you their point when you bought them.";
+    if (card.turnBought >= state.turnCount) return "You cannot play a card on the turn you bought it — wait until your next turn.";
+    if (state.devPlayedTurn === state.turnCount) return "You can only play one Development Card per turn.";
+    opts = opts || {};
+    if (card.type === "guardian") {
+      var opp = state.players[opts.opponent];
+      if (!opp || opts.opponent === pi) return "Pick another player to take a resource from.";
+      if (!opts.resource || !opp.resources[opts.resource]) return opp.name + " has no " + (opts.resource || "of that resource") + ".";
+      opp.resources[opts.resource] -= 1;
+      give(p, opts.resource, 1);
+      p.guardiansPlayed += 1;
+      log("🛡️ " + p.name + " played a Guardian and took 1 " + opts.resource + " from " + opp.name + ".");
+      updateProtector();
+    } else if (card.type === "roads") {
+      state.freeRoads += 2;
+      state.mode = "build-road";
+      log("🛤️ " + p.name + " played Trail Blazer — place 2 free roads!");
+    } else if (card.type === "plenty") {
+      var r1 = opts.resources && opts.resources[0], r2 = opts.resources && opts.resources[1];
+      if (!r1 || !r2) return "Pick two resources.";
+      give(p, r1, 1); give(p, r2, 1);
+      log("🌾 " + p.name + " played Harvest Festival and took 1 " + r1 + " and 1 " + r2 + " from the bank.");
+    } else if (card.type === "monopoly") {
+      if (!opts.resource) return "Pick a resource.";
+      var total = 0;
+      state.players.forEach(function (q, qi) {
+        if (qi === pi) return;
+        total += q.resources[opts.resource] || 0;
+        q.resources[opts.resource] = 0;
+      });
+      give(p, opts.resource, total);
+      log("🏪 " + p.name + " played Market Day and took all " + total + " " + opts.resource + " from everyone!");
+    } else {
+      return "Unknown Development Card.";
+    }
+    p.devHand.splice(handIndex, 1);
+    state.devPlayedTurn = state.turnCount;
     save(); render();
     return null;
   }
@@ -352,6 +475,8 @@
   function endTurn() {
     if (state.phase !== "play" || state.winner) return;
     state.turn = (state.turn + 1) % state.players.length;
+    state.turnCount = (state.turnCount || 0) + 1;
+    state.freeRoads = 0; // unplaced Trail Blazer roads expire at end of turn
     state.rolled = false; state.dice = [null, null]; state.mode = null;
     log("➡️ " + cur().name + ", it is your turn — roll the dice!");
     save(); render();
@@ -456,11 +581,83 @@
       aiAfterRoll();
     }
   }
+  function aiNeed(pi) {
+    // Resources the computer is short on for its next build goal.
+    var p = state.players[pi];
+    var goals = [COSTS.settlement, COSTS.village, COSTS.road];
+    for (var g = 0; g < goals.length; g++) {
+      var missing = [];
+      Object.keys(goals[g]).forEach(function (r) { if (p.resources[r] < goals[g][r]) missing.push(r); });
+      if (missing.length) return missing;
+    }
+    return [];
+  }
+  function aiDevCards(pi) {
+    // Normal difficulty only — Easy never buys Development Cards.
+    var p = state.players[pi];
+    if (state.config.aiDifficulty === "easy") return;
+    if (state.devDeck && state.devDeck.length && canAfford(p, devData().cost)) buyDevCard(pi);
+    for (var i = 0; i < p.devHand.length; i++) {
+      var c = p.devHand[i];
+      if (c.type === "victory") continue; // already paid out when bought
+      if (c.turnBought >= state.turnCount) continue; // not on the turn it was bought
+      if (state.devPlayedTurn === state.turnCount) return; // one per turn
+      if (c.type === "plenty") {
+        var need = aiNeed(pi);
+        playDevCard(pi, i, { resources: [need[0] || "wood", need[1] || need[0] || "grain"] });
+        return;
+      }
+      if (c.type === "roads") {
+        playDevCard(pi, i, {});
+        for (var n = 0; n < 2; n++) {
+          var eid = aiBestEdge(pi);
+          if (eid === null) break;
+          placeRoad(eid, pi, true);
+        }
+        state.mode = null; state.freeRoads = 0;
+        render();
+        return;
+      }
+      if (c.type === "guardian") {
+        var want = aiNeed(pi)[0], bestOpp = -1, bestAmt = 0;
+        state.players.forEach(function (q, qi) {
+          if (qi === pi) return;
+          if (want && q.resources[want] > bestAmt) { bestAmt = q.resources[want]; bestOpp = qi; }
+        });
+        if (bestOpp >= 0) { playDevCard(pi, i, { opponent: bestOpp, resource: want }); return; }
+        var rich = -1, richTotal = 0;
+        state.players.forEach(function (q, qi) {
+          if (qi === pi) return;
+          var tot = 0;
+          RESOURCES.forEach(function (r) { tot += q.resources[r]; });
+          if (tot > richTotal) { richTotal = tot; rich = qi; }
+        });
+        if (rich >= 0 && richTotal > 0) {
+          var res = null;
+          RESOURCES.forEach(function (r) { if (!res && state.players[rich].resources[r] > 0) res = r; });
+          if (res) playDevCard(pi, i, { opponent: rich, resource: res });
+        }
+        return;
+      }
+      if (c.type === "monopoly") {
+        var need3 = aiNeed(pi), monoRes = null, monoGain = 0;
+        RESOURCES.forEach(function (r) {
+          if (need3.indexOf(r) < 0) return;
+          var tot = 0;
+          state.players.forEach(function (q, qi) { if (qi !== pi) tot += q.resources[r]; });
+          if (tot >= 2 && tot > monoGain) { monoGain = tot; monoRes = r; }
+        });
+        if (monoRes) playDevCard(pi, i, { resource: monoRes });
+        return;
+      }
+    }
+  }
   function aiAfterRoll() {
     if (!state || state.winner) return;
     var pi = state.turn, p = state.players[pi];
     if (!p.isAI) return;
     if (state.config.aiDifficulty !== "easy") aiBankTrade(pi);
+    aiDevCards(pi);
     if (aiTryBuild(pi)) aiTryBuild(pi);
     log("🤖 " + p.name + " skips the language challenge and ends the turn.");
     setTimeout(function () { endTurn(); }, 900);
@@ -553,8 +750,16 @@
   function onEdgeClick(eid) {
     if (state.mode !== "build-road" || state.winner) return;
     if (!canPlaceRoad(eid, state.turn)) { toast("Roads must connect to your settlements or roads."); return; }
-    var err = placeRoad(eid, state.turn);
-    if (err) toast(err); else state.mode = null;
+    var free = state.freeRoads > 0;
+    var err = placeRoad(eid, state.turn, free);
+    if (err) { toast(err); return; }
+    // Trail Blazer: stay in road mode until both free roads are placed.
+    if (state.freeRoads > 0) {
+      render();
+      toast("One free road left — tap another glowing edge.");
+    } else {
+      state.mode = null;
+    }
   }
   function toast(msg) {
     var el = document.getElementById("toast");
@@ -575,6 +780,7 @@
       el.querySelector(".pc-name").textContent = pl.avatar + " " + pl.name;
       el.querySelector(".pc-vp").textContent = "⭐ " + pl.vp + " VP";
       el.querySelector(".pc-tokens").textContent = "🪙 " + pl.tokens + " tokens";
+      el.querySelector(".pc-dev").textContent = "🎴 " + (pl.devHand ? pl.devHand.length : 0) + " card" + ((pl.devHand ? pl.devHand.length : 0) === 1 ? "" : "s") + (state.protector === i ? " · 🛡️ Island Protector" : "");
       el.querySelector(".pc-res").innerHTML = RESOURCES.map(function (r) { return RES_ICON[r] + " " + pl.resources[r]; }).join(" · ");
     });
     var turnEl = document.getElementById("turn-banner");
@@ -586,7 +792,7 @@
     }
     var rollBtn = document.getElementById("btn-roll");
     if (rollBtn) rollBtn.disabled = state.phase !== "play" || state.rolled || !!state.winner;
-    ["btn-challenge", "btn-trade", "btn-build", "btn-tokens", "btn-end"].forEach(function (id) {
+    ["btn-challenge", "btn-trade", "btn-build", "btn-tokens", "btn-dev", "btn-end"].forEach(function (id) {
       var b = document.getElementById(id);
       if (b) b.disabled = state.phase !== "play" || !!state.winner || (id === "btn-challenge" && !state.rolled) || !!(cur() && cur().isAI);
     });
@@ -772,6 +978,108 @@
       });
     });
   }
+  function showDevCards() {
+    var p = cur();
+    var d = devData();
+    var costText = Object.keys(d.cost).map(function (r) { return d.cost[r] + " " + r; }).join(" + ");
+    var deckLeft = state.devDeck ? state.devDeck.length : 0;
+    var buyReason = "";
+    if (state.phase !== "play" || state.winner) buyReason = "Buy Development Cards on your turn, once the game has started.";
+    else if (deckLeft <= 0) buyReason = "The deck is empty — every card has been bought.";
+    else if (!canAfford(p, d.cost)) buyReason = "You need " + costText + " to buy a card.";
+    var handHtml;
+    if (!p.devHand.length) {
+      handHtml = '<p>No Development Cards yet — buy one below!</p>';
+    } else {
+      handHtml = '<div class="build-list">' + p.devHand.map(function (c, i) {
+        var t = devType(c.type);
+        var reason = "";
+        if (c.type === "victory") reason = "Already gave you its point when you bought it.";
+        else if (c.turnBought >= state.turnCount) reason = "Bought this turn — you can play it from your next turn.";
+        else if (state.devPlayedTurn === state.turnCount) reason = "You already played a Development Card this turn.";
+        return '<div class="choice">' + t.icon + " <strong>" + t.name + "</strong><br><small>" + t.text + "</small>" +
+          (reason ? '<br><small>⏳ ' + reason + "</small>" : '<br><button class="btn" data-play="' + i + '">Play</button>') + "</div>";
+      }).join("") + "</div>";
+    }
+    openModal('<h2>🎴 Development Cards</h2><p>' + deckLeft + ' card(s) left in the deck · Cost to buy: <strong>' + costText + '</strong></p>' +
+      '<p class="hint-line">You can play at most one Development Card per turn, and never on the turn you buy it. Island Legend cards give their point the moment you buy them.</p>' +
+      '<h3>Your hand</h3>' + handHtml +
+      '<button class="btn" id="dev-buy"' + (buyReason ? " disabled" : "") + '>Buy a Development Card (' + costText + ')</button>' +
+      (buyReason ? '<p class="hint-line">' + buyReason + '</p>' : '') +
+      '<button class="btn ghost" id="modal-close">Back to the board</button>');
+    document.getElementById("modal-close").addEventListener("click", closeModal);
+    document.getElementById("dev-buy").addEventListener("click", function () {
+      var err = buyDevCard(state.turn);
+      if (err) { toast(err); return; }
+      showDevCards(); // refresh the modal with the new hand and deck count
+    });
+    document.querySelectorAll("#modal-body [data-play]").forEach(function (b) {
+      b.addEventListener("click", function () {
+        var idx = parseInt(b.getAttribute("data-play"), 10);
+        var card = p.devHand[idx];
+        if (!card) return;
+        if (card.type === "guardian") { pickGuardianTarget(idx); return; }
+        if (card.type === "monopoly") { pickResource("🏪 Market Day — take all of which resource?", null, function (r) { finishPlay(idx, { resource: r }); }); return; }
+        if (card.type === "plenty") { pickTwoResources(idx); return; }
+        finishPlay(idx, {});
+      });
+    });
+  }
+  function finishPlay(idx, opts) {
+    var err = playDevCard(state.turn, idx, opts);
+    closeModal();
+    if (err) toast(err);
+    else if (state.mode === "build-road") toast("Tap a glowing edge to place your free road — 2 free roads!");
+  }
+  function pickResource(title, filter, cb) {
+    var opts = RESOURCES.map(function (r) {
+      var ok = !filter || filter(r);
+      return '<button class="opt" data-r="' + r + '"' + (ok ? "" : " disabled") + ">" + RES_ICON[r] + " " + r + "</button>";
+    }).join("");
+    openModal("<h2>" + title + '</h2><div class="opts">' + opts + '</div><button class="btn ghost" id="modal-close">Cancel</button>');
+    document.getElementById("modal-close").addEventListener("click", function () { showDevCards(); });
+    document.querySelectorAll("#modal-body .opt").forEach(function (b) {
+      b.addEventListener("click", function () { cb(b.getAttribute("data-r")); });
+    });
+  }
+  function pickGuardianTarget(idx) {
+    var opps = state.players.map(function (pl, i) { return { pl: pl, i: i }; }).filter(function (o) { return o.i !== state.turn; });
+    var btns = opps.map(function (o) {
+      var total = 0;
+      RESOURCES.forEach(function (r) { total += o.pl.resources[r]; });
+      return '<button class="opt" data-opp="' + o.i + '">' + o.pl.avatar + " " + esc(o.pl.name) + " (" + total + " resources)</button>";
+    }).join("");
+    openModal("<h2>🛡️ Guardian — take from whom?</h2><p>Take 1 resource of your choice from one opponent.</p>" +
+      '<div class="opts">' + btns + '</div><button class="btn ghost" id="modal-close">Cancel</button>');
+    document.getElementById("modal-close").addEventListener("click", function () { showDevCards(); });
+    document.querySelectorAll("#modal-body .opt").forEach(function (b) {
+      b.addEventListener("click", function () {
+        var oi = parseInt(b.getAttribute("data-opp"), 10);
+        var opp = state.players[oi];
+        pickResource("🛡️ Take 1 resource from " + esc(opp.name) + ":", function (r) { return opp.resources[r] > 0; }, function (r) {
+          finishPlay(idx, { opponent: oi, resource: r });
+        });
+      });
+    });
+  }
+  function pickTwoResources(idx) {
+    var picks = [];
+    var renderPicker = function () {
+      var opts = RESOURCES.map(function (r) {
+        return '<button class="opt" data-r="' + r + '">' + RES_ICON[r] + " " + r + "</button>";
+      }).join("");
+      openModal("<h2>🌾 Harvest Festival — take 2 resources</h2><p>" + (picks.length ? "Picked: <strong>" + picks.join(", ") + "</strong> — pick one more." : "Pick any two resources from the bank (you can pick the same one twice).") + '</p><div class="opts">' + opts + '</div><button class="btn ghost" id="modal-close">Cancel</button>');
+      document.getElementById("modal-close").addEventListener("click", function () { showDevCards(); });
+      document.querySelectorAll("#modal-body .opt").forEach(function (b) {
+        b.addEventListener("click", function () {
+          picks.push(b.getAttribute("data-r"));
+          if (picks.length >= 2) finishPlay(idx, { resources: picks });
+          else renderPicker();
+        });
+      });
+    };
+    renderPicker();
+  }
   function showTokens() {
     var p = cur();
     openModal('<h2>🪙 Spend Language Tokens</h2><p>You have <strong>' + p.tokens + '</strong> token(s).</p>' +
@@ -822,6 +1130,19 @@
     });
   }
 
+  function migrateState() {
+    // Old saves (before Development Cards) lack the dev fields — fill
+    // them in so saved games keep working. The deck is freshly shuffled.
+    if (!state.devDeck) state.devDeck = devDeckList();
+    if (state.protector === undefined) state.protector = null;
+    if (!state.freeRoads) state.freeRoads = 0;
+    if (state.turnCount === undefined) state.turnCount = 0;
+    if (state.devPlayedTurn === undefined) state.devPlayedTurn = -1;
+    state.players.forEach(function (p) {
+      if (!p.devHand) p.devHand = [];
+      if (p.guardiansPlayed === undefined) p.guardiansPlayed = 0;
+    });
+  }
   function initGame() {
     var saved = load();
     var cfgRaw = sessionStorage.getItem("language-island-config");
@@ -831,6 +1152,7 @@
       state.mode = "place-settlement";
     } else if (saved) {
       state = saved;
+      migrateState();
       if (state.phase === "setup") state.mode = "place-settlement";
     } else {
       window.location.href = "index.html";
@@ -842,6 +1164,7 @@
     document.getElementById("btn-trade").addEventListener("click", showTrade);
     document.getElementById("btn-build").addEventListener("click", showBuild);
     document.getElementById("btn-tokens").addEventListener("click", showTokens);
+    document.getElementById("btn-dev").addEventListener("click", showDevCards);
     document.getElementById("btn-end").addEventListener("click", endTurn);
     document.getElementById("btn-new").addEventListener("click", function () {
       // In-game modal, not the browser's confirm() — the browser dialog
@@ -865,6 +1188,9 @@
     spendToken: spendToken, endTurn: endTurn, canPlaceSettlement: canPlaceSettlement,
     canPlaceRoad: canPlaceRoad, save: save, load: load, clearSave: clearSave,
     aiBestVertex: aiBestVertex, aiTryBuild: aiTryBuild, aiTurn: aiTurn, scheduleAI: scheduleAI,
-    drawCard: drawCard, loadCards: function (d) { cards = d; }
+    aiDevCards: aiDevCards, aiAfterRoll: aiAfterRoll,
+    drawCard: drawCard, loadCards: function (d) { cards = d; },
+    buyDevCard: buyDevCard, playDevCard: playDevCard, devDeckList: devDeckList,
+    onEdgeClick: onEdgeClick, onVertexClick: onVertexClick, migrateState: migrateState
   };
 })();

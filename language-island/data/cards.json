@@ -6146,5 +6146,45 @@
         "conjugation"
       ]
     }
-  ]
+  ],
+  "devCards": {
+    "cost": {
+      "grain": 1,
+      "wool": 1,
+      "stone": 1
+    },
+    "types": {
+      "guardian": {
+        "name": "Guardian",
+        "icon": "🛡️",
+        "count": 8,
+        "text": "Take 1 resource of your choice from one opponent. Play 3 Guardians to become the Island Protector (+2 VP)."
+      },
+      "victory": {
+        "name": "Island Legend",
+        "icon": "⭐",
+        "count": 4,
+        "text": "Worth 1 victory point as soon as you buy it."
+      },
+      "roads": {
+        "name": "Trail Blazer",
+        "icon": "🛤️",
+        "count": 3,
+        "text": "Place 2 free roads."
+      },
+      "plenty": {
+        "name": "Harvest Festival",
+        "icon": "🌾",
+        "count": 3,
+        "text": "Take any 2 resources from the bank."
+      },
+      "monopoly": {
+        "name": "Market Day",
+        "icon": "🏪",
+        "count": 2,
+        "text": "Name a resource and take all of it from every other player."
+      }
+    }
+  }
+
 }
