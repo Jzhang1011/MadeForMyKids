@@ -167,7 +167,7 @@
       turn: 0, phase: "setup", setupPlacements: 0, rolled: false, dice: [null, null],
       mode: null, log: ["Welcome, explorers! Place your first settlements."],
       usedCards: [], winner: null, createdAt: Date.now(),
-      devDeck: devDeckList(), protector: null, freeRoads: 0, turnCount: 0, devPlayedTurn: -1
+      devDeck: devDeckList(), protector: null, freeRoads: 0, turnCount: 0, devPlayedTurn: -1, challengeDone: false
     };
   }
   function cur() { return state.players[state.turn]; }
@@ -449,19 +449,13 @@
     return card;
   }
   function awardTokens(n, category, lang) {
+    // Grants tokens only — question stats are counted separately in
+    // recordQuestion, once per resolved question in a run.
     var p = cur();
     var bonus = state.config.gameMode === "adventure" ? 1 : 0;
     var total = n + bonus;
     p.tokens += total;
-    p.stats.completed++; p.stats.tokensEarned += total;
-    if (category === "vocabulary") p.stats.vocab++;
-    if (category === "conjugation") p.stats.conjugation = (p.stats.conjugation || 0) + 1;
-    if (category === "reading") p.stats.reading++;
-    if (category === "writing") p.stats.writing++;
-    if (category === "speaking") p.stats.speaking++;
-    if (category === "quests") p.stats.quests++;
-    if (lang === "fr") p.stats.fr++;
-    if (lang === "en") p.stats.en++;
+    p.stats.tokensEarned += total;
     log("🪙 " + p.name + " earned " + total + " Language Token" + (total > 1 ? "s" : "") + "!");
     save(); render();
   }
@@ -477,6 +471,7 @@
     state.turn = (state.turn + 1) % state.players.length;
     state.turnCount = (state.turnCount || 0) + 1;
     state.freeRoads = 0; // unplaced Trail Blazer roads expire at end of turn
+    state.challengeDone = false; // a new turn brings a fresh challenge
     state.rolled = false; state.dice = [null, null]; state.mode = null;
     log("➡️ " + cur().name + ", it is your turn — roll the dice!");
     save(); render();
@@ -794,7 +789,7 @@
     if (rollBtn) rollBtn.disabled = state.phase !== "play" || state.rolled || !!state.winner;
     ["btn-challenge", "btn-trade", "btn-build", "btn-tokens", "btn-dev", "btn-end"].forEach(function (id) {
       var b = document.getElementById(id);
-      if (b) b.disabled = state.phase !== "play" || !!state.winner || (id === "btn-challenge" && !state.rolled) || !!(cur() && cur().isAI);
+      if (b) b.disabled = state.phase !== "play" || !!state.winner || (id === "btn-challenge" && (!state.rolled || state.challengeDone)) || !!(cur() && cur().isAI);
     });
     if (rollBtn) rollBtn.disabled = rollBtn.disabled || !!(cur() && cur().isAI);
     var logEl = document.getElementById("game-log");
@@ -814,15 +809,16 @@
 
   function showChallengeMenu() {
     if (!state.rolled) { toast("Roll the dice first!"); return; }
+    if (state.challengeDone) { toast("You already did your language challenge this turn — one per turn!"); return; }
     openModal(
-      '<h2>Choose your adventure!</h2><p>Pick a challenge — or skip. Every try earns something, and hints are always free.</p>' +
+      '<h2>Choose your adventure!</h2><p>One challenge per turn — five questions earns one token. Hints are always free.</p>' +
       '<div class="choice-grid">' +
-      '<button class="choice" data-cat="vocabulary">🟢 Word Quest<br><small>Vocabulary by topic · 1–2 tokens</small></button>' +
-      '<button class="choice" data-cat="conjugation">🟠 Conjugation Corner<br><small>Verb forms · 1–2 tokens</small></button>' +
-      '<button class="choice" data-cat="reading">🔵 Reading Detective<br><small>Reading · 1–2 tokens</small></button>' +
-      '<button class="choice" data-cat="writing">🟡 Writing Workshop<br><small>Writing · 1–2 tokens</small></button>' +
-      '<button class="choice" data-cat="speaking">🟣 Speak &amp; Trade<br><small>Speaking · 1 token</small></button>' +
-      '<button class="choice" data-cat="quests">⭐ Mystery Quest<br><small>A bigger mission · 2–3 tokens</small></button>' +
+      '<button class="choice" data-cat="vocabulary">🟢 Word Quest<br><small>Vocabulary by topic · 5 questions · 1 token</small></button>' +
+      '<button class="choice" data-cat="conjugation">🟠 Conjugation Corner<br><small>Verb forms · 5 questions · 1 token</small></button>' +
+      '<button class="choice" data-cat="reading">🔵 Reading Detective<br><small>Reading · 5 questions · 1 token</small></button>' +
+      '<button class="choice" data-cat="writing">🟡 Writing Workshop<br><small>Writing · 5 questions · 1 token</small></button>' +
+      '<button class="choice" data-cat="speaking">🟣 Speak &amp; Trade<br><small>Speaking · 5 questions · 1 token</small></button>' +
+      '<button class="choice" data-cat="quests">⭐ Mystery Quest<br><small>A bigger mission · 5 questions · 1 token</small></button>' +
       '<button class="choice" data-cat="skip">⏭️ Skip this turn<br><small>No penalty — the island waits.</small></button></div>' +
       '<button class="btn ghost" id="modal-close">Back to the board</button>');
     document.querySelectorAll("#modal-body .choice").forEach(function (b) {
@@ -847,59 +843,117 @@
       b.addEventListener("click", function () { showChallenge("vocabulary", b.getAttribute("data-topic") || null); });
     });
   }
-  function showChallenge(category, topic) {
-    var card = drawCard(category, topic);
-    if (!card) { toast("No more cards of that kind — try another adventure!"); return; }
+  /* ---------- language challenges: one run per turn ----------
+     A challenge is a run of 5 questions of one category; finishing the
+     run earns exactly 1 Language Token (+1 in Language Adventure mode).
+     The once-per-turn opportunity (state.challengeDone) is only used up
+     when a run finishes — stopping early or skipping the menu leaves it
+     open. A Mystery Quest bought with 2 tokens is a separate, paid run
+     and does not use up the turn's challenge. */
+  var CHALLENGE_RUN_LENGTH = 5;
+  var challengeRun = null; // { category, topic, bought, q, answered, card, lang }
+  function challengeTitle(category) {
+    return category === "vocabulary" ? "Word Quest" : category === "conjugation" ? "Conjugation Corner" : category === "reading" ? "Reading Detective" : category === "writing" ? "Writing Workshop" : category === "speaking" ? "Speak & Trade" : "Mystery Quest";
+  }
+  function recordQuestion(category, lang) {
+    // One question resolved (answered, or shown after two wrong tries).
+    // Stats count questions; tokens are awarded once, when the run ends.
+    var p = cur();
+    p.stats.completed++;
+    if (category === "vocabulary") p.stats.vocab++;
+    if (category === "conjugation") p.stats.conjugation = (p.stats.conjugation || 0) + 1;
+    if (category === "reading") p.stats.reading++;
+    if (category === "writing") p.stats.writing++;
+    if (category === "speaking") p.stats.speaking++;
+    if (category === "quests") p.stats.quests++;
+    if (lang === "fr") p.stats.fr++;
+    if (lang === "en") p.stats.en++;
+  }
+  function showChallenge(category, topic, bought) {
+    challengeRun = { category: category, topic: topic || null, bought: !!bought, q: 0, answered: 0, card: null, lang: null };
+    showChallengeQuestion();
+  }
+  function abandonChallengeRun() {
+    // Stopping early costs nothing and does not use up the turn's
+    // challenge — the player can start a fresh run instead.
+    challengeRun = null;
+    closeModal();
+    render();
+  }
+  function showChallengeQuestion() {
+    var run = challengeRun;
+    if (!run) return;
+    if (run.q >= CHALLENGE_RUN_LENGTH) { finishChallengeRun(); return; }
+    var card = drawCard(run.category, run.topic);
+    if (!card) { finishChallengeRun(); return; } // question deck ran dry
+    run.card = card;
+    run.lang = card.lang;
     recordAttempt();
+    renderChallengeQuestion();
+  }
+  function renderChallengeQuestion() {
+    var run = challengeRun;
+    if (!run || !run.card) return;
+    var card = run.card;
+    // Mystery Quest cards are mixed: some are multiple-choice, others are
+    // open-ended writing/speaking tasks (card.skill, no choices). Route
+    // those to the writing/speaking screens instead of the MCQ screen,
+    // which would crash on card.choices. Stats still count under quests.
+    var kind = run.category;
+    if (run.category === "quests" && (card.skill === "writing" || card.skill === "speaking")) kind = card.skill;
     var langName = card.lang === "fr" ? "French 🇫🇷" : "English 🇬🇧";
-    var head = '<h2>' + esc(card.title || (category === "vocabulary" ? "Word Quest" : category === "conjugation" ? "Conjugation Corner" : category === "reading" ? "Reading Detective" : category === "writing" ? "Writing Workshop" : category === "speaking" ? "Speak & Trade" : "Mystery Quest")) + '</h2>' +
-      '<p class="tag">' + langName + ' · Level ' + card.level + (topic ? ' · ' + (TOPIC_LABELS[topic] || topic) : '') + ' · Reward up to ' + (card.rewardTokens || card.reward || 1) + ' token(s)</p>';
+    var head = '<h2>' + esc(card.title || challengeTitle(run.category)) + '</h2>' +
+      '<p class="tag">Question ' + (run.q + 1) + ' of ' + CHALLENGE_RUN_LENGTH + ' · ' + langName + ' · Level ' + card.level + (run.topic ? ' · ' + (TOPIC_LABELS[run.topic] || run.topic) : '') + '</p>';
     if (card.story) head += '<p class="story">' + esc(card.story) + '</p>';
-    if (category === "writing") {
+    if (kind === "writing") {
       openModal(head + '<p class="prompt">' + esc(card.prompt) + '</p>' +
-        '<p class="hint-line">Starter: <em>' + esc(card.starter || "") + '</em></p>' +
+        (card.starter ? '<p class="hint-line">Starter: <em>' + esc(card.starter) + '</em></p>' : '') +
         '<textarea id="write-box" rows="4" placeholder="Write here — spelling does not need to be perfect."></textarea>' +
         '<p class="hint-line">Hint: ' + esc(card.hint || "") + '</p>' +
-        '<button class="btn" id="write-submit">I wrote it!</button> <button class="btn ghost" id="modal-close">Skip</button>');
-      document.getElementById("modal-close").addEventListener("click", closeModal);
+        '<button class="btn" id="write-submit">I wrote it!</button> <button class="btn ghost" id="modal-close">Stop challenge</button>');
+      document.getElementById("modal-close").addEventListener("click", abandonChallengeRun);
       document.getElementById("write-submit").addEventListener("click", function () {
         var txt = document.getElementById("write-box").value.trim();
         if (txt.length < 3) { toast("Write at least a few words first — any try counts!"); return; }
-        openModal(head + '<p>Great writing! Here is an example answer to compare with:</p><p class="story">' + esc(card.example || "") + '</p>' +
+        openModal(head + '<p>Great writing! ' + (card.example ? 'Here is an example answer to compare with:</p><p class="story">' + esc(card.example) + '</p>' : 'A parent or another player can confirm it below.</p>') +
           '<p>Did you write something? A parent or another player can confirm.</p>' +
-          '<button class="btn" id="write-done">✅ Yes, I did it — earn ' + (card.reward || 2) + ' tokens</button> <button class="btn ghost" id="modal-close">Not yet</button>');
-        document.getElementById("modal-close").addEventListener("click", closeModal);
-        document.getElementById("write-done").addEventListener("click", function () { closeModal(); awardTokens(card.reward || 2, "writing", card.lang); toast("Excellent sentence! +" + (card.reward || 2) + " tokens."); });
+          '<button class="btn" id="write-done">✅ Yes, I did it — next question</button> <button class="btn ghost" id="modal-close">Not yet</button>');
+        document.getElementById("modal-close").addEventListener("click", function () { renderChallengeQuestion(); });
+        document.getElementById("write-done").addEventListener("click", function () {
+          if (run.category === "quests" && card.rewardText) applyQuestReward(card);
+          resolveChallengeQuestion();
+        });
       });
       return;
     }
-    if (category === "speaking") {
+    if (kind === "speaking") {
       openModal(head + '<p class="prompt">' + esc(card.prompt) + '</p><p class="hint-line">Hint: ' + esc(card.hint || "") + '</p>' +
         '<p>Say it out loud to the other players — no microphone needed.</p>' +
-        '<button class="btn" id="speak-done">✅ I said it — earn 1 token</button> <button class="btn ghost" id="modal-close">Skip</button>');
-      document.getElementById("modal-close").addEventListener("click", closeModal);
-      document.getElementById("speak-done").addEventListener("click", function () { closeModal(); awardTokens(1, "speaking", card.lang); toast("Amazing storyteller! +1 token."); });
+        '<button class="btn" id="speak-done">✅ I said it — next question</button> <button class="btn ghost" id="modal-close">Stop challenge</button>');
+      document.getElementById("modal-close").addEventListener("click", abandonChallengeRun);
+      document.getElementById("speak-done").addEventListener("click", function () {
+        if (run.category === "quests" && card.rewardText) applyQuestReward(card);
+        resolveChallengeQuestion();
+      });
       return;
     }
-    // MCQ: vocabulary, reading, quests.
+    // MCQ: vocabulary, conjugation, reading, quests.
     var q = card.question || card.prompt;
     var opts = card.choices.map(function (c, i) { return '<button class="opt" data-i="' + i + '">' + esc(c) + '</button>'; }).join("");
     openModal(head + (card.passage ? '<p class="story">' + esc(card.passage) + '</p>' : "") +
       '<p class="prompt">' + esc(q) + '</p><div class="opts">' + opts + '</div>' +
       '<p class="hint-line" id="challenge-hint" style="display:none">💡 Hint: ' + esc(card.hint || "") + '</p>' +
-      '<button class="btn ghost" id="modal-close">Skip</button>');
-    document.getElementById("modal-close").addEventListener("click", closeModal);
+      '<button class="btn ghost" id="modal-close">Stop challenge</button>');
+    document.getElementById("modal-close").addEventListener("click", abandonChallengeRun);
     var tries = 0;
+    var thisRun = run;
     document.querySelectorAll("#modal-body .opt").forEach(function (b) {
       b.addEventListener("click", function () {
         var i = parseInt(b.getAttribute("data-i"), 10);
         if (i === card.answer) {
-          var reward = card.rewardTokens || card.reward || 1;
-          if (tries > 0) reward = 1;
-          closeModal();
-          awardTokens(reward, category === "quests" ? "quests" : category, card.lang);
-          if (category === "quests" && card.rewardText) applyQuestReward(card);
-          toast("Great discovery! +" + reward + " token" + (reward > 1 ? "s" : "") + ".");
+          if (run.category === "quests" && card.rewardText) applyQuestReward(card);
+          resolveChallengeQuestion();
+          toast("Correct! Next question…");
         } else {
           tries++;
           b.classList.add("wrong"); b.disabled = true;
@@ -907,13 +961,33 @@
           if (tries >= 2) {
             document.querySelectorAll("#modal-body .opt").forEach(function (x) { x.disabled = true; });
             document.querySelector('#modal-body .opt[data-i="' + card.answer + '"]').classList.add("correct");
-            setTimeout(function () { closeModal(); toast("Almost there! The answer was: " + card.choices[card.answer] + ". You still get to keep playing!"); }, 1800);
+            setTimeout(function () { if (challengeRun === thisRun) { resolveChallengeQuestion(); toast("The answer was: " + card.choices[card.answer] + ". On to the next question!"); } }, 1800);
           } else {
             toast("Try a hint — almost there!");
           }
         }
       });
     });
+  }
+  function resolveChallengeQuestion() {
+    var run = challengeRun;
+    if (!run) return;
+    recordQuestion(run.category, run.lang);
+    run.q++; run.answered++;
+    save();
+    showChallengeQuestion();
+  }
+  function finishChallengeRun() {
+    var run = challengeRun;
+    challengeRun = null;
+    if (!run) return;
+    if (!run.bought) state.challengeDone = true;
+    var total = 1 + (state.config.gameMode === "adventure" ? 1 : 0);
+    awardTokens(1, run.category, run.lang);
+    openModal('<h2>🎉 Challenge complete!</h2><p>You answered ' + run.answered + ' question' + (run.answered === 1 ? "" : "s") + ' and earned <strong>' + total + ' Language Token' + (total > 1 ? "s" : "") + '</strong>!</p>' +
+      (run.answered < CHALLENGE_RUN_LENGTH ? '<p class="hint-line">The question deck ran out, so the run ended early — you still earn the token.</p>' : '') +
+      '<button class="btn" id="modal-close">Back to the board</button>');
+    document.getElementById("modal-close").addEventListener("click", closeModal);
   }
   function applyQuestReward(card) {
     var p = cur();
@@ -978,6 +1052,15 @@
       });
     });
   }
+  function devCardBlockReason(card) {
+    // Why a card cannot be played right now ("" = playable). Shared by
+    // the hand display and the Play tap, so the reason shown is always
+    // the reason that applies when tapped.
+    if (card.type === "victory") return "Already gave you its point when you bought it.";
+    if (card.turnBought >= state.turnCount) return "Bought this turn — you can play it from your next turn.";
+    if (state.devPlayedTurn === state.turnCount) return "You already played a Development Card this turn.";
+    return "";
+  }
   function showDevCards() {
     var p = cur();
     var d = devData();
@@ -993,12 +1076,11 @@
     } else {
       handHtml = '<div class="build-list">' + p.devHand.map(function (c, i) {
         var t = devType(c.type);
-        var reason = "";
-        if (c.type === "victory") reason = "Already gave you its point when you bought it.";
-        else if (c.turnBought >= state.turnCount) reason = "Bought this turn — you can play it from your next turn.";
-        else if (state.devPlayedTurn === state.turnCount) reason = "You already played a Development Card this turn.";
+        var reason = devCardBlockReason(c);
+        // Every card gets a Play button, even a blocked one: tapping it
+        // shows the reason as a toast, so a dead tap never feels broken.
         return '<div class="choice">' + t.icon + " <strong>" + t.name + "</strong><br><small>" + t.text + "</small>" +
-          (reason ? '<br><small>⏳ ' + reason + "</small>" : '<br><button class="btn" data-play="' + i + '">Play</button>') + "</div>";
+          (reason ? '<br><small>⏳ ' + reason + "</small>" : "") + '<br><button class="btn" data-play="' + i + '">Play</button>' + "</div>";
       }).join("") + "</div>";
     }
     openModal('<h2>🎴 Development Cards</h2><p>' + deckLeft + ' card(s) left in the deck · Cost to buy: <strong>' + costText + '</strong></p>' +
@@ -1018,6 +1100,8 @@
         var idx = parseInt(b.getAttribute("data-play"), 10);
         var card = p.devHand[idx];
         if (!card) return;
+        var reason = devCardBlockReason(card);
+        if (reason) { toast(reason); return; }
         if (card.type === "guardian") { pickGuardianTarget(idx); return; }
         if (card.type === "monopoly") { pickResource("🏪 Market Day — take all of which resource?", null, function (r) { finishPlay(idx, { resource: r }); }); return; }
         if (card.type === "plenty") { pickTwoResources(idx); return; }
@@ -1085,7 +1169,7 @@
     openModal('<h2>🪙 Spend Language Tokens</h2><p>You have <strong>' + p.tokens + '</strong> token(s).</p>' +
       '<div class="build-list">' +
       '<button class="choice" data-t="resource">1 token → 1 resource of your choice<br><small>Pick the resource on the board after.</small></button>' +
-      '<button class="choice" data-t="quest">2 tokens → draw a Mystery Quest<br><small>A bigger mission with a bigger reward.</small></button>' +
+      '<button class="choice" data-t="quest">2 tokens → draw a Mystery Quest<br><small>5 questions · 1 token + quest rewards</small></button>' +
       '<button class="choice" data-t="vp">4 tokens → 1 bonus victory point<br><small>Maximum 2 per player. You have earned ' + p.tokenVP + '.</small></button></div>' +
       '<button class="btn ghost" id="modal-close">Back to the board</button>');
     document.getElementById("modal-close").addEventListener("click", closeModal);
@@ -1101,7 +1185,7 @@
           });
         } else if (kind === "quest") {
           if (p.tokens < 2) { toast("You need 2 tokens."); return; }
-          p.tokens -= 2; closeModal(); showChallenge("quests");
+          p.tokens -= 2; closeModal(); showChallenge("quests", null, true); // paid run: does not use up the turn's challenge
         } else if (kind === "vp") {
           var err = spendToken("vp");
           closeModal(); if (err) toast(err);
@@ -1138,6 +1222,7 @@
     if (!state.freeRoads) state.freeRoads = 0;
     if (state.turnCount === undefined) state.turnCount = 0;
     if (state.devPlayedTurn === undefined) state.devPlayedTurn = -1;
+    if (state.challengeDone === undefined) state.challengeDone = false;
     state.players.forEach(function (p) {
       if (!p.devHand) p.devHand = [];
       if (p.guardiansPlayed === undefined) p.guardiansPlayed = 0;
