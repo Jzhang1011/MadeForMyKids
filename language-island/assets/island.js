@@ -792,6 +792,16 @@
       if (b) b.disabled = state.phase !== "play" || !!state.winner || (id === "btn-challenge" && (!state.rolled || state.challengeDone)) || !!(cur() && cur().isAI);
     });
     if (rollBtn) rollBtn.disabled = rollBtn.disabled || !!(cur() && cur().isAI);
+    // The note under the Challenge button must say what is true right now:
+    // after a run it used to keep saying "roll the dice first", which was
+    // stale once the turn's challenge was done.
+    var noteEl = document.getElementById("challenge-note");
+    if (noteEl) {
+      noteEl.textContent = state.winner ? "" : state.phase !== "play" ? "One challenge per turn: 5 questions earns 1 token. Finish it before you end your turn."
+        : !state.rolled ? "Roll the dice first — then this lights up. One challenge per turn: 5 questions earns 1 token."
+        : state.challengeDone ? "✅ Challenge done for this turn — one per turn. Come back next turn!"
+        : "One challenge per turn: 5 questions earns 1 token. Finish it before you end your turn.";
+    }
     var logEl = document.getElementById("game-log");
     if (logEl) logEl.innerHTML = state.log.slice(0, 8).map(function (m) { return "<div>• " + esc(m) + "</div>"; }).join("");
     var diceEl = document.getElementById("dice-face");
