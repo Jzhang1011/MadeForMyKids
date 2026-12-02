@@ -820,8 +820,15 @@
   function showChallengeMenu() {
     if (!state.rolled) { toast("Roll the dice first!"); return; }
     if (state.challengeDone) { toast("You already did your language challenge this turn — one per turn!"); return; }
+    // High Stakes is an opt-in wager on the free run: stake 2 tokens,
+    // all 5 right first try wins 5. It is offered only with 2+ tokens
+    // and never applies to Mystery Quest (already bought with tokens).
+    var wagerOn = false;
+    var canWager = cur().tokens >= 2;
     openModal(
       '<h2>Choose your adventure!</h2><p>One challenge per turn — five questions earns one token. Hints are always free.</p>' +
+      '<button class="btn" id="high-stakes-toggle">⚡ High Stakes: OFF</button>' +
+      '<p class="hint-line" id="high-stakes-note">' + (canWager ? "Stake 2 tokens before you start: get all 5 right first try and win 5 tokens instead of 1. One wrong answer and the 2 staked tokens are gone." : "High Stakes: stake 2 tokens, get all 5 right first try, win 5! You need 2 tokens to stake — you have " + cur().tokens + " right now.") + '</p>' +
       '<div class="choice-grid">' +
       '<button class="choice" data-cat="vocabulary">🟢 Word Quest<br><small>Vocabulary by topic · 5 questions · 1 token</small></button>' +
       '<button class="choice" data-cat="conjugation">🟠 Conjugation Corner<br><small>Verb forms · 5 questions · 1 token</small></button>' +
@@ -831,17 +838,33 @@
       '<button class="choice" data-cat="quests">⭐ Mystery Quest<br><small>A bigger mission · 5 questions · 1 token</small></button>' +
       '<button class="choice" data-cat="skip">⏭️ Skip this turn<br><small>No penalty — the island waits.</small></button></div>' +
       '<button class="btn ghost" id="modal-close">Back to the board</button>');
+    var toggle = document.getElementById("high-stakes-toggle");
+    if (toggle) toggle.disabled = !canWager;
+    if (toggle) toggle.addEventListener("click", function () {
+      wagerOn = !wagerOn;
+      toggle.textContent = wagerOn ? "⚡ High Stakes: ON — win 5 tokens!" : "⚡ High Stakes: OFF";
+      var note = document.getElementById("high-stakes-note");
+      if (note) note.textContent = wagerOn ? "⚡ High Stakes is ON — pick a free challenge below. All 5 right first try wins 5 tokens; one wrong answer and your 2 staked tokens are gone. Mystery Quest cannot be wagered." : "Stake 2 tokens before you start: get all 5 right first try and win 5 tokens instead of 1. One wrong answer and the 2 staked tokens are gone.";
+      var questBtn = document.querySelector('#modal-body .choice[data-cat="quests"]');
+      if (questBtn) questBtn.disabled = wagerOn;
+    });
     document.querySelectorAll("#modal-body .choice").forEach(function (b) {
       b.addEventListener("click", function () {
         if (b.getAttribute("data-cat") === "skip") { closeModal(); log(cur().name + " skipped the language challenge — no penalty."); render(); return; }
-        if (b.getAttribute("data-cat") === "vocabulary") { showTopicPicker(); return; }
-        showChallenge(b.getAttribute("data-cat"));
+        if (b.getAttribute("data-cat") === "vocabulary") { showTopicPicker(wagerOn); return; }
+        if (b.getAttribute("data-cat") === "quests") {
+          if (wagerOn) { toast("High Stakes doesn't apply to Mystery Quest — pick a free challenge to wager on."); return; }
+          showChallenge("quests");
+          return;
+        }
+        var err = showChallenge(b.getAttribute("data-cat"), null, false, wagerOn);
+        if (err) toast(err);
       });
     });
     document.getElementById("modal-close").addEventListener("click", closeModal);
   }
   var TOPIC_LABELS = { body: "🧍 Body", verbs: "🏃 Verbs", grocery: "🛒 Food & grocery", animals: "🐶 Animals", home: "🏠 Home", school: "🎒 School", nature: "🌳 Nature", clothes: "👕 Clothes" };
-  function showTopicPicker() {
+  function showTopicPicker(wagered) {
     var counts = {};
     (cards.vocab || []).forEach(function (c) { if (c.topic) counts[c.topic] = (counts[c.topic] || 0) + 1; });
     var topics = Object.keys(TOPIC_LABELS).filter(function (t) { return counts[t]; });
@@ -850,7 +873,10 @@
     openModal('<h2>Word Quest — pick a topic</h2><p>Which words do you want to practise?</p><div class="choice-grid">' + btns + '</div><button class="btn ghost" id="modal-close">Back</button>');
     document.getElementById("modal-close").addEventListener("click", closeModal);
     document.querySelectorAll("#modal-body .choice").forEach(function (b) {
-      b.addEventListener("click", function () { showChallenge("vocabulary", b.getAttribute("data-topic") || null); });
+      b.addEventListener("click", function () {
+        var err = showChallenge("vocabulary", b.getAttribute("data-topic") || null, false, wagered);
+        if (err) toast(err);
+      });
     });
   }
   /* ---------- language challenges: one run per turn ----------
@@ -859,9 +885,13 @@
      The once-per-turn opportunity (state.challengeDone) is only used up
      when a run finishes — stopping early or skipping the menu leaves it
      open. A Mystery Quest bought with 2 tokens is a separate, paid run
-     and does not use up the turn's challenge. */
+     and does not use up the turn's challenge.
+     High Stakes: before a free run the player may stake 2 tokens —
+     all 5 right first try wins 5 tokens (+1 in Adventure mode), any
+     first-try wrong loses the stake (the run still finishes, for 0).
+     Stopping a wagered run early refunds the stake. */
   var CHALLENGE_RUN_LENGTH = 5;
-  var challengeRun = null; // { category, topic, bought, q, answered, card, lang }
+  var challengeRun = null; // { category, topic, bought, wagered, perfect, firstBreak, q, answered, card, lang }
   function challengeTitle(category) {
     return category === "vocabulary" ? "Word Quest" : category === "conjugation" ? "Conjugation Corner" : category === "reading" ? "Reading Detective" : category === "writing" ? "Writing Workshop" : category === "speaking" ? "Speak & Trade" : "Mystery Quest";
   }
@@ -879,14 +909,32 @@
     if (lang === "fr") p.stats.fr++;
     if (lang === "en") p.stats.en++;
   }
-  function showChallenge(category, topic, bought) {
-    challengeRun = { category: category, topic: topic || null, bought: !!bought, q: 0, answered: 0, card: null, lang: null };
+  function showChallenge(category, topic, bought, wagered) {
+    // High Stakes: the 2-token stake is taken when a wagered run starts
+    // (free challenges only — never on a token-bought Mystery Quest).
+    var p = cur();
+    wagered = !!wagered && !bought && category !== "quests";
+    if (wagered && p.tokens < 2) return "You need 2 Language Tokens to stake on High Stakes.";
+    challengeRun = { category: category, topic: topic || null, bought: !!bought, wagered: wagered, perfect: true, firstBreak: null, q: 0, answered: 0, card: null, lang: null };
+    if (wagered) {
+      p.tokens -= 2;
+      log("⚡ " + p.name + " staked 2 Language Tokens on High Stakes — all 5 right first try wins 5!");
+      save(); render();
+    }
     showChallengeQuestion();
+    return null;
   }
   function abandonChallengeRun() {
     // Stopping early costs nothing and does not use up the turn's
-    // challenge — the player can start a fresh run instead.
+    // challenge — the player can start a fresh run instead. A wagered
+    // run refunds its 2 staked tokens.
+    var run = challengeRun;
     challengeRun = null;
+    if (run && run.wagered) {
+      cur().tokens += 2;
+      log("⚡ " + cur().name + " stopped the High Stakes run — the 2 staked tokens are refunded.");
+      save();
+    }
     closeModal();
     render();
   }
@@ -966,6 +1014,10 @@
           toast("Correct! Next question…");
         } else {
           tries++;
+          // A first-try wrong breaks a High Stakes perfect run, even if
+          // the hint retry then gets it right. Writing/speaking have no
+          // wrong path (parent/peer confirm counts as correct).
+          if (tries === 1) { run.perfect = false; if (run.firstBreak === null) run.firstBreak = run.q + 1; }
           b.classList.add("wrong"); b.disabled = true;
           document.getElementById("challenge-hint").style.display = "block";
           if (tries >= 2) {
@@ -992,11 +1044,30 @@
     challengeRun = null;
     if (!run) return;
     if (!run.bought) state.challengeDone = true;
-    var total = 1 + (state.config.gameMode === "adventure" ? 1 : 0);
-    awardTokens(1, run.category, run.lang);
-    openModal('<h2>🎉 Challenge complete!</h2><p>You answered ' + run.answered + ' question' + (run.answered === 1 ? "" : "s") + ' and earned <strong>' + total + ' Language Token' + (total > 1 ? "s" : "") + '</strong>!</p>' +
-      (run.answered < CHALLENGE_RUN_LENGTH ? '<p class="hint-line">The question deck ran out, so the run ended early — you still earn the token.</p>' : '') +
-      '<button class="btn" id="modal-close">Back to the board</button>');
+    var bonus = state.config.gameMode === "adventure" ? 1 : 0;
+    var total = 0;
+    var body = "";
+    if (run.wagered) {
+      if (run.perfect) {
+        // The wager replaces the normal award: 5 tokens (+1 adventure).
+        total = 5 + bonus;
+        awardTokens(5, run.category, run.lang);
+        log("⚡ " + cur().name + " won the High Stakes wager — PERFECT! " + total + " tokens!");
+        body = '<h2>⚡ PERFECT! High Stakes win!</h2><p>You staked 2 tokens and got all ' + run.answered + ' right first try — you win <strong>' + total + ' Language Tokens</strong>!</p>';
+      } else {
+        // No consolation token, and no adventure bonus on a loss.
+        log("⚡ " + cur().name + " lost the High Stakes wager — the streak broke on question " + (run.firstBreak || "?") + ". The 2 staked tokens are gone.");
+        save(); render();
+        body = '<h2>⚡ So close!</h2><p>The streak broke on question ' + (run.firstBreak || "?") + ' — your 2 staked tokens are gone. You still finished the run, and the practice counts!</p>';
+      }
+    } else {
+      total = 1 + bonus;
+      awardTokens(1, run.category, run.lang);
+      body = '<h2>🎉 Challenge complete!</h2><p>You answered ' + run.answered + ' question' + (run.answered === 1 ? "" : "s") + ' and earned <strong>' + total + ' Language Token' + (total > 1 ? "s" : "") + '</strong>!</p>';
+    }
+    if (run.answered < CHALLENGE_RUN_LENGTH) body += '<p class="hint-line">The question deck ran out, so the run ended early — ' + (run.wagered ? (run.perfect ? "you still win the wager." : "the wager was judged on the questions asked.") : "you still earn the token.") + '</p>';
+    body += '<button class="btn" id="modal-close">Back to the board</button>';
+    openModal(body);
     document.getElementById("modal-close").addEventListener("click", closeModal);
   }
   function applyQuestReward(card) {
