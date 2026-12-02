@@ -2939,6 +2939,636 @@
       "tags": [
         "clothes"
       ]
+    },
+    {
+      "id": "en-vocab-ws-01",
+      "lang": "en",
+      "category": "vocabulary",
+      "skill": "vocabulary",
+      "level": 3,
+      "prompt": "Which word means the same as 'brave'?",
+      "choices": [
+        "courageous",
+        "afraid",
+        "quiet",
+        "small"
+      ],
+      "answer": 0,
+      "hint": "Think of a word that describes someone who is not afraid.",
+      "reward": 2,
+      "tags": [
+        "synonym"
+      ],
+      "topic": "word-study"
+    },
+    {
+      "id": "en-vocab-ws-02",
+      "lang": "en",
+      "category": "vocabulary",
+      "skill": "vocabulary",
+      "level": 2,
+      "prompt": "Which word means the same as 'happy'?",
+      "choices": [
+        "joyful",
+        "angry",
+        "tired",
+        "bored"
+      ],
+      "answer": 0,
+      "hint": "Think of how you feel on your birthday.",
+      "reward": 1,
+      "tags": [
+        "synonym"
+      ],
+      "topic": "word-study"
+    },
+    {
+      "id": "en-vocab-ws-03",
+      "lang": "en",
+      "category": "vocabulary",
+      "skill": "vocabulary",
+      "level": 3,
+      "prompt": "Which word means the same as 'enormous'?",
+      "choices": [
+        "huge",
+        "tiny",
+        "empty",
+        "flat"
+      ],
+      "answer": 0,
+      "hint": "Think of a word for something very, very big.",
+      "reward": 2,
+      "tags": [
+        "synonym"
+      ],
+      "topic": "word-study"
+    },
+    {
+      "id": "en-vocab-ws-04",
+      "lang": "en",
+      "category": "vocabulary",
+      "skill": "vocabulary",
+      "level": 2,
+      "prompt": "Which word means the same as 'begin'?",
+      "choices": [
+        "start",
+        "finish",
+        "wait",
+        "sleep"
+      ],
+      "answer": 0,
+      "hint": "Think of what you do at the start of a race.",
+      "reward": 1,
+      "tags": [
+        "synonym"
+      ],
+      "topic": "word-study"
+    },
+    {
+      "id": "en-vocab-ws-05",
+      "lang": "en",
+      "category": "vocabulary",
+      "skill": "vocabulary",
+      "level": 3,
+      "prompt": "Which word means the same as 'rapid'?",
+      "choices": [
+        "quick",
+        "slow",
+        "late",
+        "heavy"
+      ],
+      "answer": 0,
+      "hint": "Think of a word for something that happens very fast.",
+      "reward": 2,
+      "tags": [
+        "synonym"
+      ],
+      "topic": "word-study"
+    },
+    {
+      "id": "en-vocab-ws-06",
+      "lang": "en",
+      "category": "vocabulary",
+      "skill": "vocabulary",
+      "level": 3,
+      "prompt": "Which word means the same as 'wealthy'?",
+      "choices": [
+        "rich",
+        "poor",
+        "busy",
+        "young"
+      ],
+      "answer": 0,
+      "hint": "Think of someone with a lot of money.",
+      "reward": 2,
+      "tags": [
+        "synonym"
+      ],
+      "topic": "word-study"
+    },
+    {
+      "id": "en-vocab-ws-07",
+      "lang": "en",
+      "category": "vocabulary",
+      "skill": "vocabulary",
+      "level": 3,
+      "prompt": "Which word means the same as 'assist'?",
+      "choices": [
+        "help",
+        "watch",
+        "ask",
+        "hide"
+      ],
+      "answer": 0,
+      "hint": "Think of what you do when a friend is stuck.",
+      "reward": 2,
+      "tags": [
+        "synonym"
+      ],
+      "topic": "word-study"
+    },
+    {
+      "id": "en-vocab-ws-08",
+      "lang": "en",
+      "category": "vocabulary",
+      "skill": "vocabulary",
+      "level": 3,
+      "prompt": "Which word means the same as 'furious'?",
+      "choices": [
+        "angry",
+        "calm",
+        "sleepy",
+        "glad"
+      ],
+      "answer": 0,
+      "hint": "Think of how someone feels when they are very, very cross.",
+      "reward": 2,
+      "tags": [
+        "synonym"
+      ],
+      "topic": "word-study"
+    },
+    {
+      "id": "en-vocab-ws-09",
+      "lang": "en",
+      "category": "vocabulary",
+      "skill": "vocabulary",
+      "level": 3,
+      "prompt": "What is the opposite of 'ancient'?",
+      "choices": [
+        "modern",
+        "old",
+        "dusty",
+        "broken"
+      ],
+      "answer": 0,
+      "hint": "Think of something built only last year.",
+      "reward": 2,
+      "tags": [
+        "antonym"
+      ],
+      "topic": "word-study"
+    },
+    {
+      "id": "en-vocab-ws-10",
+      "lang": "en",
+      "category": "vocabulary",
+      "skill": "vocabulary",
+      "level": 2,
+      "prompt": "What is the opposite of 'brave'?",
+      "choices": [
+        "fearful",
+        "strong",
+        "kind",
+        "fast"
+      ],
+      "answer": 0,
+      "hint": "Think of how someone feels when they are scared.",
+      "reward": 1,
+      "tags": [
+        "antonym"
+      ],
+      "topic": "word-study"
+    },
+    {
+      "id": "en-vocab-ws-11",
+      "lang": "en",
+      "category": "vocabulary",
+      "skill": "vocabulary",
+      "level": 3,
+      "prompt": "What is the opposite of 'generous'?",
+      "choices": [
+        "selfish",
+        "kind",
+        "friendly",
+        "giving"
+      ],
+      "answer": 0,
+      "hint": "Think of someone who never shares.",
+      "reward": 2,
+      "tags": [
+        "antonym"
+      ],
+      "topic": "word-study"
+    },
+    {
+      "id": "en-vocab-ws-12",
+      "lang": "en",
+      "category": "vocabulary",
+      "skill": "vocabulary",
+      "level": 3,
+      "prompt": "What is the opposite of 'victory'?",
+      "choices": [
+        "defeat",
+        "prize",
+        "race",
+        "team"
+      ],
+      "answer": 0,
+      "hint": "Think of what happens to the team that loses.",
+      "reward": 2,
+      "tags": [
+        "antonym"
+      ],
+      "topic": "word-study"
+    },
+    {
+      "id": "en-vocab-ws-13",
+      "lang": "en",
+      "category": "vocabulary",
+      "skill": "vocabulary",
+      "level": 3,
+      "prompt": "What is the opposite of 'smooth'?",
+      "choices": [
+        "rough",
+        "soft",
+        "flat",
+        "clean"
+      ],
+      "answer": 0,
+      "hint": "Think of how sandpaper feels.",
+      "reward": 2,
+      "tags": [
+        "antonym"
+      ],
+      "topic": "word-study"
+    },
+    {
+      "id": "en-vocab-ws-14",
+      "lang": "en",
+      "category": "vocabulary",
+      "skill": "vocabulary",
+      "level": 3,
+      "prompt": "What is the opposite of 'fresh' (as in fresh bread)?",
+      "choices": [
+        "stale",
+        "warm",
+        "tasty",
+        "white"
+      ],
+      "answer": 0,
+      "hint": "Think of bread that was baked a week ago.",
+      "reward": 2,
+      "tags": [
+        "antonym"
+      ],
+      "topic": "word-study"
+    },
+    {
+      "id": "en-vocab-ws-15",
+      "lang": "en",
+      "category": "vocabulary",
+      "skill": "vocabulary",
+      "level": 3,
+      "prompt": "What is the opposite of 'expand'?",
+      "choices": [
+        "shrink",
+        "grow",
+        "open",
+        "fill"
+      ],
+      "answer": 0,
+      "hint": "Think of what a balloon does when the air comes out.",
+      "reward": 2,
+      "tags": [
+        "antonym"
+      ],
+      "topic": "word-study"
+    },
+    {
+      "id": "en-vocab-ws-16",
+      "lang": "en",
+      "category": "vocabulary",
+      "skill": "vocabulary",
+      "level": 2,
+      "prompt": "What is the opposite of 'early'?",
+      "choices": [
+        "late",
+        "soon",
+        "first",
+        "quick"
+      ],
+      "answer": 0,
+      "hint": "Think of arriving after the lesson has started.",
+      "reward": 1,
+      "tags": [
+        "antonym"
+      ],
+      "topic": "word-study"
+    },
+    {
+      "id": "en-vocab-ws-17",
+      "lang": "en",
+      "category": "vocabulary",
+      "skill": "vocabulary",
+      "level": 2,
+      "prompt": "In the word 'unhappy', what does 'un-' mean?",
+      "choices": [
+        "not",
+        "again",
+        "before",
+        "very"
+      ],
+      "answer": 0,
+      "hint": "Unhappy is the opposite of happy.",
+      "reward": 1,
+      "tags": [
+        "prefix"
+      ],
+      "topic": "word-study"
+    },
+    {
+      "id": "en-vocab-ws-18",
+      "lang": "en",
+      "category": "vocabulary",
+      "skill": "vocabulary",
+      "level": 2,
+      "prompt": "In the word 'redo', what does 're-' mean?",
+      "choices": [
+        "again",
+        "never",
+        "under",
+        "badly"
+      ],
+      "answer": 0,
+      "hint": "If you redo your homework, you do it a second time.",
+      "reward": 1,
+      "tags": [
+        "prefix"
+      ],
+      "topic": "word-study"
+    },
+    {
+      "id": "en-vocab-ws-19",
+      "lang": "en",
+      "category": "vocabulary",
+      "skill": "vocabulary",
+      "level": 3,
+      "prompt": "In the word 'prehistoric', what does 'pre-' mean?",
+      "choices": [
+        "before",
+        "after",
+        "under",
+        "between"
+      ],
+      "answer": 0,
+      "hint": "Prehistoric animals lived a long time ago, before people wrote history.",
+      "reward": 2,
+      "tags": [
+        "prefix"
+      ],
+      "topic": "word-study"
+    },
+    {
+      "id": "en-vocab-ws-20",
+      "lang": "en",
+      "category": "vocabulary",
+      "skill": "vocabulary",
+      "level": 3,
+      "prompt": "In the word 'disagree', what does 'dis-' mean?",
+      "choices": [
+        "not",
+        "very",
+        "again",
+        "with"
+      ],
+      "answer": 0,
+      "hint": "If you disagree, you do not think the same.",
+      "reward": 2,
+      "tags": [
+        "prefix"
+      ],
+      "topic": "word-study"
+    },
+    {
+      "id": "en-vocab-ws-21",
+      "lang": "en",
+      "category": "vocabulary",
+      "skill": "vocabulary",
+      "level": 3,
+      "prompt": "In the word 'misplace', what does 'mis-' mean?",
+      "choices": [
+        "wrongly",
+        "happily",
+        "again",
+        "under"
+      ],
+      "answer": 0,
+      "hint": "If you misplace your keys, you put them in the wrong place.",
+      "reward": 2,
+      "tags": [
+        "prefix"
+      ],
+      "topic": "word-study"
+    },
+    {
+      "id": "en-vocab-ws-22",
+      "lang": "en",
+      "category": "vocabulary",
+      "skill": "vocabulary",
+      "level": 2,
+      "prompt": "In the word 'helpful', what does '-ful' mean?",
+      "choices": [
+        "full of",
+        "without",
+        "a person who",
+        "in a way"
+      ],
+      "answer": 0,
+      "hint": "A helpful person is full of help.",
+      "reward": 1,
+      "tags": [
+        "suffix"
+      ],
+      "topic": "word-study"
+    },
+    {
+      "id": "en-vocab-ws-23",
+      "lang": "en",
+      "category": "vocabulary",
+      "skill": "vocabulary",
+      "level": 2,
+      "prompt": "In the word 'fearless', what does '-less' mean?",
+      "choices": [
+        "without",
+        "full of",
+        "a person who",
+        "again"
+      ],
+      "answer": 0,
+      "hint": "A fearless person has no fear at all.",
+      "reward": 1,
+      "tags": [
+        "suffix"
+      ],
+      "topic": "word-study"
+    },
+    {
+      "id": "en-vocab-ws-24",
+      "lang": "en",
+      "category": "vocabulary",
+      "skill": "vocabulary",
+      "level": 3,
+      "prompt": "In the word 'teacher', what does '-er' mean?",
+      "choices": [
+        "a person who does something",
+        "without something",
+        "in a way",
+        "full of something"
+      ],
+      "answer": 0,
+      "hint": "A teacher is a person who teaches.",
+      "reward": 2,
+      "tags": [
+        "suffix"
+      ],
+      "topic": "word-study"
+    },
+    {
+      "id": "en-vocab-ws-25",
+      "lang": "en",
+      "category": "vocabulary",
+      "skill": "vocabulary",
+      "level": 3,
+      "prompt": "In the word 'slowly', what does '-ly' mean?",
+      "choices": [
+        "in a slow way",
+        "full of slowness",
+        "a person who is slow",
+        "without slowness"
+      ],
+      "answer": 0,
+      "hint": "If you walk slowly, you walk in a slow way.",
+      "reward": 2,
+      "tags": [
+        "suffix"
+      ],
+      "topic": "word-study"
+    },
+    {
+      "id": "en-vocab-ws-26",
+      "lang": "en",
+      "category": "vocabulary",
+      "skill": "vocabulary",
+      "level": 3,
+      "prompt": "The root 'port' in the word 'transport' means...",
+      "choices": [
+        "carry",
+        "say",
+        "write",
+        "watch"
+      ],
+      "answer": 0,
+      "hint": "A transport carries people or things from one place to another.",
+      "reward": 2,
+      "tags": [
+        "root"
+      ],
+      "topic": "word-study"
+    },
+    {
+      "id": "en-vocab-ws-27",
+      "lang": "en",
+      "category": "vocabulary",
+      "skill": "vocabulary",
+      "level": 3,
+      "prompt": "The root 'dict' in the word 'predict' means...",
+      "choices": [
+        "say",
+        "carry",
+        "live",
+        "build"
+      ],
+      "answer": 0,
+      "hint": "When you predict something, you say what will happen before it happens.",
+      "reward": 2,
+      "tags": [
+        "root"
+      ],
+      "topic": "word-study"
+    },
+    {
+      "id": "en-vocab-ws-28",
+      "lang": "en",
+      "category": "vocabulary",
+      "skill": "vocabulary",
+      "level": 2,
+      "prompt": "The root 'bio' in the word 'biology' means...",
+      "choices": [
+        "life",
+        "water",
+        "light",
+        "rock"
+      ],
+      "answer": 0,
+      "hint": "Biology is the study of living things.",
+      "reward": 1,
+      "tags": [
+        "root"
+      ],
+      "topic": "word-study"
+    },
+    {
+      "id": "en-vocab-ws-29",
+      "lang": "en",
+      "category": "vocabulary",
+      "skill": "vocabulary",
+      "level": 3,
+      "prompt": "Which sentence uses 'bark' to mean the sound a dog makes?",
+      "choices": [
+        "The dog's loud bark woke the baby.",
+        "The bark of the tree was rough and brown.",
+        "We sat under the tree's bark.",
+        "The bark fell off the old tree."
+      ],
+      "answer": 0,
+      "hint": "Think about which sentence has a dog in it.",
+      "reward": 2,
+      "tags": [
+        "multiple-meaning"
+      ],
+      "topic": "word-study"
+    },
+    {
+      "id": "en-vocab-ws-30",
+      "lang": "en",
+      "category": "vocabulary",
+      "skill": "vocabulary",
+      "level": 2,
+      "prompt": "Which sentence uses 'bat' to mean the animal?",
+      "choices": [
+        "A bat flew out of the cave at night.",
+        "She held the bat and hit the ball.",
+        "He bought a new baseball bat.",
+        "The bat was made of wood."
+      ],
+      "answer": 0,
+      "hint": "Think about which sentence talks about an animal that flies.",
+      "reward": 1,
+      "tags": [
+        "multiple-meaning"
+      ],
+      "topic": "word-study"
     }
   ],
   "reading": [
@@ -3780,6 +4410,446 @@
       "reward": 2,
       "tags": [
         "island"
+      ]
+    },
+    {
+      "id": "en-read-info-01",
+      "lang": "en",
+      "category": "reading",
+      "skill": "reading",
+      "level": 3,
+      "passage": "Honeybees are small insects that live and work together in a hive. A hive is home to thousands of bees, and every bee has a job to do. The queen bee is the largest bee in the hive. Her job is to lay eggs. The worker bees are female bees that do almost all the other work. They clean the hive, look after the young bees, and fly out to find food. Worker bees visit flowers to collect a sweet liquid called nectar. They carry the nectar back to the hive in a special stomach. Inside the hive, the nectar is turned into honey, which the bees eat in winter when there are no flowers. Bees also help plants. As a bee moves from flower to flower, tiny grains called pollen stick to its body. The pollen helps the flowers make seeds. This is called pollination. Without bees, many of the fruits and vegetables we eat would not grow. When a bee finds a good patch of flowers, it dances to tell the other bees where to go. The dance shows the direction and the distance. Honeybees are gentle insects. They only sting if they feel their hive is in danger.",
+      "question": "What is this passage mostly about?",
+      "choices": [
+        "How honeybees live and work together",
+        "How to keep bees as pets",
+        "Why bees sting people",
+        "The history of honey"
+      ],
+      "answer": 0,
+      "hint": "Think about what most of the sentences describe.",
+      "reward": 2,
+      "tags": [
+        "informational",
+        "animals"
+      ]
+    },
+    {
+      "id": "en-read-info-02",
+      "lang": "en",
+      "category": "reading",
+      "skill": "reading",
+      "level": 3,
+      "passage": "Deep under the ground, rocks are so hot that some of them melt. The melted rock is called magma. Magma is lighter than the solid rock around it, so it slowly pushes upward. Sometimes it collects in a pocket under the Earth's surface called a magma chamber. As more magma arrives, the pressure inside the chamber grows. The pressure keeps building until the rock above can no longer hold it back. Then the volcano erupts. Hot magma rushes up through a crack in the ground and pours out as lava. Lava is so hot that it glows red and orange. As lava flows, it burns everything in its path, but it also cools and hardens into new rock. Some eruptions are gentle, and the lava flows slowly like thick syrup. Others are explosive. In an explosive eruption, gas trapped in the magma bursts out with great force, throwing ash and rocks high into the sky. The ash can travel for miles and block out the Sun. Over many years, the lava that hardens around a volcano can build a tall mountain. Some islands, such as Hawaii, were made entirely by volcanoes.",
+      "question": "What causes a volcano to erupt?",
+      "choices": [
+        "Pressure from melted rock building up underground",
+        "Rain filling the top of the mountain",
+        "The wind blowing the mountain apart",
+        "The Sun heating the rocks on the surface"
+      ],
+      "answer": 0,
+      "hint": "Look for the part about the magma chamber and what happens as more magma arrives.",
+      "reward": 2,
+      "tags": [
+        "informational",
+        "nature"
+      ]
+    },
+    {
+      "id": "en-read-info-03",
+      "lang": "en",
+      "category": "reading",
+      "skill": "reading",
+      "level": 3,
+      "passage": "Water is always moving around our planet in a journey called the water cycle. The journey begins when the Sun warms water in the sea, in lakes, and in rivers. The warm water turns into an invisible gas called water vapour, which rises into the sky. This is called evaporation. Plants also give off water vapour from their leaves. As the vapour rises higher, the air gets colder. The vapour cools and changes back into tiny drops of water. The drops gather together to form clouds. This is called condensation. The drops in a cloud join together and grow heavier. When they become too heavy to float, they fall back to Earth as rain or snow. This is called precipitation. Some of the rain falls into the sea or into lakes. Some soaks into the ground, where it is stored underground. Some flows in streams and rivers back to the sea. Then the Sun warms the water again, and the whole journey starts over. The water you drink today may have been in the sea, in a cloud, or even inside a dinosaur long ago.",
+      "question": "What happens right after water vapour cools in the sky?",
+      "choices": [
+        "It forms clouds",
+        "It falls as rain at once",
+        "It turns back into sea water",
+        "It disappears forever"
+      ],
+      "answer": 0,
+      "hint": "Find the step called condensation and see what it makes.",
+      "reward": 2,
+      "tags": [
+        "informational",
+        "weather"
+      ]
+    },
+    {
+      "id": "en-read-info-04",
+      "lang": "en",
+      "category": "reading",
+      "skill": "reading",
+      "level": 3,
+      "passage": "The Moon is Earth's closest neighbour in space. It is a ball of rock about a quarter the size of Earth, and it travels around our planet once every 27 days. The Moon does not make its own light. We see it because it reflects light from the Sun, just like a mirror reflects light from a lamp. As the Moon travels around Earth, the amount of sunlight we can see changes. That is why the Moon seems to change shape during the month. Sometimes it looks like a full circle, sometimes like a thin crescent, and sometimes we cannot see it at all. These changing shapes are called phases. The Moon has no air and no water, so nothing can live there. Its surface is covered with grey dust and round holes called craters. The craters were made long ago when space rocks crashed into the Moon. In 1969, astronauts from the United States landed on the Moon for the first time. They walked on its dusty surface and brought rocks back to Earth to study.",
+      "question": "How long does the Moon take to travel around Earth?",
+      "choices": [
+        "About 27 days",
+        "About 7 days",
+        "About one year",
+        "About one day"
+      ],
+      "answer": 0,
+      "hint": "Look for a number of days near the start of the passage.",
+      "reward": 2,
+      "tags": [
+        "informational",
+        "space"
+      ]
+    },
+    {
+      "id": "en-read-info-05",
+      "lang": "en",
+      "category": "reading",
+      "skill": "reading",
+      "level": 2,
+      "passage": "Bread is one of the oldest foods in the world. People have been making it for thousands of years. It starts on a farm, where wheat grows in golden fields. When the wheat is ripe, farmers harvest it and take the grains to a mill. At the mill, machines grind the grains into a fine powder called flour. The flour is then mixed with water, a little salt, and yeast. Yeast is a tiny living thing that makes the dough rise. The baker kneads the soft dough, pushing and folding it again and again. Then the dough is left in a warm place to rest. As it rests, the yeast makes gas, and the dough grows bigger and lighter. Next, the baker shapes the dough into a loaf and puts it in a hot oven. In the oven, the loaf turns golden brown and fills the kitchen with a warm smell. When the bread has cooled, it is ready to eat.",
+      "question": "What is the last step in making bread?",
+      "choices": [
+        "Baking the loaf in a hot oven",
+        "Grinding the wheat into flour",
+        "Kneading the dough",
+        "Leaving the dough to rise"
+      ],
+      "answer": 0,
+      "hint": "Follow the steps in order and find the one that happens at the very end.",
+      "reward": 1,
+      "tags": [
+        "informational",
+        "food"
+      ]
+    },
+    {
+      "id": "en-read-info-06",
+      "lang": "en",
+      "category": "reading",
+      "skill": "reading",
+      "level": 2,
+      "passage": "Most places on Earth have four seasons: spring, summer, autumn, and winter. The seasons happen because Earth is tilted as it travels around the Sun. When the top half of Earth leans toward the Sun, it gets more light and heat, and it is summer there. At the same time, the bottom half leans away from the Sun, so it is winter there. Six months later, Earth is on the other side of the Sun, and the seasons swap around. Spring is the season when plants begin to grow again. Trees grow new leaves, and flowers open. Baby animals are born. Summer is the warmest season. The days are long, and the Sun is high in the sky. In autumn, the days get shorter and cooler. Leaves turn red, orange, and gold before they fall from the trees. Winter is the coldest season. In many places it snows, and some animals sleep through the cold months. Then spring comes again, and the year starts over.",
+      "question": "What is this passage mostly about?",
+      "choices": [
+        "Why Earth has four seasons and what each one is like",
+        "How to grow plants in a garden",
+        "Why it snows in winter",
+        "The best season for holidays"
+      ],
+      "answer": 0,
+      "hint": "Think about what the first sentences explain and what the rest describes.",
+      "reward": 1,
+      "tags": [
+        "informational",
+        "nature"
+      ]
+    },
+    {
+      "id": "en-read-info-07",
+      "lang": "en",
+      "category": "reading",
+      "skill": "reading",
+      "level": 3,
+      "passage": "A magnet is an object that can pull some kinds of metal toward it. Not all metals are magnetic. A magnet will pull iron, nickel, and cobalt, but it will not pull copper, gold, or aluminium. Every magnet has two ends called poles. One end is the north pole, and the other is the south pole. If you hold the north pole of one magnet near the south pole of another, they pull together with a strong force. But if you hold two north poles together, or two south poles together, they push each other away. This pushing force is called repulsion. Magnets are useful in many ways. A compass has a tiny magnet inside it. The magnet lines up with Earth's magnetic field, so the needle always points north. That is how sailors and walkers have found their way for hundreds of years. Magnets also hold notes on a fridge, close cupboard doors, and help trains float above their tracks. If you cut a magnet in half, each piece becomes a new magnet with its own north and south poles.",
+      "question": "What happens when you hold the north poles of two magnets together?",
+      "choices": [
+        "They push each other away",
+        "They pull together",
+        "They both lose their magnetism",
+        "They become twice as strong"
+      ],
+      "answer": 0,
+      "hint": "Look for the part about two poles that are the same.",
+      "reward": 2,
+      "tags": [
+        "informational",
+        "science"
+      ]
+    },
+    {
+      "id": "en-read-info-08",
+      "lang": "en",
+      "category": "reading",
+      "skill": "reading",
+      "level": 3,
+      "passage": "Your heart is a muscle about the size of your fist. It sits in the middle of your chest and works all day and all night without ever stopping. Your heart is a pump. Every time it beats, it pushes blood around your body through tubes called blood vessels. Blood carries oxygen and food to every part of you, from your brain to your toes. It also carries away waste that your body does not need. Your heart beats about 100,000 times every day. That is more than 35 million times each year. You can feel your heartbeat by pressing two fingers on your wrist or on your neck. When you run or play, your muscles need more oxygen, so your heart beats faster. When you sleep, your heart slows down. The heart has four rooms inside it, called chambers. Blood flows through the chambers in a set order, and tiny doors called valves stop it from flowing backwards. Keeping your heart healthy is simple: move your body every day, eat plenty of fruit and vegetables, and get enough sleep.",
+      "question": "About how many times does your heart beat each day?",
+      "choices": [
+        "About 100,000 times",
+        "About 1,000 times",
+        "About 10 times",
+        "About 1 million times"
+      ],
+      "answer": 0,
+      "hint": "Look for a large number in the middle of the passage.",
+      "reward": 2,
+      "tags": [
+        "informational",
+        "body"
+      ]
+    },
+    {
+      "id": "en-read-info-09",
+      "lang": "en",
+      "category": "reading",
+      "skill": "reading",
+      "level": 3,
+      "passage": "Penguins are birds, but they cannot fly. Instead, they are wonderful swimmers. Their wings have become flat flippers that help them steer through icy water, and they can swim faster than most fish. Penguins live in the Southern Hemisphere, which is the bottom half of the world. The largest penguins, emperor penguins, live in Antarctica, the coldest place on Earth. There, the temperature can fall to 60 degrees below freezing. To stay warm, penguins huddle together in big groups. They take turns standing on the cold outside of the huddle and in the warm middle. Penguins eat fish, squid, and tiny sea creatures called krill. They catch their food in the sea and swallow it whole. Emperor penguin fathers look after the eggs. The father holds the egg on top of his feet and covers it with a warm flap of skin. He does not eat for two whole months while he waits for the chick to hatch. Penguins may look clumsy on land, but in the water they are fast and graceful.",
+      "question": "What is this passage mostly about?",
+      "choices": [
+        "How penguins live in cold places",
+        "How penguins learn to fly",
+        "Why penguins eat fish",
+        "How to visit Antarctica"
+      ],
+      "answer": 0,
+      "hint": "Think about what most of the sentences tell you about penguins.",
+      "reward": 2,
+      "tags": [
+        "informational",
+        "animals"
+      ]
+    },
+    {
+      "id": "en-read-info-10",
+      "lang": "en",
+      "category": "reading",
+      "skill": "reading",
+      "level": 2,
+      "passage": "Plants cannot walk to a shop to buy food. They have to make their own. Plants make food using sunlight, water, and air. This is called photosynthesis. A plant's leaves catch sunlight. Tiny holes in the leaves take in a gas from the air called carbon dioxide. At the same time, the plant's roots suck up water from the soil. Inside the leaf, the sunlight gives the plant the power to join the water and the gas together. The plant turns them into a sweet food called sugar. The sugar gives the plant the energy it needs to grow new leaves, stems, and flowers. Photosynthesis also makes a gas called oxygen. The plant lets the extra oxygen out into the air. That is the very oxygen we breathe. Without plants, there would be no oxygen for animals and people to breathe. This is one reason why forests and plants are so important for life on Earth.",
+      "question": "What would happen to a plant kept in a dark cupboard with no light?",
+      "choices": [
+        "It could not make food and would stop growing",
+        "It would make more food than usual",
+        "It would grow faster",
+        "It would change colour to blue"
+      ],
+      "answer": 0,
+      "hint": "Think about what the plant needs from the Sun to make its food.",
+      "reward": 1,
+      "tags": [
+        "informational",
+        "nature"
+      ]
+    },
+    {
+      "id": "en-read-info-11",
+      "lang": "en",
+      "category": "reading",
+      "skill": "reading",
+      "level": 3,
+      "passage": "The Sun is a star, just like the stars you see at night. It looks bigger and brighter than other stars only because it is much closer to us. The Sun is about 150 million kilometres from Earth. Its light takes about eight minutes to reach us. The Sun is a huge ball of hot gas. Its surface is about 5,500 degrees Celsius, which is far hotter than any oven on Earth. Deep inside, it is millions of degrees hotter. The Sun gives Earth heat and light. Without it, our planet would be cold and dark, and nothing could live here. Plants use sunlight to make food. Animals eat the plants, and people eat both plants and animals, so almost all life on Earth depends on the Sun. The Sun also powers the weather. It warms the seas, and the warm water rises into the sky to form clouds and rain. Long ago, people used the Sun to tell the time. A stick in the ground cast a shadow, and the shadow moved as the Sun crossed the sky.",
+      "question": "In this passage, the word 'surface' means...",
+      "choices": [
+        "The outside part of something",
+        "The very middle of something",
+        "A deep hole",
+        "A cold, dark place"
+      ],
+      "answer": 0,
+      "hint": "Look at the sentence about how hot the outside of the Sun is.",
+      "reward": 2,
+      "tags": [
+        "informational",
+        "space"
+      ]
+    },
+    {
+      "id": "en-read-info-12",
+      "lang": "en",
+      "category": "reading",
+      "skill": "reading",
+      "level": 2,
+      "passage": "You have two sets of teeth in your life. The first set is your baby teeth. Children have 20 baby teeth, and they start to fall out at about six years old. The second set is your adult teeth. Grown-ups have 32 teeth if they still have their wisdom teeth. The hard white part of a tooth is called enamel. Enamel is the hardest material in your whole body, even harder than bone. But enamel can be damaged by germs. When you eat sweet food, germs in your mouth make a sticky acid. The acid can make tiny holes in your teeth called cavities. Brushing your teeth twice a day with fluoride toothpaste cleans away the germs and the acid. It is also important to visit the dentist, who can spot small problems before they grow big. Dentists often say that you should brush for two minutes, which is about as long as singing a song. If you look after your teeth, they can last your whole life.",
+      "question": "Why did the author write this passage?",
+      "choices": [
+        "To teach readers how teeth work and how to look after them",
+        "To tell a story about a dentist",
+        "To sell toothpaste",
+        "To explain how to cook sweet food"
+      ],
+      "answer": 0,
+      "hint": "Think about what the author wants you to know or do after reading.",
+      "reward": 1,
+      "tags": [
+        "informational",
+        "body"
+      ]
+    },
+    {
+      "id": "en-read-info-13",
+      "lang": "en",
+      "category": "reading",
+      "skill": "reading",
+      "level": 3,
+      "passage": "Trains have been carrying people and goods for almost 200 years. The first trains were pulled by steam engines. A fire heated water to make steam, and the steam pushed the wheels around. Steam trains were noisy and smoky, but they changed the world. People could travel much faster than before, and heavy goods could be moved across whole countries. Later, diesel engines took over. Diesel trains burn fuel to make power, and they are cleaner and faster than steam trains. Today, many trains run on electricity. Electric trains pick up power from wires above the track or from a rail below it. They are quiet, fast, and do not fill the air with smoke. The fastest trains in the world are in Japan and China. Some travel at more than 300 kilometres per hour. The newest trains, called maglev trains, do not even touch the track. Powerful magnets lift them a few centimetres into the air, so they float along with almost no friction. Freight trains carry things we use every day, such as food, clothes, and building materials.",
+      "question": "What do maglev trains use to float above the track?",
+      "choices": [
+        "Powerful magnets",
+        "Steam",
+        "Wings",
+        "Rubber wheels"
+      ],
+      "answer": 0,
+      "hint": "Look for the sentence about the newest trains near the end.",
+      "reward": 2,
+      "tags": [
+        "informational",
+        "transport"
+      ]
+    },
+    {
+      "id": "en-read-info-14",
+      "lang": "en",
+      "category": "reading",
+      "skill": "reading",
+      "level": 3,
+      "passage": "Earthquakes are sudden shakes of the ground. They happen because the Earth's outer shell is not one solid piece. It is broken into huge slabs of rock called plates. The plates are always moving very slowly, only a few centimetres each year. Most of the time, the plates slide past each other smoothly. But sometimes their rough edges catch and get stuck. Pressure builds up over many years. When the pressure becomes too great, the plates suddenly slip, and the ground shakes. The place deep underground where the slip starts is called the focus. The place on the surface above it is called the epicentre. The shaking is strongest near the epicentre and weaker further away. Small earthquakes happen every day and most people never feel them. Large earthquakes are rare, but they can knock down buildings and crack roads. Scientists use machines called seismometers to measure earthquakes. The machines record the shaking, and scientists use the records to learn where earthquakes are likely to happen next.",
+      "question": "What is this passage mostly about?",
+      "choices": [
+        "What causes earthquakes and how they work",
+        "How to build a house",
+        "The history of measuring tools",
+        "Why the ground is cold"
+      ],
+      "answer": 0,
+      "hint": "Think about what the passage explains from start to finish.",
+      "reward": 2,
+      "tags": [
+        "informational",
+        "nature"
+      ]
+    },
+    {
+      "id": "en-read-info-15",
+      "lang": "en",
+      "category": "reading",
+      "skill": "reading",
+      "level": 3,
+      "passage": "Beavers are the builders of the animal world. They are large rodents with flat tails, strong teeth, and webbed back feet for swimming. A beaver's front teeth never stop growing. They grow all through the beaver's life, but chewing wood wears them down, so they stay the right length. Beavers use sticks, mud, and stones to build dams across streams. A dam blocks the water and makes a deep pond. The beaver builds its home, called a lodge, in the middle of the pond. The lodge is made of sticks and mud, and its entrance is underwater. This keeps the beaver safe from foxes and wolves. The pond that a beaver makes also helps many other animals. Fish, frogs, and ducks live in the still water. Birds nest in the trees that grow at the edge of the pond. Even when a beaver leaves, the pond it made can stay for years. Beavers are mostly active at night. They can stay underwater for up to 15 minutes while they work.",
+      "question": "What evidence shows that a beaver's dam helps other animals?",
+      "choices": [
+        "Fish, frogs, and ducks live in the pond the dam makes",
+        "Beavers build their lodge in the middle of the pond",
+        "A beaver's teeth never stop growing",
+        "Beavers can stay underwater for 15 minutes"
+      ],
+      "answer": 0,
+      "hint": "Look for the sentence that names other animals and where they live.",
+      "reward": 2,
+      "tags": [
+        "informational",
+        "animals"
+      ]
+    },
+    {
+      "id": "en-read-info-16",
+      "lang": "en",
+      "category": "reading",
+      "skill": "reading",
+      "level": 3,
+      "passage": "Every day, people throw away paper, glass, plastic, and metal. Much of this rubbish can be used again. This is called recycling. When you put a newspaper in a recycling bin, it is taken to a factory. There, the paper is mixed with water and made into a soft pulp. The pulp is cleaned, dried, and pressed into new paper. That new paper can become a book, a box, or another newspaper. Glass is melted in a hot oven and shaped into new bottles and jars. Old plastic bottles can be turned into new bottles, or even into warm fleeces and carpets. Recycling helps our planet in two ways. First, it means fewer trees are cut down and less oil is dug up to make new things. Second, it means less rubbish is buried in the ground. Some rubbish takes hundreds of years to rot away. If we all recycle, we use less of Earth's materials and keep our land cleaner. Recycling starts at home, with sorting your rubbish into the right bins.",
+      "question": "Why did the author write this passage?",
+      "choices": [
+        "To persuade readers to recycle and explain how it helps",
+        "To tell a funny story about a bottle",
+        "To explain how to make a newspaper",
+        "To describe what rubbish looks like"
+      ],
+      "answer": 0,
+      "hint": "Think about what the author wants you to do after reading this.",
+      "reward": 2,
+      "tags": [
+        "informational",
+        "science"
+      ]
+    },
+    {
+      "id": "en-read-info-17",
+      "lang": "en",
+      "category": "reading",
+      "skill": "reading",
+      "level": 2,
+      "passage": "You learn about the world through your five senses: sight, hearing, smell, taste, and touch. Each sense has a special part of your body. Your eyes see light and colour. Your ears hear sounds, from a whisper to a drum. Your nose smells flowers, food, and fresh rain. Your tongue tastes sweet, salty, sour, and bitter flavours. Your skin feels hot, cold, soft, and rough. Messages from your senses travel to your brain along tiny threads called nerves. Your brain puts the messages together to work out what is happening around you. Sometimes your senses work together. When you eat an apple, you see its red skin, feel its smooth surface, smell its fresh scent, hear its crunch, and taste its sweetness all at once. Some animals have senses that are stronger than ours. A dog can smell things that people cannot smell at all. A cat can see clearly in light that is too dim for us.",
+      "question": "Which of these sentences is a FACT?",
+      "choices": [
+        "Your tongue tastes sweet, salty, sour, and bitter flavours",
+        "Apples are the tastiest fruit in the world",
+        "The smell of fresh rain is the nicest smell",
+        "Dogs are the best animals"
+      ],
+      "answer": 0,
+      "hint": "A fact can be checked and is true for everyone; an opinion is what someone thinks or feels.",
+      "reward": 1,
+      "tags": [
+        "informational",
+        "body"
+      ]
+    },
+    {
+      "id": "en-read-info-18",
+      "lang": "en",
+      "category": "reading",
+      "skill": "reading",
+      "level": 2,
+      "passage": "A butterfly starts its life as a tiny egg on a leaf. The egg hatches into a caterpillar. The caterpillar eats leaves and grows bigger and bigger. After a few weeks, it forms a hard case called a chrysalis around itself. Inside the chrysalis, the caterpillar's body changes completely. When the case splits open, a butterfly comes out. This amazing change is called metamorphosis. A butterfly has four wings covered in tiny coloured scales. The scales give the wings their bright colours and patterns. Butterflies taste with their feet. They stand on a flower and taste it to check whether it is good to drink from. Butterflies drink nectar, a sweet liquid made by flowers. They use a long tube like a straw to reach the nectar. Butterflies are found all over the world except in the very coldest places. Some butterflies, like the monarch, fly thousands of kilometres to find warm weather in winter.",
+      "question": "Which of these sentences is an OPINION?",
+      "choices": [
+        "Butterflies are the most beautiful insects in the world",
+        "A butterfly starts its life as a tiny egg on a leaf",
+        "A caterpillar eats leaves and grows bigger",
+        "Butterflies drink nectar from flowers"
+      ],
+      "answer": 0,
+      "hint": "An opinion tells what someone thinks or feels; the other sentences can be checked as true.",
+      "reward": 1,
+      "tags": [
+        "informational",
+        "animals"
+      ]
+    },
+    {
+      "id": "en-read-info-19",
+      "lang": "en",
+      "category": "reading",
+      "skill": "reading",
+      "level": 3,
+      "passage": "A lever is a simple machine that helps people lift heavy things. You have probably used a lever without knowing it. A seesaw is a lever. So is a crowbar, and so are the handles on a pair of scissors. A lever is a bar that rests on a fixed point called a fulcrum. When you push down on one end of the bar, the other end goes up and can lift a heavy load. The fulcrum is the point where the lever turns. If the fulcrum is close to the heavy load, it is easier to lift. That is why a long crowbar can lift a heavy rock that you could never lift with your bare hands. People have used levers for thousands of years. Long ago, builders used levers to move the huge stones of ancient buildings. Today, levers are found in wheelbarrows, bottle openers, and even in your own body. Your arm is a lever, and your elbow is the fulcrum it turns on.",
+      "question": "In this passage, the word 'fulcrum' means...",
+      "choices": [
+        "The fixed point a lever turns on",
+        "The heavy thing being lifted",
+        "The long bar itself",
+        "A kind of wheel"
+      ],
+      "answer": 0,
+      "hint": "Look at the sentences that explain what a fulcrum is and where it sits.",
+      "reward": 2,
+      "tags": [
+        "informational",
+        "science"
+      ]
+    },
+    {
+      "id": "en-read-info-20",
+      "lang": "en",
+      "category": "reading",
+      "skill": "reading",
+      "level": 3,
+      "passage": "Rainforests are hot, wet forests that grow near the equator, the imaginary line around the middle of Earth. It rains almost every day in a rainforest, and the air feels warm and damp. Rainforests cover only a small part of Earth's land, but they are home to more than half of all the animals and plants in the world. A rainforest has four layers, like the floors of a building. The top layer is called the emergent layer. A few very tall trees poke up above the rest. Below them is the canopy, a thick roof of leaves and branches. Most rainforest animals live in the canopy, including monkeys, parrots, and tree frogs. The next layer down is the understory, where smaller trees and bushes grow in the shade. The bottom layer is the forest floor. It is dark and quiet, because the canopy blocks most of the sunlight. Fallen leaves rot quickly on the forest floor, and the nutrients go back into the soil to feed new plants. Rainforests are important because their trees take in carbon dioxide and give out oxygen, the gas we breathe.",
+      "question": "Where do most rainforest animals live?",
+      "choices": [
+        "In the canopy",
+        "On the dark forest floor",
+        "In the emergent layer",
+        "Underground"
+      ],
+      "answer": 0,
+      "hint": "Look for the layer that is described as a thick roof of leaves.",
+      "reward": 2,
+      "tags": [
+        "informational",
+        "nature"
       ]
     }
   ],
@@ -6186,5 +7256,4 @@
       }
     }
   }
-
 }

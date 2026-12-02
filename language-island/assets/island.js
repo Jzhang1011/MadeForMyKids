@@ -863,7 +863,7 @@
     });
     document.getElementById("modal-close").addEventListener("click", closeModal);
   }
-  var TOPIC_LABELS = { body: "🧍 Body", verbs: "🏃 Verbs", grocery: "🛒 Food & grocery", animals: "🐶 Animals", home: "🏠 Home", school: "🎒 School", nature: "🌳 Nature", clothes: "👕 Clothes" };
+  var TOPIC_LABELS = { body: "🧍 Body", verbs: "🏃 Verbs", grocery: "🛒 Food & grocery", animals: "🐶 Animals", home: "🏠 Home", school: "🎒 School", nature: "🌳 Nature", clothes: "👕 Clothes", "word-study": "🔤 Word Study" };
   function showTopicPicker(wagered) {
     var counts = {};
     (cards.vocab || []).forEach(function (c) { if (c.topic) counts[c.topic] = (counts[c.topic] || 0) + 1; });
