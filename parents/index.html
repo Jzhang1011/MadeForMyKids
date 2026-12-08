@@ -20,6 +20,18 @@
     .stub-links a:hover { background: var(--mfk-coral-muted); }
     .stub-links a:focus-visible { outline: 3px solid var(--mfk-coral); outline-offset: 2px; }
     .note { margin-top: 1.25rem; color: var(--mfk-slate-soft); max-width: 36rem; }
+    .parent-guides { margin-top: 2rem; }
+    .guide-list { list-style: none; margin: 0; padding: 0; display: grid; gap: 0.9rem; }
+    .guide-list a {
+      display: flex; flex-direction: column; gap: 0.3rem;
+      background: rgba(255, 255, 255, 0.9); border: 1px solid var(--mfk-border-warm);
+      border-radius: var(--mfk-radius-lg); box-shadow: var(--mfk-shadow);
+      padding: 1.1rem 1.2rem; text-decoration: none; color: var(--mfk-slate);
+    }
+    .guide-list a:hover { border-color: var(--mfk-coral); }
+    .guide-list a:focus-visible { outline: 3px solid var(--mfk-coral); outline-offset: 2px; }
+    .guide-list strong { font-family: var(--mfk-font-display); font-weight: 600; font-size: 1.1rem; color: var(--mfk-coral-dark); }
+    .guide-list span { color: var(--mfk-slate-soft); }
   </style>
 </head>
 <body class="mfk-page">
@@ -31,6 +43,19 @@
       subtitle="Guides, progress tips, and how MadeForMyKids works for families — coming soon."
     ></mfk-page-hero>
     
+    <section class="parent-guides" aria-labelledby="parent-guides-h">
+      <p class="mfk-eyebrow">Parent guides</p>
+      <h2 id="parent-guides-h" class="mfk-section-title">Practical guides for home and family</h2>
+      <ul class="guide-list">
+        <li>
+          <a href="/parents/stuffed-animal-storage/">
+            <strong>Where to put all the stuffed animals: corner hammocks that actually work</strong>
+            <span>Why corner hammocks work, how to measure your corner and pick a size, and how to hang one safely.</span>
+          </a>
+        </li>
+      </ul>
+    </section>
+
     <p class="note">While this hub is under construction, try activities that are ready today:</p>
     <div class="stub-links">
       <a href="/typing.html">⌨️ Fox Typing Adventure</a>

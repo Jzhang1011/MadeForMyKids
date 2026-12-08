@@ -34,6 +34,7 @@
       resources: [
         { label: "Learning Guides", href: "/guides/" },
         { label: "Blog", href: "/blog/" },
+        { label: "Stuffed Animal Storage Guide", href: "/parents/stuffed-animal-storage/" },
       ],
       legal: [
         { label: "Privacy", href: "/privacy/" },
