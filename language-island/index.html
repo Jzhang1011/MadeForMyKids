@@ -33,7 +33,7 @@
 
     <section class="card" id="setup-card" style="display:none" aria-label="Game setup">
       <h2>Set up your island</h2>
-      <p>Parents: set each player's levels below. Levels are per skill, not per child — a strong reader can be Level 3 in reading and Level 1 in writing.</p>
+      <p>Parents: set each player's levels below. Levels are per skill, not per child — Level 1 is about Grade 3, Level 2 about Grade 4, and Level 3 about Grade 5. A strong reader can be Level 2 in reading and Level 1 in writing.</p>
       <div class="field-row">
         <div><label for="cfg-type">Who is playing?</label>
           <select id="cfg-type"><option value="multi" selected>Friends &amp; family (2–4 players)</option><option value="solo">Solo — me vs the computer</option></select></div>
@@ -75,7 +75,8 @@
       var COLORS = ["#e03131", "#1971c2", "#2f9e44", "#f08c00"];
       var NAMES = ["Alex", "Maya", "Leo", "Zoe"];
       function levelSelect(id, val) {
-        var opts = [1, 2, 3].map(function (n) { return '<option value="' + n + '"' + (n === val ? " selected" : "") + ">Level " + n + "</option>"; }).join("");
+        var grades = { 1: "Grade 3", 2: "Grade 4", 3: "Grade 5" };
+        var opts = [1, 2, 3].map(function (n) { return '<option value="' + n + '"' + (n === val ? " selected" : "") + ">Level " + n + " · " + grades[n] + "</option>"; }).join("");
         return '<select id="' + id + '">' + opts + "</select>";
       }
       function renderSetup() {
@@ -91,15 +92,15 @@
             '<label>Avatar</label><select id="p-avatar-' + i + '">' + AVATARS.map(function (a) { return '<option' + (a === AVATARS[i] ? " selected" : "") + ">" + a + "</option>"; }).join("") + "</select>" +
             '<label>Colour</label><select id="p-color-' + i + '">' + COLORS.map(function (c, ci) { return '<option value="' + c + '"' + (ci === i ? " selected" : "") + ">" + ["Red", "Blue", "Green", "Orange"][ci] + "</option>"; }).join("") + "</select>" +
             '<label>Levels — French</label><div class="level-grid">' +
-            '<span>Vocabulary</span>' + levelSelect("p-frvocab-" + i, 2) +
+            '<span>Vocabulary</span>' + levelSelect("p-frvocab-" + i, 1) +
             '<span>Conjugation</span>' + levelSelect("p-frconj-" + i, 1) +
             '<span>Reading</span>' + levelSelect("p-frread-" + i, 1) +
             '<span>Writing</span>' + levelSelect("p-frwrite-" + i, 1) + "</div>" +
             '<label>Levels — English</label><div class="level-grid">' +
-            '<span>Vocabulary</span>' + levelSelect("p-envocab-" + i, 3) +
-            '<span>Conjugation</span>' + levelSelect("p-enconj-" + i, 2) +
-            '<span>Reading</span>' + levelSelect("p-enread-" + i, 3) +
-            '<span>Writing</span>' + levelSelect("p-enwrite-" + i, 2) + "</div></div>";
+            '<span>Vocabulary</span>' + levelSelect("p-envocab-" + i, 1) +
+            '<span>Conjugation</span>' + levelSelect("p-enconj-" + i, 1) +
+            '<span>Reading</span>' + levelSelect("p-enread-" + i, 1) +
+            '<span>Writing</span>' + levelSelect("p-enwrite-" + i, 1) + "</div></div>";
         }
         document.getElementById("players-setup").innerHTML = html;
       }
@@ -149,6 +150,7 @@
           '<p>Three explorers arrive on an island. Roll dice to collect wood, brick, wool, grain and stone. Build roads and settlements to reach 10 victory points — and complete French and English challenges to earn Language Tokens that buy resources, quests, and bonus points.</p>' +
           '<p><strong>Settlements</strong> go on the dots where tiles meet. A settlement must not sit right next to another settlement, and new settlements must connect to your roads. <strong>Roads</strong> go on the lines between dots, connected to your settlements or roads.</p>' +
           '<p><strong>When can you play a challenge?</strong> After you roll the dice on your turn — as many times as you like, before you end it. The Language challenge button lights up once you have rolled and stays lit. Each challenge is five questions — finish all five to earn one Language Token (two in Language Adventure mode). Word Quest lets you pick a topic (body, verbs, food &amp; grocery, animals, home, school, nature, clothes, word study); Conjugation Corner practises verb forms.</p>' +
+          '<p><strong>Levels match school grades.</strong> Level 1 is about Grade 3, Level 2 about Grade 4, and Level 3 about Grade 5. Set each player\'s level per skill in setup — a strong reader can be Level 2 in reading and Level 1 in writing.</p>' +
           '<p><strong>Challenges are optional.</strong> Wrong answers never take resources away — you get a hint and a second try. Writing and speaking are checked by a parent or another player, not by a computer. If the question deck runs out, the run ends early and you still earn the token.</p>' +
           '<p><strong>High Stakes.</strong> Feeling brave? Before you start a challenge, switch on ⚡ High Stakes to stake 2 Language Tokens: get all five questions right on your first try and you win 5 tokens instead of 1 (6 in Language Adventure mode). One wrong answer — even if the hint helps you fix it — and the 2 staked tokens are gone, though you still finish all five questions. Stopping a wagered run early gives your 2 tokens back. Mystery Quest cannot be wagered.</p>' +
           '<p><strong>Development Cards.</strong> On your turn you can buy a Development Card for 1 grain + 1 wool + 1 stone. The deck has 20 cards: 🛡️ Guardian — take 1 resource from an opponent (play 3 to become the Island Protector, +2 VP) · ⭐ Island Legend — worth 1 victory point as soon as you buy it · 🛤️ Trail Blazer — place 2 free roads · 🌾 Harvest Festival — take any 2 resources from the bank · 🏪 Market Day — name a resource and take all of it from every other player. You can play at most one Development Card per turn, and never on the turn you buy it.</p>' +
