@@ -167,7 +167,7 @@
       turn: 0, phase: "setup", setupPlacements: 0, rolled: false, dice: [null, null],
       mode: null, log: ["Welcome, explorers! Place your first settlements."],
       usedCards: [], winner: null, createdAt: Date.now(),
-      devDeck: devDeckList(), protector: null, freeRoads: 0, turnCount: 0, devPlayedTurn: -1, challengeDone: false
+      devDeck: devDeckList(), protector: null, freeRoads: 0, turnCount: 0, devPlayedTurn: -1
     };
   }
   function cur() { return state.players[state.turn]; }
@@ -471,7 +471,6 @@
     state.turn = (state.turn + 1) % state.players.length;
     state.turnCount = (state.turnCount || 0) + 1;
     state.freeRoads = 0; // unplaced Trail Blazer roads expire at end of turn
-    state.challengeDone = false; // a new turn brings a fresh challenge
     state.rolled = false; state.dice = [null, null]; state.mode = null;
     log("➡️ " + cur().name + ", it is your turn — roll the dice!");
     save(); render();
@@ -789,18 +788,15 @@
     if (rollBtn) rollBtn.disabled = state.phase !== "play" || state.rolled || !!state.winner;
     ["btn-challenge", "btn-trade", "btn-build", "btn-tokens", "btn-dev", "btn-end"].forEach(function (id) {
       var b = document.getElementById(id);
-      if (b) b.disabled = state.phase !== "play" || !!state.winner || (id === "btn-challenge" && (!state.rolled || state.challengeDone)) || !!(cur() && cur().isAI);
+      if (b) b.disabled = state.phase !== "play" || !!state.winner || (id === "btn-challenge" && !state.rolled) || !!(cur() && cur().isAI);
     });
     if (rollBtn) rollBtn.disabled = rollBtn.disabled || !!(cur() && cur().isAI);
-    // The note under the Challenge button must say what is true right now:
-    // after a run it used to keep saying "roll the dice first", which was
-    // stale once the turn's challenge was done.
+    // The note under the Challenge button must say what is true right now.
     var noteEl = document.getElementById("challenge-note");
     if (noteEl) {
-      noteEl.textContent = state.winner ? "" : state.phase !== "play" ? "One challenge per turn: 5 questions earns 1 token. Finish it before you end your turn."
-        : !state.rolled ? "Roll the dice first — then this lights up. One challenge per turn: 5 questions earns 1 token."
-        : state.challengeDone ? "✅ Challenge done for this turn — one per turn. Come back next turn!"
-        : "One challenge per turn: 5 questions earns 1 token. Finish it before you end your turn.";
+      noteEl.textContent = state.winner ? "" : state.phase !== "play" ? "Take as many challenges as you like — each finished run of 5 questions earns 1 token."
+        : !state.rolled ? "Roll the dice first — then this lights up. Each finished run of 5 questions earns 1 token."
+        : "Take as many challenges as you like — each finished run of 5 questions earns 1 token.";
     }
     var logEl = document.getElementById("game-log");
     if (logEl) logEl.innerHTML = state.log.slice(0, 8).map(function (m) { return "<div>• " + esc(m) + "</div>"; }).join("");
@@ -819,14 +815,13 @@
 
   function showChallengeMenu() {
     if (!state.rolled) { toast("Roll the dice first!"); return; }
-    if (state.challengeDone) { toast("You already did your language challenge this turn — one per turn!"); return; }
     // High Stakes is an opt-in wager on the free run: stake 2 tokens,
     // all 5 right first try wins 5. It is offered only with 2+ tokens
     // and never applies to Mystery Quest (already bought with tokens).
     var wagerOn = false;
     var canWager = cur().tokens >= 2;
     openModal(
-      '<h2>Choose your adventure!</h2><p>One challenge per turn — five questions earns one token. Hints are always free.</p>' +
+      '<h2>Choose your adventure!</h2><p>Take as many challenges as you like — five questions earns one token. Hints are always free.</p>' +
       '<button class="btn" id="high-stakes-toggle">⚡ High Stakes: OFF</button>' +
       '<p class="hint-line" id="high-stakes-note">' + (canWager ? "Stake 2 tokens before you start: get all 5 right first try and win 5 tokens instead of 1. One wrong answer and the 2 staked tokens are gone." : "High Stakes: stake 2 tokens, get all 5 right first try, win 5! You need 2 tokens to stake — you have " + cur().tokens + " right now.") + '</p>' +
       '<div class="choice-grid">' +
@@ -879,13 +874,13 @@
       });
     });
   }
-  /* ---------- language challenges: one run per turn ----------
+  /* ---------- language challenges: as many runs as you like ----------
      A challenge is a run of 5 questions of one category; finishing the
      run earns exactly 1 Language Token (+1 in Language Adventure mode).
-     The once-per-turn opportunity (state.challengeDone) is only used up
-     when a run finishes — stopping early or skipping the menu leaves it
-     open. A Mystery Quest bought with 2 tokens is a separate, paid run
-     and does not use up the turn's challenge.
+     There is no per-turn limit — a player may start a new run right
+     after finishing one. Stopping a run early abandons it with no
+     penalty. A Mystery Quest bought with 2 tokens is a separate, paid
+     run.
      High Stakes: before a free run the player may stake 2 tokens —
      all 5 right first try wins 5 tokens (+1 in Adventure mode), any
      first-try wrong loses the stake (the run still finishes, for 0).
@@ -1043,7 +1038,6 @@
     var run = challengeRun;
     challengeRun = null;
     if (!run) return;
-    if (!run.bought) state.challengeDone = true;
     var bonus = state.config.gameMode === "adventure" ? 1 : 0;
     var total = 0;
     var body = "";
@@ -1303,7 +1297,6 @@
     if (!state.freeRoads) state.freeRoads = 0;
     if (state.turnCount === undefined) state.turnCount = 0;
     if (state.devPlayedTurn === undefined) state.devPlayedTurn = -1;
-    if (state.challengeDone === undefined) state.challengeDone = false;
     state.players.forEach(function (p) {
       if (!p.devHand) p.devHand = [];
       if (p.guardiansPlayed === undefined) p.guardiansPlayed = 0;
