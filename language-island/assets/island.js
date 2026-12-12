@@ -159,7 +159,7 @@
         name: p.name, avatar: p.avatar, color: p.color, levels: p.levels, isAI: !!p.isAI,
         resources: { wood: 1, brick: 1, wool: 1, grain: 1, stone: 0 },
         tokens: 0, vp: 0, tokenVP: 0, devHand: [], guardiansPlayed: 0,
-        stats: { attempted: 0, completed: 0, vocab: 0, reading: 0, writing: 0, speaking: 0, quests: 0, trades: 0, tokensEarned: 0, fr: 0, en: 0 }
+        stats: { attempted: 0, completed: 0, vocab: 0, reading: 0, quests: 0, trades: 0, tokensEarned: 0, fr: 0, en: 0 }
       };
     });
     return {
@@ -424,7 +424,7 @@
     return Math.random() < 0.5 ? "fr" : "en"; // mixed
   }
   function levelForPlayer(p, lang, category) {
-    var key = (lang === "fr" ? "fr" : "en") + (category === "vocabulary" ? "Vocab" : category === "reading" ? "Reading" : category === "writing" ? "Writing" : category === "conjugation" ? "Conj" : "Vocab");
+    var key = (lang === "fr" ? "fr" : "en") + (category === "vocabulary" ? "Vocab" : category === "reading" ? "Reading" : category === "conjugation" ? "Conj" : "Vocab");
     // Older saves have no conjugation level — fall back to the vocabulary level.
     var v = (p.levels && p.levels[key]) || (p.levels && p.levels[(lang === "fr" ? "fr" : "en") + "Vocab"]);
     return v || 2;
@@ -828,8 +828,6 @@
       '<button class="choice" data-cat="vocabulary">🟢 Word Quest<br><small>Vocabulary by topic · 5 questions · 1 token</small></button>' +
       '<button class="choice" data-cat="conjugation">🟠 Conjugation Corner<br><small>Verb forms · 5 questions · 1 token</small></button>' +
       '<button class="choice" data-cat="reading">🔵 Reading Detective<br><small>Reading · 5 questions · 1 token</small></button>' +
-      '<button class="choice" data-cat="writing">🟡 Writing Workshop<br><small>Writing · 5 questions · 1 token</small></button>' +
-      '<button class="choice" data-cat="speaking">🟣 Speak &amp; Trade<br><small>Speaking · 5 questions · 1 token</small></button>' +
       '<button class="choice" data-cat="quests">⭐ Mystery Quest<br><small>A bigger mission · 5 questions · 1 token</small></button>' +
       '<button class="choice" data-cat="skip">⏭️ Skip this turn<br><small>No penalty — the island waits.</small></button></div>' +
       '<button class="btn ghost" id="modal-close">Back to the board</button>');
@@ -888,7 +886,7 @@
   var CHALLENGE_RUN_LENGTH = 5;
   var challengeRun = null; // { category, topic, bought, wagered, perfect, firstBreak, q, answered, card, lang }
   function challengeTitle(category) {
-    return category === "vocabulary" ? "Word Quest" : category === "conjugation" ? "Conjugation Corner" : category === "reading" ? "Reading Detective" : category === "writing" ? "Writing Workshop" : category === "speaking" ? "Speak & Trade" : "Mystery Quest";
+    return category === "vocabulary" ? "Word Quest" : category === "conjugation" ? "Conjugation Corner" : category === "reading" ? "Reading Detective" : "Mystery Quest";
   }
   function recordQuestion(category, lang) {
     // One question resolved (answered, or shown after two wrong tries).
@@ -898,8 +896,6 @@
     if (category === "vocabulary") p.stats.vocab++;
     if (category === "conjugation") p.stats.conjugation = (p.stats.conjugation || 0) + 1;
     if (category === "reading") p.stats.reading++;
-    if (category === "writing") p.stats.writing++;
-    if (category === "speaking") p.stats.speaking++;
     if (category === "quests") p.stats.quests++;
     if (lang === "fr") p.stats.fr++;
     if (lang === "en") p.stats.en++;
@@ -948,48 +944,10 @@
     var run = challengeRun;
     if (!run || !run.card) return;
     var card = run.card;
-    // Mystery Quest cards are mixed: some are multiple-choice, others are
-    // open-ended writing/speaking tasks (card.skill, no choices). Route
-    // those to the writing/speaking screens instead of the MCQ screen,
-    // which would crash on card.choices. Stats still count under quests.
-    var kind = run.category;
-    if (run.category === "quests" && (card.skill === "writing" || card.skill === "speaking")) kind = card.skill;
     var langName = card.lang === "fr" ? "French 🇫🇷" : "English 🇬🇧";
     var head = '<h2>' + esc(card.title || challengeTitle(run.category)) + '</h2>' +
       '<p class="tag">Question ' + (run.q + 1) + ' of ' + CHALLENGE_RUN_LENGTH + ' · ' + langName + ' · Level ' + card.level + (run.topic ? ' · ' + (TOPIC_LABELS[run.topic] || run.topic) : '') + '</p>';
     if (card.story) head += '<p class="story">' + esc(card.story) + '</p>';
-    if (kind === "writing") {
-      openModal(head + '<p class="prompt">' + esc(card.prompt) + '</p>' +
-        (card.starter ? '<p class="hint-line">Starter: <em>' + esc(card.starter) + '</em></p>' : '') +
-        '<textarea id="write-box" rows="4" placeholder="Write here — spelling does not need to be perfect."></textarea>' +
-        '<p class="hint-line">Hint: ' + esc(card.hint || "") + '</p>' +
-        '<button class="btn" id="write-submit">I wrote it!</button> <button class="btn ghost" id="modal-close">Stop challenge</button>');
-      document.getElementById("modal-close").addEventListener("click", abandonChallengeRun);
-      document.getElementById("write-submit").addEventListener("click", function () {
-        var txt = document.getElementById("write-box").value.trim();
-        if (txt.length < 3) { toast("Write at least a few words first — any try counts!"); return; }
-        openModal(head + '<p>Great writing! ' + (card.example ? 'Here is an example answer to compare with:</p><p class="story">' + esc(card.example) + '</p>' : 'A parent or another player can confirm it below.</p>') +
-          '<p>Did you write something? A parent or another player can confirm.</p>' +
-          '<button class="btn" id="write-done">✅ Yes, I did it — next question</button> <button class="btn ghost" id="modal-close">Not yet</button>');
-        document.getElementById("modal-close").addEventListener("click", function () { renderChallengeQuestion(); });
-        document.getElementById("write-done").addEventListener("click", function () {
-          if (run.category === "quests" && card.rewardText) applyQuestReward(card);
-          resolveChallengeQuestion();
-        });
-      });
-      return;
-    }
-    if (kind === "speaking") {
-      openModal(head + '<p class="prompt">' + esc(card.prompt) + '</p><p class="hint-line">Hint: ' + esc(card.hint || "") + '</p>' +
-        '<p>Say it out loud to the other players — no microphone needed.</p>' +
-        '<button class="btn" id="speak-done">✅ I said it — next question</button> <button class="btn ghost" id="modal-close">Stop challenge</button>');
-      document.getElementById("modal-close").addEventListener("click", abandonChallengeRun);
-      document.getElementById("speak-done").addEventListener("click", function () {
-        if (run.category === "quests" && card.rewardText) applyQuestReward(card);
-        resolveChallengeQuestion();
-      });
-      return;
-    }
     // MCQ: vocabulary, conjugation, reading, quests.
     var q = card.question || card.prompt;
     var opts = card.choices.map(function (c, i) { return '<button class="opt" data-i="' + i + '">' + esc(c) + '</button>'; }).join("");
@@ -1010,8 +968,7 @@
         } else {
           tries++;
           // A first-try wrong breaks a High Stakes perfect run, even if
-          // the hint retry then gets it right. Writing/speaking have no
-          // wrong path (parent/peer confirm counts as correct).
+          // the hint retry then gets it right.
           if (tries === 1) { run.perfect = false; if (run.firstBreak === null) run.firstBreak = run.q + 1; }
           b.classList.add("wrong"); b.disabled = true;
           document.getElementById("challenge-hint").style.display = "block";
@@ -1081,8 +1038,7 @@
       '<h3>🤝 Trade with another player</h3>' +
       '<div class="trade-row"><select id="trade-who">' + others + '</select></div>' +
       '<div class="trade-row">I give <select id="trade-give">' + opts + '</select> × <input id="trade-give-n" type="number" value="1" min="1" max="4" /> for <select id="trade-get">' + opts + '</select> × <input id="trade-get-n" type="number" value="1" min="1" max="4" /></div>' +
-      '<button class="btn" id="trade-offer">Offer trade</button> <button class="btn ghost" id="modal-close">Done</button>' +
-      '<p class="hint-line">Tip: use a Speak &amp; Trade challenge to convince them — it can earn you a token too.</p>');
+      '<button class="btn" id="trade-offer">Offer trade</button> <button class="btn ghost" id="modal-close">Done</button>');
     document.getElementById("modal-close").addEventListener("click", closeModal);
     document.getElementById("bank-do").addEventListener("click", function () {
       var g = document.getElementById("bank-give").value, t = document.getElementById("bank-get").value;
@@ -1271,12 +1227,12 @@
   function showEnd() {
     var target = state.config.vpTarget || 10;
     var rows = state.players.map(function (p) {
-      return '<tr><td>' + p.avatar + " " + esc(p.name) + '</td><td>' + p.vp + '</td><td>' + p.stats.completed + '</td><td>' + p.stats.vocab + ' words</td><td>' + p.stats.reading + '</td><td>' + p.stats.writing + '</td><td>' + p.stats.quests + '</td><td>' + p.stats.tokensEarned + '</td><td>' + p.stats.trades + '</td></tr>';
+      return '<tr><td>' + p.avatar + " " + esc(p.name) + '</td><td>' + p.vp + '</td><td>' + p.stats.completed + '</td><td>' + p.stats.vocab + ' words</td><td>' + p.stats.reading + '</td><td>' + (p.stats.conjugation || 0) + '</td><td>' + p.stats.quests + '</td><td>' + p.stats.tokensEarned + '</td><td>' + p.stats.trades + '</td></tr>';
     }).join("");
     var body = document.getElementById("end-body");
     if (!body) return;
     body.innerHTML = '<h2>🏆 Your Island Adventure!</h2><p><strong>' + esc(state.winner) + '</strong> became the Island Master with ' + target + ' victory points!</p>' +
-      '<table class="end-table"><thead><tr><th>Player</th><th>VP</th><th>Challenges</th><th>Words</th><th>Reading</th><th>Writing</th><th>Quests</th><th>Tokens</th><th>Trades</th></tr></thead><tbody>' + rows + '</tbody></table>' +
+      '<table class="end-table"><thead><tr><th>Player</th><th>VP</th><th>Challenges</th><th>Words</th><th>Reading</th><th>Conjugation</th><th>Quests</th><th>Tokens</th><th>Trades</th></tr></thead><tbody>' + rows + '</tbody></table>' +
       '<p>Your next adventure: try a harder level, or a new island!</p>' +
       '<button class="btn" id="end-again">🔄 Play again (new island)</button> <a class="btn ghost" href="index.html" style="text-decoration:none;display:inline-block;padding:0.6rem 1.2rem">Change players</a>';
     document.getElementById("end-screen").classList.add("show");

@@ -2918,604 +2918,8 @@
    ]
   }
  ],
- "writing": [
-  {
-   "id": "fr-write-15",
-   "lang": "fr",
-   "category": "writing",
-   "skill": "writing",
-   "level": 1,
-   "prompt": "Écris un petit paragraphe pour expliquer pourquoi ton village est le meilleur de l'île.",
-   "starter": "Mon village est le meilleur parce que…",
-   "example": "Mon village est le meilleur parce que les gens s'entraident. Nous avons un beau jardin et une grande place pour jouer. Tout le monde est le bienvenu chez nous.",
-   "hint": "Donne au moins deux raisons et un exemple.",
-   "reward": 2,
-   "tags": [
-    "island"
-   ]
-  },
-  {
-   "id": "fr-write-16",
-   "lang": "fr",
-   "category": "writing",
-   "skill": "writing",
-   "level": 1,
-   "prompt": "Continue cette histoire : « Dans la grotte, j'ai entendu un son étrange. »",
-   "starter": "J'ai suivi le son et…",
-   "example": "J'ai suivi le son et j'ai découvert une salle pleine de cristaux bleus. Le vent passait entre les pierres et faisait une douce musique.",
-   "hint": "Dis ce que tu découvres et ce que tu ressens.",
-   "reward": 2,
-   "tags": [
-    "island"
-   ]
-  },
-  {
-   "id": "fr-write-17",
-   "lang": "fr",
-   "category": "writing",
-   "skill": "writing",
-   "level": 1,
-   "prompt": "Décris un animal mystérieux avec au moins trois indices.",
-   "starter": "Cet animal est un mystère parce que…",
-   "example": "Cet animal est un mystère parce qu'on ne le voit que la nuit. Il laisse des traces bleues sur le sable et il chante comme un oiseau. Personne ne sait où il dort.",
-   "hint": "Donne trois indices, mais ne dis pas le nom de l'animal.",
-   "reward": 2,
-   "tags": [
-    "animals"
-   ]
-  },
-  {
-   "id": "fr-write-18",
-   "lang": "fr",
-   "category": "writing",
-   "skill": "writing",
-   "level": 1,
-   "prompt": "Écris une lettre à un explorateur qui arrive sur l'île.",
-   "starter": "Cher explorateur,…",
-   "example": "Cher explorateur, bienvenue sur notre île ! Tu vas aimer notre village et notre forêt. Si tu as besoin d'aide, demande aux enfants du village.",
-   "hint": "Dis bonjour, donne un conseil et souhaite la bienvenue.",
-   "reward": 2,
-   "tags": [
-    "island"
-   ]
-  },
-  {
-   "id": "fr-write-19",
-   "lang": "fr",
-   "category": "writing",
-   "skill": "writing",
-   "level": 1,
-   "prompt": "Invente une ressource magique et explique à quoi elle sert.",
-   "starter": "J'ai découvert une ressource magique…",
-   "example": "J'ai découvert une ressource magique : la pierre de lumière. Elle brille la nuit et elle aide les bateaux à trouver leur chemin.",
-   "hint": "Dis comment elle s'appelle et ce qu'elle fait.",
-   "reward": 2,
-   "tags": [
-    "island"
-   ]
-  },
-  {
-   "id": "fr-write-20",
-   "lang": "fr",
-   "category": "writing",
-   "skill": "writing",
-   "level": 1,
-   "prompt": "Raconte un jour où tu as aidé un ami.",
-   "starter": "Un jour, j'ai aidé mon ami…",
-   "example": "Un jour, j'ai aidé mon ami Sam à porter ses livres. Il était très content et il m'a remercié. Après, nous avons joué ensemble dans le jardin.",
-   "hint": "Dis ce qui s'est passé, ce que tu as fait et comment ton ami s'est senti.",
-   "reward": 2,
-   "tags": [
-    "feelings"
-   ]
-  },
-  {
-   "id": "en-write-15",
-   "lang": "en",
-   "category": "writing",
-   "skill": "writing",
-   "level": 1,
-   "prompt": "Write a short paragraph to explain why your village is the best on the island.",
-   "starter": "My village is the best because…",
-   "example": "My village is the best because people help each other. We have a beautiful garden and a big square to play in. Everybody is welcome here.",
-   "hint": "Give at least two reasons and one example.",
-   "reward": 2,
-   "tags": [
-    "island"
-   ]
-  },
-  {
-   "id": "en-write-16",
-   "lang": "en",
-   "category": "writing",
-   "skill": "writing",
-   "level": 1,
-   "prompt": "Continue this story: « In the cave, I heard a strange sound. »",
-   "starter": "I followed the sound and…",
-   "example": "I followed the sound and found a room full of blue crystals. The wind moved between the stones and made soft music.",
-   "hint": "Say what you find and how you feel.",
-   "reward": 2,
-   "tags": [
-    "island"
-   ]
-  },
-  {
-   "id": "en-write-17",
-   "lang": "en",
-   "category": "writing",
-   "skill": "writing",
-   "level": 1,
-   "prompt": "Describe a mystery animal using at least three clues.",
-   "starter": "This animal is a mystery because…",
-   "example": "This animal is a mystery because you only see it at night. It leaves blue footprints on the sand and sings like a bird. Nobody knows where it sleeps.",
-   "hint": "Give three clues, but do not say the animal's name.",
-   "reward": 2,
-   "tags": [
-    "animals"
-   ]
-  },
-  {
-   "id": "en-write-18",
-   "lang": "en",
-   "category": "writing",
-   "skill": "writing",
-   "level": 1,
-   "prompt": "Write a letter to an explorer who is arriving on the island.",
-   "starter": "Dear explorer,…",
-   "example": "Dear explorer, welcome to our island! You will love our village and our forest. If you need help, ask the village children.",
-   "hint": "Say hello, give one tip and welcome them.",
-   "reward": 2,
-   "tags": [
-    "island"
-   ]
-  },
-  {
-   "id": "en-write-19",
-   "lang": "en",
-   "category": "writing",
-   "skill": "writing",
-   "level": 1,
-   "prompt": "Invent a magical resource and explain what it is for.",
-   "starter": "I found a magical resource…",
-   "example": "I found a magical resource: the light stone. It glows at night and helps boats find their way home.",
-   "hint": "Say what it is called and what it does.",
-   "reward": 2,
-   "tags": [
-    "island"
-   ]
-  },
-  {
-   "id": "en-write-20",
-   "lang": "en",
-   "category": "writing",
-   "skill": "writing",
-   "level": 1,
-   "prompt": "Tell about a day when you helped a friend.",
-   "starter": "One day, I helped my friend…",
-   "example": "One day, I helped my friend Sam carry his books. He was very happy and thanked me. After that, we played together in the garden.",
-   "hint": "Say what happened, what you did and how your friend felt.",
-   "reward": 2,
-   "tags": [
-    "feelings"
-   ]
-  },
-  {
-   "category": "writing",
-   "example": "I think every school should have a garden. First, children can learn where food comes from by growing it themselves. Second, a garden gives everyone a calm, green place to sit and read. That is why a school garden is a good idea.",
-   "hint": "Say what you think, then give two reasons. Use the words 'first' and 'second' to organise your reasons.",
-   "id": "en-write-g4-01",
-   "lang": "en",
-   "level": 2,
-   "prompt": "Should every school have a garden? Write a short paragraph giving your opinion and at least two reasons.",
-   "reward": 1,
-   "skill": "writing",
-   "starter": "I think every school should have a garden because…",
-   "tags": [
-    "opinion"
-   ]
-  },
-  {
-   "category": "writing",
-   "example": "I think it is better to read the book than to watch the film. First, a book lets me imagine the characters in my own way. Second, books usually tell more of the story than films, which have to cut scenes out. The film is fun, but the book is better.",
-   "hint": "Pick one side, then give two reasons. Explain why your choice is better than the other one.",
-   "id": "en-write-g4-02",
-   "lang": "en",
-   "level": 2,
-   "prompt": "Is it better to read a book or watch a film of the same story? Write a short paragraph giving your opinion with two reasons.",
-   "reward": 1,
-   "skill": "writing",
-   "starter": "I think it is better to…",
-   "tags": [
-    "opinion"
-   ]
-  },
-  {
-   "category": "writing",
-   "example": "First, take two slices of bread and put them on a plate. Next, spread butter on one slice. Then, put cheese and a slice of tomato on top of the butter. Finally, put the second slice of bread on top and cut the sandwich in half.",
-   "hint": "Use order words: first, next, then, finally. Write one step in each sentence.",
-   "id": "en-write-g4-03",
-   "lang": "en",
-   "level": 2,
-   "prompt": "Explain how to make a sandwich, step by step, in a short paragraph.",
-   "reward": 1,
-   "skill": "writing",
-   "starter": "First, take two slices of bread…",
-   "tags": [
-    "explanation"
-   ]
-  },
-  {
-   "category": "writing",
-   "example": "A lighthouse helps ships in two ways. First, its bright light warns sailors that land and rocks are near, so they can steer away. Second, each lighthouse flashes in its own pattern, like a signature, so sailors can tell which lighthouse they are looking at. Without lighthouses, ships would crash in the dark.",
-   "hint": "Say what the lighthouse does, then explain how it helps. Use 'first' and 'second'.",
-   "id": "en-write-g4-04",
-   "lang": "en",
-   "level": 2,
-   "prompt": "Explain how a lighthouse helps ships, in a short paragraph.",
-   "reward": 1,
-   "skill": "writing",
-   "starter": "A lighthouse helps ships because…",
-   "tags": [
-    "explanation"
-   ]
-  },
-  {
-   "category": "writing",
-   "example": "'Look what I found under the old tree!' cried Ana. Ben ran over and gasped. 'A key! But what does it open?' 'Maybe the little door in the garden wall,' said Ana. 'Let's try it — but quietly, in case someone is listening.'",
-   "hint": "Let the friends speak to each other. Use quotation marks and words like 'cried', 'said' and 'asked'.",
-   "id": "en-write-g4-05",
-   "lang": "en",
-   "level": 2,
-   "prompt": "Write a short story in which two friends find a mysterious key. Include something each friend says.",
-   "reward": 1,
-   "skill": "writing",
-   "starter": "'Look what I found!' cried…",
-   "tags": [
-    "narrative"
-   ]
-  },
-  {
-   "category": "writing",
-   "example": "Summer and winter are both seasons, but they are very different. In summer, the days are long and hot, and children swim and play outside. In winter, the days are short and cold, and children build snowmen and drink hot chocolate. Both seasons are fun, but in different ways.",
-   "hint": "Tell one way they are the same, then two ways they are different.",
-   "id": "en-write-g4-06",
-   "lang": "en",
-   "level": 2,
-   "prompt": "Compare summer and winter. Write a paragraph telling how they are the same and how they are different.",
-   "reward": 1,
-   "skill": "writing",
-   "starter": "Summer and winter are both…",
-   "tags": [
-    "comparison"
-   ]
-  },
-  {
-   "category": "writing",
-   "example": "Je pense que les devoirs devraient être interdits. D'abord, les enfants ont besoin de temps pour jouer et se reposer après l'école. Ensuite, les familles ont plus de temps ensemble le soir quand il n'y a pas de devoirs. C'est pour cela que les devoirs ne devraient pas exister.",
-   "hint": "Dis ce que tu penses, puis donne deux raisons. Utilise « d'abord » et « ensuite » pour organiser tes raisons.",
-   "id": "fr-write-g4-01",
-   "lang": "fr",
-   "level": 2,
-   "prompt": "Les devoirs devraient-ils être interdits ? Écris un petit paragraphe pour donner ton opinion et au moins deux raisons.",
-   "reward": 1,
-   "skill": "writing",
-   "starter": "Je pense que les devoirs devraient être interdits parce que…",
-   "tags": [
-    "opinion"
-   ]
-  },
-  {
-   "category": "writing",
-   "example": "Je pense qu'il vaut mieux lire le livre que regarder le film. D'abord, un livre me laisse imaginer les personnages comme je veux. Ensuite, les livres racontent plus de détails, alors que les films doivent couper des scènes. Le film est amusant, mais le livre est meilleur.",
-   "hint": "Choisis un côté, puis donne deux raisons. Explique pourquoi ton choix est meilleur que l'autre.",
-   "id": "fr-write-g4-02",
-   "lang": "fr",
-   "level": 2,
-   "prompt": "Vaut-il mieux lire un livre ou regarder le film de la même histoire ? Écris un petit paragraphe pour donner ton opinion avec deux raisons.",
-   "reward": 1,
-   "skill": "writing",
-   "starter": "Je pense qu'il vaut mieux…",
-   "tags": [
-    "opinion"
-   ]
-  },
-  {
-   "category": "writing",
-   "example": "D'abord, lave les fruits : une pomme, une banane et des fraises. Ensuite, coupe-les en petits morceaux et mets-les dans un saladier. Puis, ajoute un peu de jus d'orange et mélange doucement. Enfin, mets la salade au frais pendant une heure avant de la manger.",
-   "hint": "Utilise des mots d'ordre : d'abord, ensuite, puis, enfin. Écris une étape par phrase.",
-   "id": "fr-write-g4-03",
-   "lang": "fr",
-   "level": 2,
-   "prompt": "Explique comment on fait une salade de fruits, étape par étape, dans un petit paragraphe.",
-   "reward": 1,
-   "skill": "writing",
-   "starter": "D'abord, lave les fruits…",
-   "tags": [
-    "explanation"
-   ]
-  },
-  {
-   "category": "writing",
-   "example": "Un phare aide les bateaux de deux façons. D'abord, sa lumière forte avertit les marins que la terre et les rochers sont proches, pour qu'ils s'éloignent. Ensuite, chaque phare clignote avec son propre rythme, comme une signature, pour que les marins sachent quel phare ils regardent. Sans phares, les bateaux se briseraient dans le noir.",
-   "hint": "Dis ce que fait le phare, puis explique comment il aide. Utilise « d'abord » et « ensuite ».",
-   "id": "fr-write-g4-04",
-   "lang": "fr",
-   "level": 2,
-   "prompt": "Explique comment fonctionne un phare, dans un petit paragraphe.",
-   "reward": 1,
-   "skill": "writing",
-   "starter": "Un phare aide les bateaux parce que…",
-   "tags": [
-    "explanation"
-   ]
-  },
-  {
-   "category": "writing",
-   "example": "« Regarde ce que j'ai trouvé sous le vieil arbre ! » s'écria Léa. Hugo courut vers elle et ouvrit de grands yeux. « Une clé ! Mais qu'est-ce qu'elle ouvre ? » « Peut-être la petite porte dans le mur du jardin, » dit Léa. « Essayons — mais doucement, au cas où quelqu'un écoute. »",
-   "hint": "Fais parler les amis. Utilise les guillemets et des mots comme « s'écria », « dit » et « demanda ».",
-   "id": "fr-write-g4-05",
-   "lang": "fr",
-   "level": 2,
-   "prompt": "Écris une petite histoire où deux amis trouvent une clé mystérieuse. Fais parler les deux amis.",
-   "reward": 1,
-   "skill": "writing",
-   "starter": "« Regarde ce que j'ai trouvé ! » s'écria…",
-   "tags": [
-    "narrative"
-   ]
-  },
-  {
-   "category": "writing",
-   "example": "L'été et l'hiver sont deux saisons, mais elles sont très différentes. En été, les jours sont longs et chauds, et les enfants nagent et jouent dehors. En hiver, les jours sont courts et froids, et les enfants font des bonshommes de neige et boivent du chocolat chaud. Les deux saisons sont amusantes, mais de façons différentes.",
-   "hint": "Dis une façon dont elles se ressemblent, puis deux façons dont elles sont différentes.",
-   "id": "fr-write-g4-06",
-   "lang": "fr",
-   "level": 2,
-   "prompt": "Compare l'été et l'hiver. Écris un paragraphe pour dire ce qui est pareil et ce qui est différent.",
-   "reward": 1,
-   "skill": "writing",
-   "starter": "L'été et l'hiver sont deux…",
-   "tags": [
-    "comparison"
-   ]
-  }
- ],
- "speaking": [
-  {
-   "id": "speak-fr-06",
-   "lang": "fr",
-   "category": "speaking",
-   "skill": "speaking",
-   "level": 1,
-   "prompt": "Convaincs un autre joueur d'accepter ton échange, en français.",
-   "hint": "Explique pourquoi ton échange est juste pour les deux joueurs.",
-   "reward": 1,
-   "tags": [
-    "island"
-   ]
-  },
-  {
-   "id": "speak-fr-07",
-   "lang": "fr",
-   "category": "speaking",
-   "skill": "speaking",
-   "level": 1,
-   "prompt": "Raconte en français une histoire que tu as lue, avec tes propres mots.",
-   "hint": "Dis qui est le personnage principal et ce qui se passe.",
-   "reward": 1,
-   "tags": [
-    "reading"
-   ]
-  },
-  {
-   "id": "speak-fr-10",
-   "lang": "fr",
-   "category": "speaking",
-   "skill": "speaking",
-   "level": 1,
-   "prompt": "Explique en français pourquoi ton village est un bon endroit pour vivre.",
-   "hint": "Donne deux raisons et un exemple.",
-   "reward": 1,
-   "tags": [
-    "island"
-   ]
-  },
-  {
-   "id": "speak-en-06",
-   "lang": "en",
-   "category": "speaking",
-   "skill": "speaking",
-   "level": 1,
-   "prompt": "Convince another player to accept your trade, in English.",
-   "hint": "Explain why your trade is fair for both players.",
-   "reward": 1,
-   "tags": [
-    "island"
-   ]
-  },
-  {
-   "id": "speak-en-07",
-   "lang": "en",
-   "category": "speaking",
-   "skill": "speaking",
-   "level": 1,
-   "prompt": "Retell a story you have read, in English, in your own words.",
-   "hint": "Say who the main character is and what happens.",
-   "reward": 1,
-   "tags": [
-    "reading"
-   ]
-  },
-  {
-   "id": "speak-en-10",
-   "lang": "en",
-   "category": "speaking",
-   "skill": "speaking",
-   "level": 1,
-   "prompt": "Explain in English why your village is a good place to live.",
-   "hint": "Give two reasons and one example.",
-   "reward": 1,
-   "tags": [
-    "island"
-   ]
-  },
-  {
-   "category": "speaking",
-   "hint": "Say the steps in order: fold, fold again, shape the wings, then throw. Use 'first', 'next', 'then' and 'finally'.",
-   "id": "speak-en-g4-01",
-   "lang": "en",
-   "level": 2,
-   "prompt": "Explain, in English, how to build a paper plane, step by step.",
-   "reward": 1,
-   "skill": "speaking",
-   "tags": [
-    "explanation"
-   ]
-  },
-  {
-   "category": "speaking",
-   "hint": "Think in order: choose a place, pack the food, bring a blanket, then enjoy. Say each step clearly.",
-   "id": "speak-en-g4-02",
-   "lang": "en",
-   "level": 2,
-   "prompt": "Explain, in English, how you would plan a picnic, step by step.",
-   "reward": 1,
-   "skill": "speaking",
-   "tags": [
-    "explanation"
-   ]
-  },
-  {
-   "category": "speaking",
-   "hint": "Say what you think, then give two reasons. Use 'first' and 'second' to organise your reasons.",
-   "id": "speak-en-g4-03",
-   "lang": "en",
-   "level": 2,
-   "prompt": "Give your opinion, in English: should children have homework every day? Give two reasons.",
-   "reward": 1,
-   "skill": "speaking",
-   "tags": [
-    "opinion"
-   ]
-  },
-  {
-   "category": "speaking",
-   "hint": "Start with 'Once upon a time', then say what happened in the middle, then how it ended.",
-   "id": "speak-en-g4-04",
-   "lang": "en",
-   "level": 2,
-   "prompt": "Retell the story of Goldilocks and the Three Bears, in English, with a beginning, a middle and an end.",
-   "reward": 1,
-   "skill": "speaking",
-   "tags": [
-    "retelling"
-   ]
-  },
-  {
-   "category": "speaking",
-   "hint": "First say what the problem is, then explain your idea to fix it, step by step.",
-   "id": "speak-en-g4-05",
-   "lang": "en",
-   "level": 2,
-   "prompt": "Describe a problem on the island — for example, the bridge is broken — and explain your solution, in English.",
-   "reward": 1,
-   "skill": "speaking",
-   "tags": [
-    "problem-solving"
-   ]
-  },
-  {
-   "category": "speaking",
-   "hint": "First say what the problem is, then explain two things you would do to help your friend.",
-   "id": "speak-en-g4-06",
-   "lang": "en",
-   "level": 2,
-   "prompt": "Your friend is afraid of the dark. Describe the problem and explain how you would help, in English.",
-   "reward": 1,
-   "skill": "speaking",
-   "tags": [
-    "problem-solving"
-   ]
-  },
-  {
-   "category": "speaking",
-   "hint": "Dis les étapes dans l'ordre : plier, plier encore, former les ailes, puis lancer. Utilise « d'abord », « ensuite », « puis » et « enfin ».",
-   "id": "speak-fr-g4-01",
-   "lang": "fr",
-   "level": 2,
-   "prompt": "Explique, en français, comment on construit un avion en papier, étape par étape.",
-   "reward": 1,
-   "skill": "speaking",
-   "tags": [
-    "explanation"
-   ]
-  },
-  {
-   "category": "speaking",
-   "hint": "Pense dans l'ordre : choisir un endroit, préparer la nourriture, prendre une couverture, puis profiter. Dis chaque étape clairement.",
-   "id": "speak-fr-g4-02",
-   "lang": "fr",
-   "level": 2,
-   "prompt": "Explique, en français, comment tu préparerais un pique-nique, étape par étape.",
-   "reward": 1,
-   "skill": "speaking",
-   "tags": [
-    "explanation"
-   ]
-  },
-  {
-   "category": "speaking",
-   "hint": "Dis ce que tu penses, puis donne deux raisons. Utilise « d'abord » et « ensuite » pour organiser tes raisons.",
-   "id": "speak-fr-g4-03",
-   "lang": "fr",
-   "level": 2,
-   "prompt": "Donne ton opinion en français : les enfants devraient-ils avoir des devoirs chaque jour ? Donne deux raisons.",
-   "reward": 1,
-   "skill": "speaking",
-   "tags": [
-    "opinion"
-   ]
-  },
-  {
-   "category": "speaking",
-   "hint": "Commence par « Il était une fois », puis dis ce qui s'est passé au milieu, puis comment l'histoire se termine.",
-   "id": "speak-fr-g4-04",
-   "lang": "fr",
-   "level": 2,
-   "prompt": "Raconte l'histoire de Boucle d'Or et les trois ours en français, avec un début, un milieu et une fin.",
-   "reward": 1,
-   "skill": "speaking",
-   "tags": [
-    "retelling"
-   ]
-  },
-  {
-   "category": "speaking",
-   "hint": "Dis d'abord quel est le problème, puis explique ton idée pour le résoudre, étape par étape.",
-   "id": "speak-fr-g4-05",
-   "lang": "fr",
-   "level": 2,
-   "prompt": "Décris un problème sur l'île — par exemple, le pont est cassé — et explique ta solution, en français.",
-   "reward": 1,
-   "skill": "speaking",
-   "tags": [
-    "problem-solving"
-   ]
-  },
-  {
-   "category": "speaking",
-   "hint": "Dis d'abord quel est le problème, puis explique deux choses que tu ferais pour aider ton ami.",
-   "id": "speak-fr-g4-06",
-   "lang": "fr",
-   "level": 2,
-   "prompt": "Ton ami a peur du noir. Décris le problème et explique comment tu l'aiderais, en français.",
-   "reward": 1,
-   "skill": "speaking",
-   "tags": [
-    "problem-solving"
-   ]
-  }
- ],
+ "writing": [],
+ "speaking": [],
  "quests": [
   {
    "id": "quest-06",
@@ -3538,38 +2942,6 @@
    "tags": [
     "reading",
     "island"
-   ]
-  },
-  {
-   "id": "quest-08",
-   "title": "The Singing Cave",
-   "lang": "en",
-   "skill": "writing",
-   "level": 1,
-   "story": "Ines found a cave that sings at night. The wind moves between the stones and makes soft music. Her friends want to hear it, but they are a little bit afraid.",
-   "prompt": "Write a short paragraph to convince your friends that the cave is not scary.",
-   "hint": "Explain where the sound comes from and what you found in the cave.",
-   "rewardTokens": 3,
-   "rewardText": "3 Language Tokens + 1 stone",
-   "tags": [
-    "island",
-    "writing"
-   ]
-  },
-  {
-   "id": "quest-12",
-   "title": "The Helpful Neighbour",
-   "lang": "en",
-   "skill": "speaking",
-   "level": 1,
-   "story": "A new neighbour arrives on the island. He does not speak English very well. The children help him learn words, and he shares his bread with them.",
-   "prompt": "Explain to the other players why helping a new neighbour is a good idea. Give two reasons.",
-   "hint": "Think about what happens when people help each other.",
-   "rewardTokens": 2,
-   "rewardText": "2 Language Tokens + 1 brick",
-   "tags": [
-    "feelings",
-    "speaking"
    ]
   },
   {
@@ -9341,6 +8713,632 @@
    "reward": 1,
    "tags": [
     "conjugation"
+   ]
+  },
+  {
+   "id": "fr-write-15",
+   "lang": "fr",
+   "category": "writing",
+   "skill": "writing",
+   "level": 1,
+   "prompt": "Écris un petit paragraphe pour expliquer pourquoi ton village est le meilleur de l'île.",
+   "starter": "Mon village est le meilleur parce que…",
+   "example": "Mon village est le meilleur parce que les gens s'entraident. Nous avons un beau jardin et une grande place pour jouer. Tout le monde est le bienvenu chez nous.",
+   "hint": "Donne au moins deux raisons et un exemple.",
+   "reward": 2,
+   "tags": [
+    "island"
+   ]
+  },
+  {
+   "id": "fr-write-16",
+   "lang": "fr",
+   "category": "writing",
+   "skill": "writing",
+   "level": 1,
+   "prompt": "Continue cette histoire : « Dans la grotte, j'ai entendu un son étrange. »",
+   "starter": "J'ai suivi le son et…",
+   "example": "J'ai suivi le son et j'ai découvert une salle pleine de cristaux bleus. Le vent passait entre les pierres et faisait une douce musique.",
+   "hint": "Dis ce que tu découvres et ce que tu ressens.",
+   "reward": 2,
+   "tags": [
+    "island"
+   ]
+  },
+  {
+   "id": "fr-write-17",
+   "lang": "fr",
+   "category": "writing",
+   "skill": "writing",
+   "level": 1,
+   "prompt": "Décris un animal mystérieux avec au moins trois indices.",
+   "starter": "Cet animal est un mystère parce que…",
+   "example": "Cet animal est un mystère parce qu'on ne le voit que la nuit. Il laisse des traces bleues sur le sable et il chante comme un oiseau. Personne ne sait où il dort.",
+   "hint": "Donne trois indices, mais ne dis pas le nom de l'animal.",
+   "reward": 2,
+   "tags": [
+    "animals"
+   ]
+  },
+  {
+   "id": "fr-write-18",
+   "lang": "fr",
+   "category": "writing",
+   "skill": "writing",
+   "level": 1,
+   "prompt": "Écris une lettre à un explorateur qui arrive sur l'île.",
+   "starter": "Cher explorateur,…",
+   "example": "Cher explorateur, bienvenue sur notre île ! Tu vas aimer notre village et notre forêt. Si tu as besoin d'aide, demande aux enfants du village.",
+   "hint": "Dis bonjour, donne un conseil et souhaite la bienvenue.",
+   "reward": 2,
+   "tags": [
+    "island"
+   ]
+  },
+  {
+   "id": "fr-write-19",
+   "lang": "fr",
+   "category": "writing",
+   "skill": "writing",
+   "level": 1,
+   "prompt": "Invente une ressource magique et explique à quoi elle sert.",
+   "starter": "J'ai découvert une ressource magique…",
+   "example": "J'ai découvert une ressource magique : la pierre de lumière. Elle brille la nuit et elle aide les bateaux à trouver leur chemin.",
+   "hint": "Dis comment elle s'appelle et ce qu'elle fait.",
+   "reward": 2,
+   "tags": [
+    "island"
+   ]
+  },
+  {
+   "id": "fr-write-20",
+   "lang": "fr",
+   "category": "writing",
+   "skill": "writing",
+   "level": 1,
+   "prompt": "Raconte un jour où tu as aidé un ami.",
+   "starter": "Un jour, j'ai aidé mon ami…",
+   "example": "Un jour, j'ai aidé mon ami Sam à porter ses livres. Il était très content et il m'a remercié. Après, nous avons joué ensemble dans le jardin.",
+   "hint": "Dis ce qui s'est passé, ce que tu as fait et comment ton ami s'est senti.",
+   "reward": 2,
+   "tags": [
+    "feelings"
+   ]
+  },
+  {
+   "id": "en-write-15",
+   "lang": "en",
+   "category": "writing",
+   "skill": "writing",
+   "level": 1,
+   "prompt": "Write a short paragraph to explain why your village is the best on the island.",
+   "starter": "My village is the best because…",
+   "example": "My village is the best because people help each other. We have a beautiful garden and a big square to play in. Everybody is welcome here.",
+   "hint": "Give at least two reasons and one example.",
+   "reward": 2,
+   "tags": [
+    "island"
+   ]
+  },
+  {
+   "id": "en-write-16",
+   "lang": "en",
+   "category": "writing",
+   "skill": "writing",
+   "level": 1,
+   "prompt": "Continue this story: « In the cave, I heard a strange sound. »",
+   "starter": "I followed the sound and…",
+   "example": "I followed the sound and found a room full of blue crystals. The wind moved between the stones and made soft music.",
+   "hint": "Say what you find and how you feel.",
+   "reward": 2,
+   "tags": [
+    "island"
+   ]
+  },
+  {
+   "id": "en-write-17",
+   "lang": "en",
+   "category": "writing",
+   "skill": "writing",
+   "level": 1,
+   "prompt": "Describe a mystery animal using at least three clues.",
+   "starter": "This animal is a mystery because…",
+   "example": "This animal is a mystery because you only see it at night. It leaves blue footprints on the sand and sings like a bird. Nobody knows where it sleeps.",
+   "hint": "Give three clues, but do not say the animal's name.",
+   "reward": 2,
+   "tags": [
+    "animals"
+   ]
+  },
+  {
+   "id": "en-write-18",
+   "lang": "en",
+   "category": "writing",
+   "skill": "writing",
+   "level": 1,
+   "prompt": "Write a letter to an explorer who is arriving on the island.",
+   "starter": "Dear explorer,…",
+   "example": "Dear explorer, welcome to our island! You will love our village and our forest. If you need help, ask the village children.",
+   "hint": "Say hello, give one tip and welcome them.",
+   "reward": 2,
+   "tags": [
+    "island"
+   ]
+  },
+  {
+   "id": "en-write-19",
+   "lang": "en",
+   "category": "writing",
+   "skill": "writing",
+   "level": 1,
+   "prompt": "Invent a magical resource and explain what it is for.",
+   "starter": "I found a magical resource…",
+   "example": "I found a magical resource: the light stone. It glows at night and helps boats find their way home.",
+   "hint": "Say what it is called and what it does.",
+   "reward": 2,
+   "tags": [
+    "island"
+   ]
+  },
+  {
+   "id": "en-write-20",
+   "lang": "en",
+   "category": "writing",
+   "skill": "writing",
+   "level": 1,
+   "prompt": "Tell about a day when you helped a friend.",
+   "starter": "One day, I helped my friend…",
+   "example": "One day, I helped my friend Sam carry his books. He was very happy and thanked me. After that, we played together in the garden.",
+   "hint": "Say what happened, what you did and how your friend felt.",
+   "reward": 2,
+   "tags": [
+    "feelings"
+   ]
+  },
+  {
+   "category": "writing",
+   "example": "I think every school should have a garden. First, children can learn where food comes from by growing it themselves. Second, a garden gives everyone a calm, green place to sit and read. That is why a school garden is a good idea.",
+   "hint": "Say what you think, then give two reasons. Use the words 'first' and 'second' to organise your reasons.",
+   "id": "en-write-g4-01",
+   "lang": "en",
+   "level": 2,
+   "prompt": "Should every school have a garden? Write a short paragraph giving your opinion and at least two reasons.",
+   "reward": 1,
+   "skill": "writing",
+   "starter": "I think every school should have a garden because…",
+   "tags": [
+    "opinion"
+   ]
+  },
+  {
+   "category": "writing",
+   "example": "I think it is better to read the book than to watch the film. First, a book lets me imagine the characters in my own way. Second, books usually tell more of the story than films, which have to cut scenes out. The film is fun, but the book is better.",
+   "hint": "Pick one side, then give two reasons. Explain why your choice is better than the other one.",
+   "id": "en-write-g4-02",
+   "lang": "en",
+   "level": 2,
+   "prompt": "Is it better to read a book or watch a film of the same story? Write a short paragraph giving your opinion with two reasons.",
+   "reward": 1,
+   "skill": "writing",
+   "starter": "I think it is better to…",
+   "tags": [
+    "opinion"
+   ]
+  },
+  {
+   "category": "writing",
+   "example": "First, take two slices of bread and put them on a plate. Next, spread butter on one slice. Then, put cheese and a slice of tomato on top of the butter. Finally, put the second slice of bread on top and cut the sandwich in half.",
+   "hint": "Use order words: first, next, then, finally. Write one step in each sentence.",
+   "id": "en-write-g4-03",
+   "lang": "en",
+   "level": 2,
+   "prompt": "Explain how to make a sandwich, step by step, in a short paragraph.",
+   "reward": 1,
+   "skill": "writing",
+   "starter": "First, take two slices of bread…",
+   "tags": [
+    "explanation"
+   ]
+  },
+  {
+   "category": "writing",
+   "example": "A lighthouse helps ships in two ways. First, its bright light warns sailors that land and rocks are near, so they can steer away. Second, each lighthouse flashes in its own pattern, like a signature, so sailors can tell which lighthouse they are looking at. Without lighthouses, ships would crash in the dark.",
+   "hint": "Say what the lighthouse does, then explain how it helps. Use 'first' and 'second'.",
+   "id": "en-write-g4-04",
+   "lang": "en",
+   "level": 2,
+   "prompt": "Explain how a lighthouse helps ships, in a short paragraph.",
+   "reward": 1,
+   "skill": "writing",
+   "starter": "A lighthouse helps ships because…",
+   "tags": [
+    "explanation"
+   ]
+  },
+  {
+   "category": "writing",
+   "example": "'Look what I found under the old tree!' cried Ana. Ben ran over and gasped. 'A key! But what does it open?' 'Maybe the little door in the garden wall,' said Ana. 'Let's try it — but quietly, in case someone is listening.'",
+   "hint": "Let the friends speak to each other. Use quotation marks and words like 'cried', 'said' and 'asked'.",
+   "id": "en-write-g4-05",
+   "lang": "en",
+   "level": 2,
+   "prompt": "Write a short story in which two friends find a mysterious key. Include something each friend says.",
+   "reward": 1,
+   "skill": "writing",
+   "starter": "'Look what I found!' cried…",
+   "tags": [
+    "narrative"
+   ]
+  },
+  {
+   "category": "writing",
+   "example": "Summer and winter are both seasons, but they are very different. In summer, the days are long and hot, and children swim and play outside. In winter, the days are short and cold, and children build snowmen and drink hot chocolate. Both seasons are fun, but in different ways.",
+   "hint": "Tell one way they are the same, then two ways they are different.",
+   "id": "en-write-g4-06",
+   "lang": "en",
+   "level": 2,
+   "prompt": "Compare summer and winter. Write a paragraph telling how they are the same and how they are different.",
+   "reward": 1,
+   "skill": "writing",
+   "starter": "Summer and winter are both…",
+   "tags": [
+    "comparison"
+   ]
+  },
+  {
+   "category": "writing",
+   "example": "Je pense que les devoirs devraient être interdits. D'abord, les enfants ont besoin de temps pour jouer et se reposer après l'école. Ensuite, les familles ont plus de temps ensemble le soir quand il n'y a pas de devoirs. C'est pour cela que les devoirs ne devraient pas exister.",
+   "hint": "Dis ce que tu penses, puis donne deux raisons. Utilise « d'abord » et « ensuite » pour organiser tes raisons.",
+   "id": "fr-write-g4-01",
+   "lang": "fr",
+   "level": 2,
+   "prompt": "Les devoirs devraient-ils être interdits ? Écris un petit paragraphe pour donner ton opinion et au moins deux raisons.",
+   "reward": 1,
+   "skill": "writing",
+   "starter": "Je pense que les devoirs devraient être interdits parce que…",
+   "tags": [
+    "opinion"
+   ]
+  },
+  {
+   "category": "writing",
+   "example": "Je pense qu'il vaut mieux lire le livre que regarder le film. D'abord, un livre me laisse imaginer les personnages comme je veux. Ensuite, les livres racontent plus de détails, alors que les films doivent couper des scènes. Le film est amusant, mais le livre est meilleur.",
+   "hint": "Choisis un côté, puis donne deux raisons. Explique pourquoi ton choix est meilleur que l'autre.",
+   "id": "fr-write-g4-02",
+   "lang": "fr",
+   "level": 2,
+   "prompt": "Vaut-il mieux lire un livre ou regarder le film de la même histoire ? Écris un petit paragraphe pour donner ton opinion avec deux raisons.",
+   "reward": 1,
+   "skill": "writing",
+   "starter": "Je pense qu'il vaut mieux…",
+   "tags": [
+    "opinion"
+   ]
+  },
+  {
+   "category": "writing",
+   "example": "D'abord, lave les fruits : une pomme, une banane et des fraises. Ensuite, coupe-les en petits morceaux et mets-les dans un saladier. Puis, ajoute un peu de jus d'orange et mélange doucement. Enfin, mets la salade au frais pendant une heure avant de la manger.",
+   "hint": "Utilise des mots d'ordre : d'abord, ensuite, puis, enfin. Écris une étape par phrase.",
+   "id": "fr-write-g4-03",
+   "lang": "fr",
+   "level": 2,
+   "prompt": "Explique comment on fait une salade de fruits, étape par étape, dans un petit paragraphe.",
+   "reward": 1,
+   "skill": "writing",
+   "starter": "D'abord, lave les fruits…",
+   "tags": [
+    "explanation"
+   ]
+  },
+  {
+   "category": "writing",
+   "example": "Un phare aide les bateaux de deux façons. D'abord, sa lumière forte avertit les marins que la terre et les rochers sont proches, pour qu'ils s'éloignent. Ensuite, chaque phare clignote avec son propre rythme, comme une signature, pour que les marins sachent quel phare ils regardent. Sans phares, les bateaux se briseraient dans le noir.",
+   "hint": "Dis ce que fait le phare, puis explique comment il aide. Utilise « d'abord » et « ensuite ».",
+   "id": "fr-write-g4-04",
+   "lang": "fr",
+   "level": 2,
+   "prompt": "Explique comment fonctionne un phare, dans un petit paragraphe.",
+   "reward": 1,
+   "skill": "writing",
+   "starter": "Un phare aide les bateaux parce que…",
+   "tags": [
+    "explanation"
+   ]
+  },
+  {
+   "category": "writing",
+   "example": "« Regarde ce que j'ai trouvé sous le vieil arbre ! » s'écria Léa. Hugo courut vers elle et ouvrit de grands yeux. « Une clé ! Mais qu'est-ce qu'elle ouvre ? » « Peut-être la petite porte dans le mur du jardin, » dit Léa. « Essayons — mais doucement, au cas où quelqu'un écoute. »",
+   "hint": "Fais parler les amis. Utilise les guillemets et des mots comme « s'écria », « dit » et « demanda ».",
+   "id": "fr-write-g4-05",
+   "lang": "fr",
+   "level": 2,
+   "prompt": "Écris une petite histoire où deux amis trouvent une clé mystérieuse. Fais parler les deux amis.",
+   "reward": 1,
+   "skill": "writing",
+   "starter": "« Regarde ce que j'ai trouvé ! » s'écria…",
+   "tags": [
+    "narrative"
+   ]
+  },
+  {
+   "category": "writing",
+   "example": "L'été et l'hiver sont deux saisons, mais elles sont très différentes. En été, les jours sont longs et chauds, et les enfants nagent et jouent dehors. En hiver, les jours sont courts et froids, et les enfants font des bonshommes de neige et boivent du chocolat chaud. Les deux saisons sont amusantes, mais de façons différentes.",
+   "hint": "Dis une façon dont elles se ressemblent, puis deux façons dont elles sont différentes.",
+   "id": "fr-write-g4-06",
+   "lang": "fr",
+   "level": 2,
+   "prompt": "Compare l'été et l'hiver. Écris un paragraphe pour dire ce qui est pareil et ce qui est différent.",
+   "reward": 1,
+   "skill": "writing",
+   "starter": "L'été et l'hiver sont deux…",
+   "tags": [
+    "comparison"
+   ]
+  },
+  {
+   "id": "speak-fr-06",
+   "lang": "fr",
+   "category": "speaking",
+   "skill": "speaking",
+   "level": 1,
+   "prompt": "Convaincs un autre joueur d'accepter ton échange, en français.",
+   "hint": "Explique pourquoi ton échange est juste pour les deux joueurs.",
+   "reward": 1,
+   "tags": [
+    "island"
+   ]
+  },
+  {
+   "id": "speak-fr-07",
+   "lang": "fr",
+   "category": "speaking",
+   "skill": "speaking",
+   "level": 1,
+   "prompt": "Raconte en français une histoire que tu as lue, avec tes propres mots.",
+   "hint": "Dis qui est le personnage principal et ce qui se passe.",
+   "reward": 1,
+   "tags": [
+    "reading"
+   ]
+  },
+  {
+   "id": "speak-fr-10",
+   "lang": "fr",
+   "category": "speaking",
+   "skill": "speaking",
+   "level": 1,
+   "prompt": "Explique en français pourquoi ton village est un bon endroit pour vivre.",
+   "hint": "Donne deux raisons et un exemple.",
+   "reward": 1,
+   "tags": [
+    "island"
+   ]
+  },
+  {
+   "id": "speak-en-06",
+   "lang": "en",
+   "category": "speaking",
+   "skill": "speaking",
+   "level": 1,
+   "prompt": "Convince another player to accept your trade, in English.",
+   "hint": "Explain why your trade is fair for both players.",
+   "reward": 1,
+   "tags": [
+    "island"
+   ]
+  },
+  {
+   "id": "speak-en-07",
+   "lang": "en",
+   "category": "speaking",
+   "skill": "speaking",
+   "level": 1,
+   "prompt": "Retell a story you have read, in English, in your own words.",
+   "hint": "Say who the main character is and what happens.",
+   "reward": 1,
+   "tags": [
+    "reading"
+   ]
+  },
+  {
+   "id": "speak-en-10",
+   "lang": "en",
+   "category": "speaking",
+   "skill": "speaking",
+   "level": 1,
+   "prompt": "Explain in English why your village is a good place to live.",
+   "hint": "Give two reasons and one example.",
+   "reward": 1,
+   "tags": [
+    "island"
+   ]
+  },
+  {
+   "category": "speaking",
+   "hint": "Say the steps in order: fold, fold again, shape the wings, then throw. Use 'first', 'next', 'then' and 'finally'.",
+   "id": "speak-en-g4-01",
+   "lang": "en",
+   "level": 2,
+   "prompt": "Explain, in English, how to build a paper plane, step by step.",
+   "reward": 1,
+   "skill": "speaking",
+   "tags": [
+    "explanation"
+   ]
+  },
+  {
+   "category": "speaking",
+   "hint": "Think in order: choose a place, pack the food, bring a blanket, then enjoy. Say each step clearly.",
+   "id": "speak-en-g4-02",
+   "lang": "en",
+   "level": 2,
+   "prompt": "Explain, in English, how you would plan a picnic, step by step.",
+   "reward": 1,
+   "skill": "speaking",
+   "tags": [
+    "explanation"
+   ]
+  },
+  {
+   "category": "speaking",
+   "hint": "Say what you think, then give two reasons. Use 'first' and 'second' to organise your reasons.",
+   "id": "speak-en-g4-03",
+   "lang": "en",
+   "level": 2,
+   "prompt": "Give your opinion, in English: should children have homework every day? Give two reasons.",
+   "reward": 1,
+   "skill": "speaking",
+   "tags": [
+    "opinion"
+   ]
+  },
+  {
+   "category": "speaking",
+   "hint": "Start with 'Once upon a time', then say what happened in the middle, then how it ended.",
+   "id": "speak-en-g4-04",
+   "lang": "en",
+   "level": 2,
+   "prompt": "Retell the story of Goldilocks and the Three Bears, in English, with a beginning, a middle and an end.",
+   "reward": 1,
+   "skill": "speaking",
+   "tags": [
+    "retelling"
+   ]
+  },
+  {
+   "category": "speaking",
+   "hint": "First say what the problem is, then explain your idea to fix it, step by step.",
+   "id": "speak-en-g4-05",
+   "lang": "en",
+   "level": 2,
+   "prompt": "Describe a problem on the island — for example, the bridge is broken — and explain your solution, in English.",
+   "reward": 1,
+   "skill": "speaking",
+   "tags": [
+    "problem-solving"
+   ]
+  },
+  {
+   "category": "speaking",
+   "hint": "First say what the problem is, then explain two things you would do to help your friend.",
+   "id": "speak-en-g4-06",
+   "lang": "en",
+   "level": 2,
+   "prompt": "Your friend is afraid of the dark. Describe the problem and explain how you would help, in English.",
+   "reward": 1,
+   "skill": "speaking",
+   "tags": [
+    "problem-solving"
+   ]
+  },
+  {
+   "category": "speaking",
+   "hint": "Dis les étapes dans l'ordre : plier, plier encore, former les ailes, puis lancer. Utilise « d'abord », « ensuite », « puis » et « enfin ».",
+   "id": "speak-fr-g4-01",
+   "lang": "fr",
+   "level": 2,
+   "prompt": "Explique, en français, comment on construit un avion en papier, étape par étape.",
+   "reward": 1,
+   "skill": "speaking",
+   "tags": [
+    "explanation"
+   ]
+  },
+  {
+   "category": "speaking",
+   "hint": "Pense dans l'ordre : choisir un endroit, préparer la nourriture, prendre une couverture, puis profiter. Dis chaque étape clairement.",
+   "id": "speak-fr-g4-02",
+   "lang": "fr",
+   "level": 2,
+   "prompt": "Explique, en français, comment tu préparerais un pique-nique, étape par étape.",
+   "reward": 1,
+   "skill": "speaking",
+   "tags": [
+    "explanation"
+   ]
+  },
+  {
+   "category": "speaking",
+   "hint": "Dis ce que tu penses, puis donne deux raisons. Utilise « d'abord » et « ensuite » pour organiser tes raisons.",
+   "id": "speak-fr-g4-03",
+   "lang": "fr",
+   "level": 2,
+   "prompt": "Donne ton opinion en français : les enfants devraient-ils avoir des devoirs chaque jour ? Donne deux raisons.",
+   "reward": 1,
+   "skill": "speaking",
+   "tags": [
+    "opinion"
+   ]
+  },
+  {
+   "category": "speaking",
+   "hint": "Commence par « Il était une fois », puis dis ce qui s'est passé au milieu, puis comment l'histoire se termine.",
+   "id": "speak-fr-g4-04",
+   "lang": "fr",
+   "level": 2,
+   "prompt": "Raconte l'histoire de Boucle d'Or et les trois ours en français, avec un début, un milieu et une fin.",
+   "reward": 1,
+   "skill": "speaking",
+   "tags": [
+    "retelling"
+   ]
+  },
+  {
+   "category": "speaking",
+   "hint": "Dis d'abord quel est le problème, puis explique ton idée pour le résoudre, étape par étape.",
+   "id": "speak-fr-g4-05",
+   "lang": "fr",
+   "level": 2,
+   "prompt": "Décris un problème sur l'île — par exemple, le pont est cassé — et explique ta solution, en français.",
+   "reward": 1,
+   "skill": "speaking",
+   "tags": [
+    "problem-solving"
+   ]
+  },
+  {
+   "category": "speaking",
+   "hint": "Dis d'abord quel est le problème, puis explique deux choses que tu ferais pour aider ton ami.",
+   "id": "speak-fr-g4-06",
+   "lang": "fr",
+   "level": 2,
+   "prompt": "Ton ami a peur du noir. Décris le problème et explique comment tu l'aiderais, en français.",
+   "reward": 1,
+   "skill": "speaking",
+   "tags": [
+    "problem-solving"
+   ]
+  },
+  {
+   "id": "quest-08",
+   "title": "The Singing Cave",
+   "lang": "en",
+   "skill": "writing",
+   "level": 1,
+   "story": "Ines found a cave that sings at night. The wind moves between the stones and makes soft music. Her friends want to hear it, but they are a little bit afraid.",
+   "prompt": "Write a short paragraph to convince your friends that the cave is not scary.",
+   "hint": "Explain where the sound comes from and what you found in the cave.",
+   "rewardTokens": 3,
+   "rewardText": "3 Language Tokens + 1 stone",
+   "tags": [
+    "island",
+    "writing"
+   ]
+  },
+  {
+   "id": "quest-12",
+   "title": "The Helpful Neighbour",
+   "lang": "en",
+   "skill": "speaking",
+   "level": 1,
+   "story": "A new neighbour arrives on the island. He does not speak English very well. The children help him learn words, and he shares his bread with them.",
+   "prompt": "Explain to the other players why helping a new neighbour is a good idea. Give two reasons.",
+   "hint": "Think about what happens when people help each other.",
+   "rewardTokens": 2,
+   "rewardText": "2 Language Tokens + 1 brick",
+   "tags": [
+    "feelings",
+    "speaking"
    ]
   }
  ]

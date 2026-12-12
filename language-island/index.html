@@ -33,7 +33,7 @@
 
     <section class="card" id="setup-card" style="display:none" aria-label="Game setup">
       <h2>Set up your island</h2>
-      <p>Parents: set each player's levels below. Levels are per skill, not per child — Level 1 is about Grade 3, Level 2 about Grade 4, and Level 3 about Grade 5. A strong reader can be Level 2 in reading and Level 1 in writing.</p>
+      <p>Parents: set each player's levels below. Levels are per skill, not per child — Level 1 is about Grade 3, Level 2 about Grade 4, and Level 3 about Grade 5. A strong reader can be Level 2 in reading and Level 1 in conjugation.</p>
       <div class="field-row">
         <div><label for="cfg-type">Who is playing?</label>
           <select id="cfg-type"><option value="multi" selected>Friends &amp; family (2–4 players)</option><option value="solo">Solo — me vs the computer</option></select></div>
@@ -56,7 +56,7 @@
 
     <section class="card" aria-label="How the game works">
       <h2>How a turn works</h2>
-      <p><strong>1. Roll</strong> the dice — matching island tiles give resources to nearby settlements. &nbsp;<strong>2. Challenge</strong> (optional, as many as you like) — pick a Word Quest, Reading Detective, Writing Workshop, Speak &amp; Trade, or Mystery Quest: five questions earns one Language Token. Skipping is free. &nbsp;<strong>3. Trade</strong> with the bank (4:1) or another player. &nbsp;<strong>4. Build</strong> roads, settlements, and Village Centers. &nbsp;<strong>5. End turn.</strong></p>
+      <p><strong>1. Roll</strong> the dice — matching island tiles give resources to nearby settlements. &nbsp;<strong>2. Challenge</strong> (optional, as many as you like) — pick a Word Quest, Conjugation Corner, Reading Detective, or Mystery Quest: five questions earns one Language Token. Skipping is free. &nbsp;<strong>3. Trade</strong> with the bank (4:1) or another player. &nbsp;<strong>4. Build</strong> roads, settlements, and Village Centers. &nbsp;<strong>5. End turn.</strong></p>
       <p><strong>Costs:</strong> 🛤️ Road = 1 wood + 1 brick · 🏠 Settlement = 1 wood + 1 brick + 1 wool + 1 grain (1 VP) · 🏰 Village Center = 2 grain + 3 stone (upgrades a settlement, +1 VP, double resources). <strong>Tokens:</strong> 1 token = 1 resource · 2 tokens = a Mystery Quest · 4 tokens = 1 bonus victory point (max 2 per player). <strong>Development Cards:</strong> 1 grain + 1 wool + 1 stone buys a card — see below.</p>
       <p><strong>Development Cards:</strong> there are 20 in the deck. 🛡️ Guardian — take 1 resource from an opponent (play 3 to become the Island Protector, +2 VP) · ⭐ Island Legend — worth 1 VP the moment you buy it · 🛤️ Trail Blazer — place 2 free roads · 🌾 Harvest Festival — take any 2 resources from the bank · 🏪 Market Day — name a resource and take all of it from every other player. You can play at most one Development Card per turn, and never on the turn you buy it.</p>
       <p>Your game saves automatically after every action — refresh the page and continue right where you left off.</p>
@@ -95,12 +95,12 @@
             '<span>Vocabulary</span>' + levelSelect("p-frvocab-" + i, 1) +
             '<span>Conjugation</span>' + levelSelect("p-frconj-" + i, 1) +
             '<span>Reading</span>' + levelSelect("p-frread-" + i, 1) +
-            '<span>Writing</span>' + levelSelect("p-frwrite-" + i, 1) + "</div>" +
+            "</div>" +
             '<label>Levels — English</label><div class="level-grid">' +
             '<span>Vocabulary</span>' + levelSelect("p-envocab-" + i, 1) +
             '<span>Conjugation</span>' + levelSelect("p-enconj-" + i, 1) +
             '<span>Reading</span>' + levelSelect("p-enread-" + i, 1) +
-            '<span>Writing</span>' + levelSelect("p-enwrite-" + i, 1) + "</div></div>";
+            "</div></div>";
         }
         document.getElementById("players-setup").innerHTML = html;
       }
@@ -122,13 +122,13 @@
             avatar: document.getElementById("p-avatar-" + i).value,
             color: document.getElementById("p-color-" + i).value,
             levels: {
-              frVocab: lv("p-frvocab-" + i), frConj: lv("p-frconj-" + i), frReading: lv("p-frread-" + i), frWriting: lv("p-frwrite-" + i),
-              enVocab: lv("p-envocab-" + i), enConj: lv("p-enconj-" + i), enReading: lv("p-enread-" + i), enWriting: lv("p-enwrite-" + i)
+              frVocab: lv("p-frvocab-" + i), frConj: lv("p-frconj-" + i), frReading: lv("p-frread-" + i),
+              enVocab: lv("p-envocab-" + i), enConj: lv("p-enconj-" + i), enReading: lv("p-enread-" + i)
             }
           });
         }
         if (solo) {
-          var aiLevels = { frVocab: 2, frConj: 2, frReading: 1, frWriting: 1, enVocab: 3, enConj: 2, enReading: 3, enWriting: 2 };
+          var aiLevels = { frVocab: 2, frConj: 2, frReading: 1, enVocab: 3, enConj: 2, enReading: 3 };
           players.push({ name: "Pip", avatar: "🤖", color: "#1971c2", levels: aiLevels, isAI: true });
           players.push({ name: "Captain Compass", avatar: "🦜", color: "#2f9e44", levels: aiLevels, isAI: true });
         }
@@ -149,9 +149,9 @@
         document.getElementById("modal-body").innerHTML = '<h2>How to play Language Island</h2>' +
           '<p>Three explorers arrive on an island. Roll dice to collect wood, brick, wool, grain and stone. Build roads and settlements to reach 10 victory points — and complete French and English challenges to earn Language Tokens that buy resources, quests, and bonus points.</p>' +
           '<p><strong>Settlements</strong> go on the dots where tiles meet. A settlement must not sit right next to another settlement, and new settlements must connect to your roads. <strong>Roads</strong> go on the lines between dots, connected to your settlements or roads.</p>' +
-          '<p><strong>When can you play a challenge?</strong> After you roll the dice on your turn — as many times as you like, before you end it. The Language challenge button lights up once you have rolled and stays lit. Each challenge is five questions — finish all five to earn one Language Token (two in Language Adventure mode). Word Quest lets you pick a topic (body, verbs, food &amp; grocery, animals, home, school, nature, clothes, word study); Conjugation Corner practises verb forms.</p>' +
-          '<p><strong>Levels match school grades.</strong> Level 1 is about Grade 3, Level 2 about Grade 4, and Level 3 about Grade 5. Set each player\'s level per skill in setup — a strong reader can be Level 2 in reading and Level 1 in writing.</p>' +
-          '<p><strong>Challenges are optional.</strong> Wrong answers never take resources away — you get a hint and a second try. Writing and speaking are checked by a parent or another player, not by a computer. If the question deck runs out, the run ends early and you still earn the token.</p>' +
+          '<p><strong>When can you play a challenge?</strong> After you roll the dice on your turn — as many times as you like, before you end it. The Language challenge button lights up once you have rolled and stays lit. Each challenge is five questions — finish all five to earn one Language Token (two in Language Adventure mode). Word Quest lets you pick a topic (body, verbs, food &amp; grocery, animals, home, school, nature, clothes, word study); Conjugation Corner practises verb forms; Reading Detective asks questions about a passage; Mystery Quest is a bigger mission.</p>' +
+          '<p><strong>Levels match school grades.</strong> Level 1 is about Grade 3, Level 2 about Grade 4, and Level 3 about Grade 5. Set each player\'s level per skill in setup — a strong reader can be Level 2 in reading and Level 1 in conjugation.</p>' +
+          '<p><strong>Challenges are optional.</strong> Wrong answers never take resources away — you get a hint and a second try. Every question is multiple choice and checked automatically. If the question deck runs out, the run ends early and you still earn the token.</p>' +
           '<p><strong>High Stakes.</strong> Feeling brave? Before you start a challenge, switch on ⚡ High Stakes to stake 2 Language Tokens: get all five questions right on your first try and you win 5 tokens instead of 1 (6 in Language Adventure mode). One wrong answer — even if the hint helps you fix it — and the 2 staked tokens are gone, though you still finish all five questions. Stopping a wagered run early gives your 2 tokens back. Mystery Quest cannot be wagered.</p>' +
           '<p><strong>Development Cards.</strong> On your turn you can buy a Development Card for 1 grain + 1 wool + 1 stone. The deck has 20 cards: 🛡️ Guardian — take 1 resource from an opponent (play 3 to become the Island Protector, +2 VP) · ⭐ Island Legend — worth 1 victory point as soon as you buy it · 🛤️ Trail Blazer — place 2 free roads · 🌾 Harvest Festival — take any 2 resources from the bank · 🏪 Market Day — name a resource and take all of it from every other player. You can play at most one Development Card per turn, and never on the turn you buy it.</p>' +
           '<button class="btn" id="how-close">Got it!</button>';
